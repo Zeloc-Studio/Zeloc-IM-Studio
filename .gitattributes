@@ -6,3 +6,5 @@
 *.rtf binary
 *.ps1 text eol=crlf
 *.tar.gz binary
+# Vite 按原始文本内嵌 CLI，保留其字节以便复现已签出版本的页面。
+/server/zeloc-cli.mjs -text
