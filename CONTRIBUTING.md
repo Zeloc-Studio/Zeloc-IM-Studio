@@ -1,6 +1,6 @@
 # 参与 Zeloc I&M Studio 开发
 
-[快速入门](docs/quickstart.md) · [构建环境](docs/BUILD.md) · [English quick start](docs/quickstart-en.md)
+[社区行为准则](CODE_OF_CONDUCT.md) · [快速入门](docs/quickstart.md) · [构建环境](docs/BUILD.md) · [English quick start](docs/quickstart-en.md)
 
 ## 报告问题
 
@@ -42,6 +42,6 @@ cargo test --manifest-path src-tauri/Cargo.toml
 
 ## Contributing in English
 
-English reports and pull requests are welcome. Include the version, OS, simulation or hardware mode, model, firmware, interface, driver, minimal steps, expected result and observed result. Use **Log → Prepare problem report → Export problem report** and redact identifiers and sensitive data. See [private reporting](SECURITY.md) for sensitive issues.
+English reports and pull requests are welcome. See the [community guidelines](CODE_OF_CONDUCT.md#english). Include the version, OS, simulation or hardware mode, model, firmware, interface, driver, minimal steps, expected result and observed result. Use **Log → Prepare problem report → Export problem report** and redact identifiers and sensitive data. See [private reporting](SECURITY.md) for sensitive issues.
 
 Use a focused branch, update both UI languages, and report which checks above you ran. Keep automated tests offline. For device support, include a manual reference, original sample responses and parser tests. Distinguish simulation from verification on hardware. Document provenance and terms for third-party changes.

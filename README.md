@@ -23,7 +23,7 @@
 
 ## 先跑一条 IV 曲线
 
-**Windows 用户**在本仓库的 **Releases → v0.5.12** 下载 `Zeloc-IM-Studio_0.5.12_x64-setup.exe`。安装程序未签名，请用同版 `SHA256SUMS.txt` 核对文件。模拟实验无需仪器、驱动或 AI 账号。
+**Windows 用户**在本仓库的 [**Releases → v0.5.12**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.12) 下载 [`Zeloc-IM-Studio_0.5.12_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/Zeloc-IM-Studio_0.5.12_x64-setup.exe)。安装程序未签名，请用同版 [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/SHA256SUMS.txt) 核对文件。模拟实验无需仪器、驱动或 AI 账号。
 
 1. 打开客户端，确认左下角 **模拟环境** 已开启。进入「工作流」，选择 **IV 曲线（万用表 + 电源）**。
 2. 点「运行工作流」，核对弹窗显示「模拟环境」，保留默认参数并点「确认运行」。
@@ -90,4 +90,4 @@ npm.cmd run dev
 
 [载流子 Zeloc](https://zeloc-studio.com/) 的项目原创代码采用 [MPL-2.0](LICENSE)。感谢 Tauri、React、React Flow、PyVISA、PyVISA-py 等开源项目及仪器资料贡献者。第三方组件、字体、资料和标识各自适用其授权条款。
 
-[第三方声明](THIRD_PARTY_NOTICES.txt) · [仪器资料与标识](docs/ASSETS.md) · [配套源码与替换外置库](lgpl-source/README.md) · [分发说明](docs/DISTRIBUTION.md)
+[社区行为准则](CODE_OF_CONDUCT.md) · [第三方声明](THIRD_PARTY_NOTICES.txt) · [仪器资料与标识](docs/ASSETS.md) · [配套源码与替换外置库](lgpl-source/README.md) · [分发说明](docs/DISTRIBUTION.md)

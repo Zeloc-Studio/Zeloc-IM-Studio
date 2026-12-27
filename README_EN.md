@@ -23,7 +23,7 @@
 
 ## Run your first I–V sweep
 
-On **Windows x64**, open **Releases → v0.5.12** in this repository and download `Zeloc-IM-Studio_0.5.12_x64-setup.exe`. The installer is unsigned. Compare its SHA-256 digest with `SHA256SUMS.txt` from the same release. Simulation requires no instruments, drivers or AI account.
+On **Windows x64**, open [**Releases → v0.5.12**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.12) in this repository and download [`Zeloc-IM-Studio_0.5.12_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/Zeloc-IM-Studio_0.5.12_x64-setup.exe). The installer is unsigned. Compare its SHA-256 digest with [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/SHA256SUMS.txt) from the same release. Simulation requires no instruments, drivers or AI account.
 
 1. To switch languages, go to **设置 → 常规设置 → 界面语言 → English**. Check that **Simulation** is on at the bottom left. Open **Workflows** and select **I–V curve (DMM + supply)**.
 2. Select **Run workflow**, check that the dialog says **Simulation**, keep the defaults and click **Confirm run**.
@@ -90,4 +90,4 @@ Follow the [quick start](docs/quickstart-en.md) to grant access in simulation, t
 
 [Zeloc Studio](https://zeloc-studio.com/) licenses original project code under [MPL-2.0](LICENSE). Thanks to the contributors to Tauri, React, React Flow, PyVISA, PyVISA-py and the instrument data projects. Third-party components, fonts, data and marks retain their own terms.
 
-[Third-party notices](THIRD_PARTY_NOTICES.txt) · [Instrument data and marks](docs/ASSETS.md) · [Library sources and replacement](lgpl-source/README.md) · [Distribution notes](docs/DISTRIBUTION.md)
+[Community guidelines](CODE_OF_CONDUCT.md#english) · [Third-party notices](THIRD_PARTY_NOTICES.txt) · [Instrument data and marks](docs/ASSETS.md) · [Library sources and replacement](lgpl-source/README.md) · [Distribution notes](docs/DISTRIBUTION.md)
