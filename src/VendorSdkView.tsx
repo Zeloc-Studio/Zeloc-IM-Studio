@@ -36,7 +36,7 @@ export function VendorSdkView() {
   return <div className="library-browser" data-list="true">
     <section className="library-parser catalog-section">
       <h3>{t('离线应答解析')}</h3>
-      <p className="catalog-help">RsInstrument · {t('将逗号分隔的数值、单位和开关转换为基础单位或布尔值，不连接仪器。')}</p>
+      <p className="catalog-help">{t('将逗号分隔的数值、单位和开关转换为基础单位或布尔值，不连接仪器。')}</p>
       <textarea rows={4} aria-label={t('仪器应答文本')} placeholder={sample} value={text} disabled={pending}
         onChange={event => update(event.target.value)} maxLength={4096} />
       <div className="catalog-toolbar">
@@ -56,10 +56,10 @@ export function VendorSdkView() {
           value={query} onChange={e => setQuery(e.target.value)} /></label>
         <span className="catalog-help">{found.length} / {packages.length}</span>
       </div>
-      <p className="catalog-help">{t('仅内置标注的解析组件。其他库供选型参考，不自动安装或加载厂商驱动。')}</p>
+      <p className="catalog-help">{t('仅标注为内置的解析组件可直接使用。厂商驱动需另行安装。')}</p>
       <div className="library-packages">
         {found.map(p => <details key={p.name} className="catalog-details">
-          <summary><b>{p.name}</b>　{p.version} · {brandLabel(p.vendor)}　<span>{t(p.bundled ? '内置解析组件' : '仅索引')}</span></summary>
+          <summary><b>{p.name}</b>　{p.version} · {brandLabel(p.vendor)}　<span>{t(p.bundled ? '内置解析组件' : '未随软件安装')}</span></summary>
           <p>{p.models} · {p.category}</p>
           <p>{p.license} · {p.platform} {p.python && ' · Python ' + p.python}</p>
           <p>{p.requires}</p>

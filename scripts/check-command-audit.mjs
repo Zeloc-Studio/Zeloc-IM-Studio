@@ -85,10 +85,10 @@ test('命令库逐条比较前端与 Python 的模拟键、模板识别及实机
     [api.replyKey(value), api.hasUnresolvedTemplate(value), api.physicalCommandKind(value) ?? null], value));
 });
 
-test('完整内置命令不依赖手册索引，普通检索页只显示分类与来源编号', async () => {
+test('完整内置命令不依赖手册索引，不在命令操作中展示来源编号或原始资料列', async () => {
   const view = await readFile(new URL('../src/CatalogView.tsx', import.meta.url), 'utf8');
   assert.doesNotMatch(view, /ManualLookup|manualIndex|手册与本地资料|referenceName\(|BenchMesh|TestController|DMM PC-TOOL|TC-Drivers/);
-  assert.match(view, /sourceLabel\(row\.profile\)/);
+  assert.doesNotMatch(view, /sourceLabel|sourceNumbers|资料来源|来源序号|原文件第|查看型号来源/);
   assert.match(view, /导入命令索引/);
   assert.equal(api.bundledCommandReferences.length, 321);
   assert.equal(profiles.reduce((n, p) => n + p.commands.length, 0), 30637);

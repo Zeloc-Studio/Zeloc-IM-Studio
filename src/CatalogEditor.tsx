@@ -75,7 +75,7 @@ export function CatalogEditor({ profile, done, cancel }: {
     </div>
     <fieldset className="device-editor-section">
       <legend>{t('命令集')}</legend>
-      <p className="catalog-help">{t('命令说明写给查看资料的人。模拟应答只在模拟模式使用，填入你希望软件返回的示例内容。')}</p>
+      <p className="catalog-help">{t('命令说明可填写功能、参数和单位。模拟应答仅在模拟模式下返回。')}</p>
       <div className="catalog-editor-commands">
         {commands.map((item, index) => (
           <div className="catalog-editor-row" key={index}>

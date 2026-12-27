@@ -162,7 +162,7 @@ export function DeviceEditor({ device, preset, savedDevices, initialKind, isNew,
     !pluginCategoryKey(profile) && profileFits(profile, { kind, vendor, model })) : []),
     [kind, vendor, model, profiles, group]);
   const selectedProfile = commandMode === 'catalog' ? catalogProfileById(compatible, profileId) : commandMode === 'auto' ? autoProfile : undefined;
-  const modelReference = kind && exactReferenceByModel.get(catalogModelKey({ kind, vendor, model }));
+  const knownModel = kind && exactReferenceByModel.has(catalogModelKey({ kind, vendor, model }));
   const hasCategory = Boolean(kind);
   // 已有发现结果时直接核对，不因打开确认页再次触发局域网发现。
   const discoverLan = transport === 'LAN' && ((!preset && (!device || previous === device)) || resourceRefresh > 0);
@@ -358,7 +358,7 @@ export function DeviceEditor({ device, preset, savedDevices, initialKind, isNew,
           </select></label>
           <label>{t('型号')}<select required value={definition?.id ?? ''} onChange={e =>
             chooseDefinition(group.profiles.filter(item => item.id === e.target.value))}>
-            <option value="" disabled>{t('请选择型号资料')}</option>
+            <option value="" disabled>{t('请选择仪器型号')}</option>
             {group.profiles.filter(item => !vendor || item.vendor === vendor).map(item =>
               <option key={item.id} value={item.id}>{!vendor ? brandLabel(item.vendor) + ' · ' : ''}{item.model}
                 {group.profiles.some(other => other.id !== item.id && other.vendor === item.vendor && other.model === item.model)
@@ -498,7 +498,7 @@ export function DeviceEditor({ device, preset, savedDevices, initialKind, isNew,
         <fieldset className="device-editor-section">
           <legend>{t('仪器命令与模拟')}</legend>
           {!group && <div className="form-grid">
-            <label>{t('命令来源')}<select value={commandMode} aria-describedby={commandSourceHelpId} onChange={(event) => {
+            <label>{t('命令匹配方式')}<select value={commandMode} aria-describedby={commandSourceHelpId} onChange={(event) => {
               const mode = event.target.value as CommandSet['mode'];
               if (!profileId) setProfileId(mode === 'catalog' ? autoProfile?.id ?? '' : '');
               setBindingKey(profileKey);
@@ -515,8 +515,8 @@ export function DeviceEditor({ device, preset, savedDevices, initialKind, isNew,
                 .map((profile) => <option key={profile.id} value={profile.id}>{modelTitle(profile.name, profile.vendor)} · {t(catalogSources[profile.source])}</option>)}
             </select></label>}
             <p id={commandSourceHelpId} className="span-two device-editor-help">{t(commandMode === 'auto'
-              ? '建议保持自动。软件按品牌和型号查找参考命令。实际连哪台仪器，由上面的接口和地址决定。'
-              : commandMode === 'catalog' ? '为这台仪器指定一份参考命令。请选型号一致的定义。'
+              ? '推荐自动匹配。软件按品牌和型号选择命令集，按上方接口和地址连接仪器。'
+              : commandMode === 'catalog' ? '请选择与仪器型号一致的命令集。'
               : commandMode === 'generic' ? '显示常见 SCPI 命令。具体支持哪些命令，可查仪器的编程手册。'
               : '使用下面手动添加的指令和模拟应答。应答只在模拟模式下使用。')}</p>
           </div>}
@@ -524,10 +524,9 @@ export function DeviceEditor({ device, preset, savedDevices, initialKind, isNew,
             {selectedProfile.name} · {t(catalogSources[selectedProfile.source])} · {t('当前命令集 · {count} 条命令', { count: selectedProfile.commands.length })}
           </p>}
           {commandMode === 'auto' && !selectedProfile && vendor.trim() && model.trim() &&
-            <p className="device-editor-note" role="status">{t(modelReference || kind && reviewedFor({ kind, vendor, model }).length
-              ? '已找到型号资料。请按仪器手册填写连接方式和地址，再用连接诊断试连。'
+            <p className="device-editor-note" role="status">{t(knownModel || kind && reviewedFor({ kind, vendor, model }).length
+              ? '命令库中有该型号。请按仪器手册填写接口和地址，再用连接诊断试连。'
               : '暂无型号匹配，使用通用 SCPI。')}
-              {modelReference && <> <a href={modelReference.documentation.url} target="_blank" rel="noreferrer">{t('查看型号来源')}</a></>}
             </p>}
           {kind === 'dmm' && !iviEnabled && <details className="device-editor-commands" ref={meterMapping}>
             <summary>{t('万用表面板命令（高级）')}</summary>
