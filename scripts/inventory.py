@@ -25,8 +25,19 @@ def collect(folder):
                   p.name.lower().startswith(("license", "notice", "copying", "unlicense", "copyright")))
 
 
+# 部分上游发行包不携带仓库根目录的许可。按名称和版本核对单独保存的原文。
+supplement = root / "licenses/supplement"
+notices = json.loads(read(supplement / "sources.json"))
+
+
 def record(system, name, version, label, scope, url, files, **extra):
     refs = []
+    for notice in notices:
+        if (name, version) == (notice["name"], notice["version"]):
+            path = supplement / notice["file"]
+            if hashlib.sha256(path.read_bytes()).hexdigest() != notice["sha256"]:
+                raise ValueError(path.name)
+            files = [*files, path]
     for path in files:
         body = read(path).strip()
         if not body:

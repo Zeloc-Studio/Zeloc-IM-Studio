@@ -1,4 +1,4 @@
-# V0.5.11 分发核对
+# V0.5.12 分发核对
 
 原创代码继续采用 [MPL-2.0](../LICENSE)。项目维护者选择保留命令资料和厂商图片，移除手册与离线 IVI 资料。当前 Git 和源码压缩包本身就包含命令和图片。请不要直接上传本机工作目录、缓存、安装日志和私人配置。
 
@@ -13,7 +13,7 @@
 
 维护者确认命令可用，按此选择收录。厂商发布命令语法不必然授权转载第三方的整套整理成果。对 TestController、DMM PC-TOOL、NSF、TestFlow 的整批标签、参数表和编排，以及 21 张品牌图的公开再分发范围，本次未独立取得覆盖文件的许可证明。建议维护者留存原厂公开依据、品牌指南或授权记录。具体见[资料审查](ASSETS.md)。本文件不代表厂商审核或法律意见。
 
-保留适用的 MIT、BSD、Apache、OFL 等声明。主要上游项目的版权与许可集中在[第三方声明](../THIRD_PARTY_NOTICES.txt)。无需在每条仪器命令旁附加项目名。依赖版本与原文见 [inventory.json](../licenses/inventory.json) 和 [DEPENDENCIES.txt](../licenses/DEPENDENCIES.txt)。清单包含开发工具。请复核 SEE UPSTREAM 标记，尤其是 react-compiler-runtime、alloc-stdlib、pathfinder 系列、plist 和 webview2-com 系列。公开二进制前还需提供所用 MPL 依赖的对应源码获取途径。
+保留适用的 MIT、BSD、Apache、OFL 等声明。主要上游项目的版权与许可集中在[第三方声明](../THIRD_PARTY_NOTICES.txt)。无需在每条仪器命令旁附加项目名。依赖版本与原文见 [inventory.json](../licenses/inventory.json) 和 [DEPENDENCIES.txt](../licenses/DEPENDENCIES.txt)。清单包含开发工具。发行包中缺少的许可原文已按版本补录，来源与摘要见同版源码内 licenses/supplement/sources.json。SEE UPSTREAM 用于未安装的可选平台包或开发工具，换平台构建时应重新核对。安装程序配套的同版源码 ZIP 中，licenses/mpl-source 目录包含六个 MPL Rust 依赖的源码。
 
 ## 致仪器厂商和上游维护者
 

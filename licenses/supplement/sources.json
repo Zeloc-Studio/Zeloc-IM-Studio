@@ -1,0 +1,115 @@
+[
+  {
+    "name": "alloc-stdlib",
+    "version": "0.3.0",
+    "license": "BSD-3-Clause",
+    "repo": "dropbox/rust-alloc-no-stdlib",
+    "commit": "0a81fd6928ea3b33c8cd484aa4575d50ffb98012",
+    "path": "alloc-stdlib",
+    "file": "alloc-stdlib-0.3.0-LICENSE.txt",
+    "url": "https://github.com/dropbox/rust-alloc-no-stdlib/blob/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE",
+    "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+  },
+  {
+    "name": "pathfinder_simd",
+    "version": "0.5.7",
+    "license": "MIT OR Apache-2.0",
+    "repo": "servo/pathfinder",
+    "commit": "c1baff34ca00e0fa77d9f5ca015dbbdc0b5268c0",
+    "path": "simd",
+    "file": "pathfinder_simd-0.5.7-LICENSE-APACHE.txt",
+    "url": "https://github.com/servo/pathfinder/blob/c1baff34ca00e0fa77d9f5ca015dbbdc0b5268c0/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+  },
+  {
+    "name": "pathfinder_simd",
+    "version": "0.5.7",
+    "license": "MIT OR Apache-2.0",
+    "repo": "servo/pathfinder",
+    "commit": "c1baff34ca00e0fa77d9f5ca015dbbdc0b5268c0",
+    "path": "simd",
+    "file": "pathfinder_simd-0.5.7-LICENSE-MIT.txt",
+    "url": "https://github.com/servo/pathfinder/blob/c1baff34ca00e0fa77d9f5ca015dbbdc0b5268c0/LICENSE-MIT",
+    "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720"
+  },
+  {
+    "name": "plist",
+    "version": "1.10.5",
+    "license": "MIT",
+    "repo": "ebarnard/rust-plist",
+    "commit": "b98a163129bbbbb428baf635fd5868fa9e3e6080",
+    "path": "",
+    "file": "plist-1.10.5-LICENCE.txt",
+    "url": "https://github.com/ebarnard/rust-plist/blob/b98a163129bbbbb428baf635fd5868fa9e3e6080/LICENCE",
+    "sha256": "5b0ae40d1a35f7ae6591a28e44771240e6a88cb03a66c9189a45b9681639b466"
+  },
+  {
+    "name": "webview2-com",
+    "version": "0.39.1",
+    "license": "MIT",
+    "repo": "wravery/webview2-rs",
+    "commit": "edc2caf886175ccaebe86078c9cfe1ae2a187328",
+    "path": "crates/webview2-com",
+    "file": "webview2-com-0.39.1-LICENSE.txt",
+    "url": "https://github.com/wravery/webview2-rs/blob/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE",
+    "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73"
+  },
+  {
+    "name": "webview2-com-macros",
+    "version": "0.8.1",
+    "license": "MIT",
+    "repo": "wravery/webview2-rs",
+    "commit": "dffa41a8a46d3f5565eefbff2de57d38d399f158",
+    "path": "crates/callback-macros",
+    "file": "webview2-com-macros-0.8.1-LICENSE.txt",
+    "url": "https://github.com/wravery/webview2-rs/blob/dffa41a8a46d3f5565eefbff2de57d38d399f158/LICENSE",
+    "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73"
+  },
+  {
+    "name": "webview2-com-sys",
+    "version": "0.39.1",
+    "license": "MIT",
+    "repo": "wravery/webview2-rs",
+    "commit": "edc2caf886175ccaebe86078c9cfe1ae2a187328",
+    "path": "crates/bindings",
+    "file": "webview2-com-sys-0.39.1-LICENSE.txt",
+    "url": "https://github.com/wravery/webview2-rs/blob/edc2caf886175ccaebe86078c9cfe1ae2a187328/LICENSE",
+    "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73"
+  },
+  {
+    "name": "react-compiler-runtime",
+    "version": "1.0.0",
+    "license": "MIT",
+    "repo": "facebook/react",
+    "commit": "5c15c1cd3442f28044217703b5625f98c40042ee",
+    "path": "compiler/packages/react-compiler-runtime",
+    "file": "react-compiler-runtime-1.0.0-LICENSE.txt",
+    "url": "https://github.com/facebook/react/blob/5c15c1cd3442f28044217703b5625f98c40042ee/LICENSE",
+    "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  },
+  {
+    "name": "pathfinder_geometry",
+    "version": "0.5.1",
+    "license": "MIT/Apache-2.0",
+    "file": "pathfinder_geometry-0.5.1-NOTICE.txt",
+    "url": "https://docs.rs/crate/pathfinder_geometry/0.5.1/source/src/lib.rs",
+    "sha256": "c7f3eb339499f561214aaa2695d43f4e9dd07ceeeef129e941c4bc9b7cdbecb3",
+    "note": "依据已锁定 crate 内 Rust 源文件的双许可声明选用 Apache-2.0，附源码版权行与同项目 Apache 2.0 正文。",
+    "commit": "1cd5966d3d7c3d395b6886d1ed63eb7b306f9be3",
+    "crateCommit": "a5e98fac00f433fe2ff4b2135383d82491b8bfc5",
+    "verification": "The original crate commit is not accessible on GitHub. Matched geometry/Cargo.toml.orig (as geometry/Cargo.toml) and all 9 src/*.rs Git blobs exactly against the cited public revision.",
+    "sourceBlobs": {
+      "geometry/Cargo.toml": "1ed81d50a19eb75e0d2ff9e89fa2fd9e523bb730",
+      "geometry/src/angle.rs": "1fa9e09eea9efc913a39b590ecce7dc5cb54ecfb",
+      "geometry/src/lib.rs": "59d04061f456c98cd3958bc8a911092d6aea5e38",
+      "geometry/src/line_segment.rs": "2cc06be3070e0ab0e1077348bc23f47de5480db5",
+      "geometry/src/rect.rs": "858c27123f6ddafdb807ddb917fbccd36e206346",
+      "geometry/src/transform2d.rs": "8b1398523ed667e703895755d1f117ba2babb54b",
+      "geometry/src/transform3d.rs": "94d36485784e32f401df80e107829d031d205242",
+      "geometry/src/unit_vector.rs": "5a36d1d1f3159ac31e7e51407145103ef564e252",
+      "geometry/src/util.rs": "1add973be9438bc211d93e26cfd9f221dbfcd29f",
+      "geometry/src/vector.rs": "cd2c28cf08332a93fcde8841e2a6be6160941d28"
+    },
+    "upstreamLicense": "https://github.com/servo/pathfinder/blob/1cd5966d3d7c3d395b6886d1ed63eb7b306f9be3/LICENSE-APACHE"
+  }
+]

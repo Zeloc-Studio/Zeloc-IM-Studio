@@ -9,3 +9,9 @@
 - [分发说明](../docs/DISTRIBUTION.md) 列出公开发行前仍需处理的事项。
 
 - [外置 LGPL 组件](../lgpl-source/README.md) 包括源代码、来源清单、许可证、重建与替换说明。外置库在清单中标为 external。
+
+## 桌面依赖源码
+
+[mpl-source](mpl-source/) 保存 Windows x64 构建清单中六个使用 MPL-2.0 的 Rust 包。每个 .crate 是 crates.io 原始源码压缩档，格式为 tar.gz，可用 tar -xf 解压。文件名标明包名与版本。摘要由 scripts/check-source.py 对照 inventory.json 检查，原始下载摘要可查 src-tauri/Cargo.lock。更新依赖时同步更新源码与清单。
+
+部分发行包未附带上游仓库的许可原文，补充文件及各版本来源和摘要见 [supplement/sources.json](supplement/sources.json)。

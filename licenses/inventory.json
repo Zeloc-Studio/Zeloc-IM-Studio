@@ -205,7 +205,9 @@
       "license": "BSD-3-Clause",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/alloc-stdlib/0.3.0",
-      "texts": [],
+      "texts": [
+        "6c91ec82929f91ffa341a9928e5c98b44767c6a1bb8d7789edad88d3fa5681af"
+      ],
       "checksum": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1",
       "authors": [
         "Daniel Reiter Horn <danielrh@dropbox.com>"
@@ -1791,7 +1793,9 @@
       "license": "MIT/Apache-2.0",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/pathfinder_geometry/0.5.1",
-      "texts": [],
+      "texts": [
+        "790caa1071d711a4da84e7994fa0d1d097690082f7baad6e42b2618313d28ea7"
+      ],
       "checksum": "0b7b7e7b4ea703700ce73ebf128e1450eb69c3a8329199ffbfb9b2a0418e5ad3",
       "authors": [
         "Patrick Walton <pcwalton@mimiga.net>"
@@ -1804,7 +1808,10 @@
       "license": "MIT OR Apache-2.0",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/pathfinder_simd/0.5.7",
-      "texts": [],
+      "texts": [
+        "954f335b8baf5e1a5748b3a1bf6eeb2ec0b28ae19813f02063d64be005765a76",
+        "9e0027807b0c548ac1df1bd85fe0d72da6665498b06ebf8a64d5cb841f39fcef"
+      ],
       "checksum": "866282e66a5609f51217181eecb81cf4f2bf78c79d41b662f9cf711e0fcb60ff",
       "authors": [
         "Patrick Walton <pcwalton@mimiga.net>"
@@ -1922,7 +1929,9 @@
       "license": "MIT",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/plist/1.10.5",
-      "texts": [],
+      "texts": [
+        "5b0ae40d1a35f7ae6591a28e44771240e6a88cb03a66c9189a45b9681639b466"
+      ],
       "checksum": "cb7a42747bbcc4374e6922a15040dccacf720e4ce48a77e668f7116b9aa19a0a",
       "authors": [
         "Ed Barnard <eabarnard@gmail.com>"
@@ -3245,7 +3254,9 @@
       "license": "MIT",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/webview2-com/0.39.1",
-      "texts": [],
+      "texts": [
+        "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+      ],
       "checksum": "3f89fca7a704cee10dcb3654c1dbb8941d1783132f1917358af75bec37a7d7e6",
       "authors": []
     },
@@ -3256,7 +3267,9 @@
       "license": "MIT",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/webview2-com-macros/0.8.1",
-      "texts": [],
+      "texts": [
+        "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+      ],
       "checksum": "67a921c1b6914c367b2b823cd4cde6f96beec77d30a939c8199bb377cf9b9b54",
       "authors": []
     },
@@ -3267,7 +3280,9 @@
       "license": "MIT",
       "scope": "windows/build",
       "upstream": "https://crates.io/crates/webview2-com-sys/0.39.1",
-      "texts": [],
+      "texts": [
+        "008f1b11c6d18763126e46b92fe95de75dc318df884a0aaa795a54ea53ad7aa7"
+      ],
       "checksum": "b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb",
       "authors": []
     },
@@ -6407,7 +6422,9 @@
       "license": "MIT",
       "scope": "app",
       "upstream": "https://www.npmjs.com/package/react-compiler-runtime/v/1.0.0",
-      "texts": [],
+      "texts": [
+        "cf9b17822d1fcd4ff32ccbe14183386fb3adf6f2ff92dc184130823f7fc28173"
+      ],
       "path": "node_modules/react-compiler-runtime",
       "integrity": "sha512-rRfjYv66HlG8896yPUDONgKzG5BxZD1nV9U6rkm+7VCuvQc903C4MjcoZR4zPw53IKSOX9wMQVpA1IAbRtzQ7w=="
     },

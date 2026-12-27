@@ -56,6 +56,18 @@ require(not {"gpib_ctypes", "gpib", "libusb_package", "zeroconf"}.intersection(i
 require({p["name"] for p in inventory["dependencies"] if p["scope"] == "external"} ==
         {"zeroconf", "libusb-package"}, "外置库范围")
 subprocess.run([sys.executable, "lgpl-source/verify.py"], check=True)
+# 随本版源码提供 Windows 构建树中的 MPL 依赖原始源码，不依赖下载链接长期可用。
+sources = Path("licenses/mpl-source")
+locked = {f"{p['name']}-{p['version']}.crate": p["checksum"]
+          for p in inventory["dependencies"] if p["system"] == "cargo" and p["license"] == "MPL-2.0"}
+require(locked and set(locked) == {p.name for p in sources.glob("*.crate")}, "MPL 依赖")
+for name, checksum in locked.items():
+    require(hashlib.sha256((sources / name).read_bytes()).hexdigest() == checksum, name)
+for notice in data("licenses/supplement/sources.json"):
+    path = Path("licenses/supplement") / notice["file"]
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == notice["sha256"], path.name)
+for item in inventory["dependencies"]:
+    require(item["texts"] or item["scope"] == "dev/optional", item["name"])
 if Path(".git").exists():
     for path in subprocess.check_output(["git", "ls-files", "-z"]).decode().split(chr(0)):
         require(not path.lower().endswith((".exe", ".dll", ".msi", ".pdf", ".zip", ".whl", ".sys"))

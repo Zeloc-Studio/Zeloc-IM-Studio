@@ -1,8 +1,12 @@
 # Zeloc I&M Studio
 
-[简体中文](README.md) · **V0.5.11 preview** · [Zeloc Studio](https://zeloc-studio.com)
+[简体中文](README.md) · **V0.5.12** · [Zeloc Studio](https://zeloc-studio.com)
 
 Watch several instruments on one workbench. Build visual workflows for sweeps, measurements and reports. An optional local AI connection lets your assistant inspect devices, edit workflows and use supported instrument operations.
+
+## Windows x64 installation
+
+Download Zeloc-IM-Studio_0.5.12_x64-setup.exe from release v0.5.12. This installer is unsigned. Compare its SHA-256 digest with SHA256SUMS.txt. Simulation requires no instrument drivers. Install the appropriate drivers separately for hardware and check them in Settings → Driver management.
 
 ## Try a simulated experiment
 

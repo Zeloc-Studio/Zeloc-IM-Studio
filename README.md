@@ -1,8 +1,14 @@
 # Zeloc I&M Studio
 
-[English](README_EN.md) · **V0.5.11 预览版** · [载流子 Zeloc](https://zeloc-studio.com)
+[English](README_EN.md) · **V0.5.12** · [载流子 Zeloc](https://zeloc-studio.com)
 
 在一个工作台查看多台仪器的读数和波形，用可视化工作流完成扫描、分析和报告。可选接入本机 AI 助手，查询设备、编辑工作流或调用已开放的仪器操作。
+
+## 安装 Windows x64 版
+
+在 Releases 中选择 v0.5.12，下载 Zeloc-IM-Studio_0.5.12_x64-setup.exe。首次体验可直接使用模拟环境。实机请先安装匹配的驱动，在「设置 → 驱动管理」重新检测。本版安装程序未签名，可用同版 SHA256SUMS.txt 核对文件完整性。
+
+在「管理 → 仪器命令库」选择型号，按功能或命令类型筛选，展开同名命令可对照参数和应答。详见[快速入门](docs/quickstart.md)。
 
 ## 先跑一次模拟实验
 
