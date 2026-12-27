@@ -1,0 +1,12 @@
+.modal.panel-history { width: min(94vw, 720px); }
+.ph-body, .ph-compare { display: grid; gap: 12px; padding-block: 14px 3px; overflow-wrap: anywhere; }
+.ph-body > *, .ph-row > * { min-width: 0; }
+.ph-body p { margin: 0; color: var(--muted); line-height: 1.6; }
+.ph-row, .ph-tabs { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.ph-row { padding-block: 7px; border-top: 1px solid var(--line); }
+.ph-row > span, .ph-row > input { flex: 1 1 160px; }
+.ph-body summary { color: var(--accent); cursor: pointer; }
+.ph-body pre { white-space: pre-wrap; max-height: 26vh; overflow: auto; }
+.ph-compare { padding: 12px; border: 1px solid var(--line); margin-top: 8px; }
+.ph-compare label { display: block; }
+.ph-compare input { margin-right: 8px; }

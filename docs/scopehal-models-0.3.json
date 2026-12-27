@@ -1,0 +1,808 @@
+[
+  {
+    "vendor": "Agilent",
+    "model": "34401A",
+    "kind": "dmm",
+    "source": "https://github.com/ngscopeclient/scopehal-apps/blob/75898dc1a53c69834b950c508b8c15c1496dffa8/release-notes/v0.2.md#L18",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "DSO6000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L18",
+    "listing": "series",
+    "note": "无数字通道支持"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "DSOX1200",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L24",
+    "listing": "series",
+    "note": "无波形发生器支持"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "MSO6000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L18",
+    "listing": "series",
+    "note": "无数字通道支持"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "MSO6034A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L34",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "MSOX3104T",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L82",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Alientek",
+    "model": "DP100",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L14",
+    "listing": "exact",
+    "note": "HID 通讯"
+  },
+  {
+    "vendor": "ASEQ Instruments",
+    "model": "LR1",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-spectrometer-drivers.tex#L12",
+    "listing": "exact",
+    "note": "上游通过桥接程序连接"
+  },
+  {
+    "vendor": "Batronix",
+    "model": "Magnova BMO",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L178",
+    "listing": "series"
+  },
+  {
+    "vendor": "Batronix",
+    "model": "Magnova BMO350",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L161",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Copper Mountain",
+    "model": "S5180B",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-vna-drivers.tex#L14",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Copper Mountain",
+    "model": "S5xxx",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-vna-drivers.tex#L14",
+    "listing": "series",
+    "note": "明确测试的型号为 S5180B"
+  },
+  {
+    "vendor": "DeepVNA",
+    "model": "DeepVNA 101",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-vna-drivers.tex#L49",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Digilent",
+    "model": "ADP3450",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L238",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Digilent",
+    "model": "Analog Discovery 2",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L230",
+    "listing": "exact",
+    "note": "无数字通道和模拟输出支持"
+  },
+  {
+    "vendor": "Digilent",
+    "model": "Analog Discovery Pro",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L232",
+    "listing": "series",
+    "note": "无数字通道和模拟输出支持"
+  },
+  {
+    "vendor": "DrAndyHaas",
+    "model": "Haasoscope Pro",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L254",
+    "listing": "exact"
+  },
+  {
+    "vendor": "DreamSource Lab",
+    "model": "DSCope U3P100",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L277",
+    "listing": "exact"
+  },
+  {
+    "vendor": "DreamSource Lab",
+    "model": "DSLogic U3Pro16",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L325",
+    "listing": "exact"
+  },
+  {
+    "vendor": "EEVengers",
+    "model": "ThunderScope",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L349",
+    "listing": "exact"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-3303S",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L30",
+    "listing": "exact"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-X303S",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L30",
+    "listing": "series"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "86100A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L406",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "MSOX-2000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L390",
+    "listing": "series"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "MSOX-3000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L392",
+    "listing": "series"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "MSOX-3000T",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L394",
+    "listing": "series"
+  },
+  {
+    "vendor": "Kuaiqu",
+    "model": "R-SPPS",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L47",
+    "listing": "series"
+  },
+  {
+    "vendor": "Kuaiqu",
+    "model": "SPPS*D",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L45",
+    "listing": "series"
+  },
+  {
+    "vendor": "Kuaiqu",
+    "model": "SPPS-D",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L46",
+    "listing": "series"
+  },
+  {
+    "vendor": "Kuaiqu",
+    "model": "SPPS-D3010-232",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L46",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Kuaiqu",
+    "model": "SSPS-S",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L44",
+    "listing": "series"
+  },
+  {
+    "vendor": "MultiLane",
+    "model": "ML4039-BTP",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-bert-drivers.tex#L27",
+    "listing": "exact",
+    "note": "上游通过桥接程序连接"
+  },
+  {
+    "vendor": "Owon",
+    "model": "XDG 2000",
+    "kind": "generator",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-funcgen-drivers.tex#L17",
+    "listing": "series"
+  },
+  {
+    "vendor": "Owon",
+    "model": "XDG 3000",
+    "kind": "generator",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-funcgen-drivers.tex#L17",
+    "listing": "series"
+  },
+  {
+    "vendor": "Owon",
+    "model": "XDM1041",
+    "kind": "dmm",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-meter-drivers.tex#L15",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Owon",
+    "model": "XDM1241",
+    "kind": "dmm",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-meter-drivers.tex#L15",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L423",
+    "listing": "series",
+    "note": "上游注明 2204A 和 2205A 暂未支持"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2000B",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L425",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2205 MSO",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L421",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2206",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L421",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2207",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L421",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "2208",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L421",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "3000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L429",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "3000B",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L431",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "3000C",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L433",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "3000D",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L435",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "4000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L439",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "4444",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L437",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "4824",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L437",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "5000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L441",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "5000B",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L443",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "5000D",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L445",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "6000E",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L447",
+    "listing": "series"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "6824E",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L453",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "PicoVNA 106",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-vna-drivers.tex#L80",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Pico Technology",
+    "model": "PicoVNA 108",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-vna-drivers.tex#L82",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD 系列",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L63",
+    "listing": "series"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6006",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L63",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DG4000",
+    "kind": "generator",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-funcgen-drivers.tex#L37",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DHO800",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L491",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DHO900",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L493",
+    "listing": "series",
+    "note": "无数字通道支持"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DP832",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L79",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DP832A",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L79",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DS1000Z",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L487",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DS1100D",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L485",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "DS1100E",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L485",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "MHO900",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L499",
+    "listing": "series",
+    "note": "无数字通道支持"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "MHO98",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L499",
+    "listing": "series",
+    "note": "无数字通道支持"
+  },
+  {
+    "vendor": "Rigol",
+    "model": "MSO5000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L489",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rohde & Schwarz",
+    "model": "HMC8012",
+    "kind": "dmm",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-meter-drivers.tex#L31",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Rohde & Schwarz",
+    "model": "HMC804x",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L93",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rohde & Schwarz",
+    "model": "RTB2000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L601",
+    "listing": "series"
+  },
+  {
+    "vendor": "Rohde & Schwarz",
+    "model": "RTM3000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L563",
+    "listing": "series",
+    "note": "上游注明只支持部分功能且较久未维护"
+  },
+  {
+    "vendor": "Rohde & Schwarz",
+    "model": "RTO6",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L569",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDG2000X",
+    "kind": "generator",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-funcgen-drivers.tex#L53",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDL1000X",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-load-drivers.tex#L12",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDL1000X-E",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-load-drivers.tex#L12",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS1000X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L648",
+    "listing": "series",
+    "note": "基本功能已实现，仍需测试"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS1000X-E",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L642",
+    "listing": "series",
+    "note": "上游仅确认初始化、触发和波形下载"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2000X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L652",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2000X+",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L650",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2000X-E",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L644",
+    "listing": "series",
+    "note": "上游仅确认初始化、触发和波形下载"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2104X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L695",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2104X+",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L664",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS2354X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L652",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS3000X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L654",
+    "listing": "series",
+    "note": "基本功能已实现，仍需测试"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS5000X",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L656",
+    "listing": "series",
+    "note": "上游仅确认初始化、触发和波形下载"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS6000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L658",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS6000L",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L658",
+    "listing": "series",
+    "note": "上游仅列系列，部分位深型号不支持"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS6000Pro",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L658",
+    "listing": "series",
+    "note": "上游仅列系列，部分位深型号不支持"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS6204A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L658",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS7000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L660",
+    "listing": "series",
+    "note": "基本功能已实现，仍需测试"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SDS800X HD",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L646",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SPD3303X",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L107",
+    "listing": "series"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SPD3303X-E",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L107",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Siglent",
+    "model": "SSG5000X",
+    "kind": "generator",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-rfgen-drivers.tex#L16",
+    "listing": "series"
+  },
+  {
+    "vendor": "Sinilink",
+    "model": "XY 系列",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L130",
+    "listing": "series"
+  },
+  {
+    "vendor": "Sinilink",
+    "model": "XYS3580",
+    "kind": "supply",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-powersupply-drivers.tex#L130",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "MSO5",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L853",
+    "listing": "series"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "MSO6",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L855",
+    "listing": "series"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "MSO64",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L865",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "DDA5000A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L733",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "HDO9000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L735",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "HDO9204",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L764",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "SDA 8Zi",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L741",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "SDA 8Zi-A",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L741",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "WaveRunner 8000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L751",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "WaveRunner 8404M-MS",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L792",
+    "listing": "exact"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "WaveRunner 9000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L751",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "WaveRunner Xi",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L751",
+    "listing": "series"
+  },
+  {
+    "vendor": "Teledyne LeCroy",
+    "model": "WaveSurfer 3000",
+    "kind": "scope",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L753",
+    "listing": "series"
+  },
+  {
+    "vendor": "tinySA",
+    "model": "tinySA ULTRA",
+    "kind": "generic",
+    "source": "https://github.com/ngscopeclient/scopehal-docs/blob/2afe70923307badf17aac3bbd046b47d0e7c4940/section-scope-drivers.tex#L897",
+    "listing": "exact"
+  }
+]

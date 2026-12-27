@@ -1,0 +1,5 @@
+.scope-simulation-source { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-block: 8px; }
+.scope-simulation-source select { max-width: 100%; min-width: 0; }
+.instrument-view .signal-ivi > summary { cursor: pointer; color: var(--accent); }
+.signal-ivi { margin-bottom: 12px; overflow-wrap: anywhere; }
+.signal-ivi[open] > summary { margin-bottom: 10px; }

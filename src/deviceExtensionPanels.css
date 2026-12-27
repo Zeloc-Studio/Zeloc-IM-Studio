@@ -1,0 +1,55 @@
+.device-extension-panels, .device-extension-panel {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.device-extension-panels > h2, .device-extension-panel > h3,
+.device-extension-panels > p, .device-extension-panel > p {
+  margin: 0;
+}
+
+.device-extension-panel {
+  padding: 12px;
+}
+
+.device-extension-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 6px;
+}
+
+.device-extension-controls .button {
+  justify-content: flex-start;
+  min-width: 0;
+  height: auto;
+  padding-block: 6px;
+  text-align: start;
+  white-space: normal;
+}
+
+.device-extension-controls .button svg {
+  flex-shrink: 0;
+}
+
+.device-extension-controls .button code {
+  display: block;
+  color: var(--muted);
+}
+
+.device-extension-controls .button span, .device-extension-result,
+.device-extension-confirm .mono, .device-extension-panel > p {
+  overflow-wrap: anywhere;
+}
+
+.device-extension-result {
+  display: grid;
+  gap: 4px;
+  padding-block-start: 8px;
+  border-block-start: 1px solid var(--line);
+}
+
+.device-extension-result pre, .device-extension-confirm pre {
+  margin: 0;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,52 @@
+.ivi-panel, .ivi-editor, .ivi-fields, .ivi-output {
+  display: grid; gap: 12px; min-width: 0; align-content: start; overflow-wrap: anywhere;
+}
+.ivi-panel { padding: 14px; font-size: 12px; container-type: inline-size; }
+.ivi-panel h3 { margin: 0; font: 600 14px var(--mono); }
+.ivi-panel small, .ivi-fold summary { color: var(--muted); font-size: 12px; line-height: 1.55; }
+.ivi-fold { min-width: 0; }
+.ivi-fold summary { cursor: pointer; padding-block: 6px; color: var(--accent); }
+.ivi-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+.ivi-bar label { display: flex; gap: 6px; align-items: center; min-width: 0; }
+.ivi-search { flex: 1 1 180px; }
+.ivi-search input, .ivi-panel input:not([type=checkbox]), .ivi-panel textarea, .ivi-panel select {
+  min-width: 0; max-width: 100%; width: 100%; font-family: var(--mono);
+  min-height: 34px; padding: 5px 8px; border: 1px solid var(--line);
+  background: var(--raised); color: var(--text); border-radius: min(4px, var(--ui-corner-radius));
+}
+.ivi-fields { margin: 0; border: 0; padding: 0; }
+.ivi-fields > label, .ivi-params label { display: grid; min-width: 0; gap: 6px; }
+.ivi-fields textarea { min-height: 64px; resize: vertical; }
+.ivi-fields .ivi-bar { align-items: end; }
+.ivi-fields .ivi-bar label, .ivi-fields .ivi-bar select { flex: 1 1 165px; flex-wrap: wrap; }
+.ivi-panel .button, .ivi-confirm .button { white-space: normal; min-height: 34px; height: auto; padding-block: 6px; }
+.ivi-grid { display: grid; grid-template-columns: minmax(185px, 29%) minmax(0, 1fr); gap: 16px; }
+.ivi-items { max-height: min(380px, 44vh); overflow: auto; border: 1px solid var(--line); }
+.ivi-items button {
+  display: grid; text-align: left; gap: 3px; width: 100%; background: transparent; border: 0;
+  border-bottom: 1px solid var(--line); color: var(--text); padding: 9px; overflow-wrap: anywhere;
+  cursor: pointer; font-weight: 550;
+}
+.ivi-fields label { color: var(--muted); }
+.ivi-fields :is(input, textarea, select):focus-visible, .ivi-search input:focus-visible {
+  outline: 1px solid var(--accent); outline-offset: 1px;
+}
+.ivi-panel .form-error { color: var(--danger); }
+.ivi-fields input[aria-invalid=true] { border-color: var(--danger); }
+.ivi-fields .ivi-mode { border-inline-start: 2px solid var(--accent); padding-inline-start: 8px; color: var(--text); }
+.ivi-items button:hover { background: var(--raised); }
+.ivi-items small { font: 11px/1.4 var(--mono); }
+.ivi-panel button[aria-pressed=true] { color: var(--accent); background: var(--raised); box-shadow: inset 3px 0 var(--accent); }
+.ivi-editor > .ivi-bar, .ivi-output > .ivi-bar { justify-content: space-between; }
+.ivi-params { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(205px, 100%), 1fr)); gap: 10px; }
+.ivi-fields strong { color: var(--accent); font: 600 17px var(--mono); }
+.ivi-output pre { margin: 0; white-space: pre-wrap; overflow: auto; max-height: 220px; font: 12px/1.5 var(--mono); }
+.ivi-output svg { width: 100%; height: 144px; background: var(--raised); color: var(--accent); }
+.ivi-confirm p, .ivi-confirm b { overflow-wrap: anywhere; line-height: 1.6; }
+.ivi-confirm footer { justify-content: flex-end; }
+@container (max-width: 595px) {
+  .ivi-grid { grid-template-columns: minmax(0, 1fr); }
+  .ivi-items { max-height: 138px; }
+}
+.ivi-catalog-summary { display: grid; gap: 4px; overflow-wrap: anywhere; }
+.ivi-catalog-summary small { color: var(--muted); }

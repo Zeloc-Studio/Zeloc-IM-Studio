@@ -1,0 +1,175 @@
+[
+  {
+    "id": "keysight-34460a",
+    "kind": "dmm",
+    "vendor": "Keysight",
+    "models": ["34460A", "34461A"],
+    "manufacturers": ["Keysight Technologies", "Agilent Technologies"],
+    "channels": 1,
+    "source": "Truevolt Series DMM Operating and Service Guide, pp. 199, 246–253, 314, 319, 331, 355, 384",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}, "unavailableTokens": ["9.91e37", "-9.91e37"]},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.1, "max": 1000, "values": [0.1, 1, 10, 100, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.2, 1, 10, 100]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 100, "max": 100000000, "values": [100, 1000, 10000, 100000, 1000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.2, 1, 10, 100]}
+    ]
+  },
+  {
+    "id": "keysight-34465a",
+    "kind": "dmm",
+    "vendor": "Keysight",
+    "models": ["34465A", "34470A"],
+    "manufacturers": ["Keysight Technologies", "Agilent Technologies"],
+    "channels": 1,
+    "source": "Truevolt Series DMM Operating and Service Guide, pp. 199, 246–253, 314, 319, 331, 355, 384",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}, "unavailableTokens": ["9.91e37", "-9.91e37"]},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.1, "max": 1000, "values": [0.1, 1, 10, 100, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.06, 0.2, 1, 10, 100]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 100, "max": 1000000000, "values": [100, 1000, 10000, 100000, 1000000, 10000000, 100000000, 1000000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.06, 0.2, 1, 10, 100]}
+    ]
+  },
+  {
+    "id": "rigol-dm858",
+    "kind": "dmm",
+    "vendor": "RIGOL",
+    "models": ["DM858", "DM858E"],
+    "manufacturers": ["RIGOL TECHNOLOGIES"],
+    "channels": 1,
+    "source": "DM858 Series Programming Guide, pp. 11, 24–34, 42, 69–110",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.1, "max": 1000, "values": [0.1, 1, 10, 100, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.4, "max": 20, "values": [0.4, 5, 20]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 100, "max": 50000000, "values": [100, 1000, 10000, 100000, 1000000, 10000000, 50000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.4, "max": 20, "values": [0.4, 5, 20]}
+    ]
+  },
+  {
+    "id": "siglent-sdm3045x",
+    "kind": "dmm",
+    "vendor": "Siglent",
+    "models": ["SDM3045X"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 1,
+    "source": "SDM3045X Programming Manual, pp. 37–48, 61, 83",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}, "unavailableTokens": ["9.91e37", "-9.91e37"]},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.6, "max": 1000, "values": [0.6, 6, 60, 600, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.3, "max": 10, "values": [0.3, 1, 10]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 600, "max": 100000000, "values": [600, 6000, 60000, 600000, 6000000, 60000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.3, "max": 10, "values": [0.3, 1, 10]}
+    ]
+  },
+  {
+    "id": "siglent-sdm3055",
+    "kind": "dmm",
+    "vendor": "Siglent",
+    "models": ["SDM3055"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 1,
+    "source": "SDM3055 Remote Manual RC06035-E01A, pp. 36–47, 60, 83",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}, "unavailableTokens": ["9.91e37", "-9.91e37"]},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.2, "max": 1000, "values": [0.2, 2, 20, 200, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.3, "max": 10, "values": [0.3, 1, 10]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 200, "max": 100000000, "values": [200, 2000, 20000, 200000, 2000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.3, "max": 10, "values": [0.3, 1, 10]}
+    ]
+  },
+  {
+    "id": "siglent-sdm3065x",
+    "kind": "dmm",
+    "vendor": "Siglent",
+    "models": ["SDM3065X"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 1,
+    "source": "SDM3065X Remote Manual RC06036-E01A, pp. 37–48, 54–61, 77–84",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}, "unavailableTokens": ["9.91e37", "-9.91e37"]},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.2, "max": 1000, "values": [0.2, 2, 20, 200, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.005, "max": 100, "values": [0.005, 0.05, 0.5, 1, 10, 100]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 200, "max": 100000000, "values": [200, 2000, 20000, 200000, 1000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.005, "max": 100, "values": [0.005, 0.05, 0.5, 1, 10, 100]}
+    ]
+  },
+  {
+    "id": "siglent-sdm4055a",
+    "kind": "dmm",
+    "vendor": "Siglent",
+    "models": ["SDM4055A"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 1,
+    "source": "SDM4000A Digital Multimeter Remote Manual, pp. 15, 33–38, 51, 59–70",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.2, "max": 1000, "values": [0.2, 2, 20, 200, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.01, "max": 10, "values": [0.01, 1, 10]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 200, "max": 100000000, "values": [200, 2000, 20000, 200000, 2000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.01, "max": 10, "values": [0.01, 1, 10]}
+    ]
+  },
+  {
+    "id": "siglent-sdm4065a",
+    "kind": "dmm",
+    "vendor": "Siglent",
+    "models": ["SDM4065A"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 1,
+    "source": "SDM4000A Digital Multimeter Remote Manual, pp. 15, 33–38, 51, 59–70",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "CAP": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "CAP": "F", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "CAP", "FREQ", "PER", "CONT", "DIOD"]}},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.2, "max": 1000, "values": [0.2, 2, 20, 200, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.001, "max": 100, "values": [0.001, 0.01, 0.1, 1, 10, 100]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 200, "max": 100000000, "values": [200, 2000, 20000, 200000, 1000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.001, "max": 100, "values": [0.001, 0.01, 0.1, 1, 10, 100]}
+    ]
+  },
+  {
+    "id": "agilent-34401a",
+    "kind": "dmm",
+    "vendor": "HP / Agilent",
+    "models": ["34401A"],
+    "manufacturers": ["HEWLETT-PACKARD", "Agilent Technologies", "Keysight Technologies", "HP", "Agilent"],
+    "channels": 1,
+    "source": "HP/Agilent 34401A User’s Guide, TestController AgilentHP34401A, BenchMesh agilent_34401a",
+    "fields": [
+      {"key": "mode", "type": "enum", "query": "FUNC?", "write": "CONF:{value}", "choices": {"VOLT:DC": ["VOLT"], "VOLT:AC": [], "CURR:DC": ["CURR"], "CURR:AC": [], "RES": [], "FRES": [], "FREQ": [], "PER": [], "CONT": [], "DIOD": []}},
+      {"key": "reading", "type": "number", "query": "READ?", "unitsByMode": {"VOLT:DC": "V", "VOLT:AC": "V", "CURR:DC": "A", "CURR:AC": "A", "RES": "Ω", "FRES": "Ω", "FREQ": "Hz", "PER": "s", "CONT": "Ω", "DIOD": "V"}, "index": 0, "overloadAt": 9.9e+37, "readRequires": {"mode": ["VOLT:DC", "VOLT:AC", "CURR:DC", "CURR:AC", "RES", "FRES", "FREQ", "PER", "CONT", "DIOD"]}},
+      {"key": "dcVoltageAutoRange", "query": "VOLT:DC:RANG:AUTO?", "write": "VOLT:DC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "dcVoltageRange", "query": "VOLT:DC:RANG?", "write": "VOLT:DC:RANG {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "V", "min": 0.1, "max": 1000, "values": [0.1, 1, 10, 100, 1000]},
+      {"key": "dcVoltageNplc", "query": "VOLT:DC:NPLC?", "write": "VOLT:DC:NPLC {value}", "readRequires": {"mode": ["VOLT:DC"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.2, 1, 10, 100]},
+      {"key": "acVoltageAutoRange", "query": "VOLT:AC:RANG:AUTO?", "write": "VOLT:AC:RANG:AUTO {value}", "readRequires": {"mode": ["VOLT:AC"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "acVoltageRange", "query": "VOLT:AC:RANG?", "write": "VOLT:AC:RANG {value}", "readRequires": {"mode": ["VOLT:AC"]}, "type": "number", "unit": "V", "min": 0.1, "max": 750, "values": [0.1, 1, 10, 100, 750]},
+      {"key": "resistanceAutoRange", "query": "RES:RANG:AUTO?", "write": "RES:RANG:AUTO {value}", "readRequires": {"mode": ["RES"]}, "type": "enum", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "resistanceRange", "query": "RES:RANG?", "write": "RES:RANG {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "Ω", "min": 100, "max": 100000000, "values": [100, 1000, 10000, 100000, 1000000, 10000000, 100000000]},
+      {"key": "resistanceNplc", "query": "RES:NPLC?", "write": "RES:NPLC {value}", "readRequires": {"mode": ["RES"]}, "type": "number", "unit": "PLC", "min": 0.02, "max": 100, "values": [0.02, 0.2, 1, 10, 100]}
+    ]
+  }
+]

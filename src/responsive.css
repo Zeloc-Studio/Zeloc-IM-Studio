@@ -1,0 +1,130 @@
+/* 按 WebView 的可用逻辑像素排版，让系统缩放同时作用于文字、画布和指针坐标。 */
+.app :is(button, select, input, textarea) { scroll-margin-block: 6px; }
+.app > .app-body :is(button, select, input, textarea) { scroll-margin-block: calc(var(--header-height) + 4px) calc(var(--status-height) + 4px); }
+.app .modal :is(button, select, input, textarea) { scroll-margin-block: 6px; }
+.channel-deck .scope-channel { flex-wrap: wrap; row-gap: 3px; }
+
+/* 固定栏高度与实际状态栏保持一致，窄屏下方的属性区仍自然排布。 */
+@media (min-width: 636px) {
+  .split-page > .device-sidebar { min-height: 0; }
+}
+@media (min-width: 931px) {
+  .split-page > .inspector { min-height: 0; }
+}
+@media (max-height: 720px), (max-width: 930px) {
+  .split-page > :is(.workspace, .device-sidebar, .inspector), .workflow-page, .library-page { padding-top: 9px; }
+  .split-page > .workspace { gap: 8px; padding-inline: 10px; }
+  .device-sidebar .sidebar-heading h2 { font-size: 14px; white-space: nowrap; }
+  .device-sidebar .sidebar-heading-actions { gap: 3px; }
+  .device-sidebar .sidebar-heading-actions button { width: 25px; height: 25px; }
+  .device-sidebar .sidebar-heading, .inspector-top { margin-bottom: 6px; padding-bottom: 5px; }
+  .device-sidebar .search { margin-bottom: 5px; }
+  html[data-theme-style] .device-sidebar .sidebar-heading h2::before { display: none; }
+  .device-sidebar .sidebar-heading { gap: 4px; padding-inline: 0; }
+  .device-list, .sidebar-workbenches { gap: 4px; }
+  .device-card, .workbench-link { block-size: 45px; padding: 4px 6px; }
+  .instrument-heading, .instrument-tools, .instrument-link-row, .instrument-heading-actions { gap: 5px 8px; }
+  .instrument-heading .instrument-identity h1 { font-size: 20px; }
+  .instrument-heading-actions :is(.instrument-tools, .instrument-link-controls) > .button {
+    height: 29px; padding-inline: 6px; font-size: 11px; gap: 4px;
+  }
+  .instrument-heading :is(.instrument-subtitle, .instrument-identifiers) { gap: 3px 8px; margin-top: 3px; }
+  .workflow-page { gap: 7px; padding-inline: 10px; }
+  .workflow-toolbar, .workflow-run-actions { gap: 5px; }
+  .workflow-editor { --workflow-canvas-height: clamp(250px, calc(100dvh - var(--header-height) - var(--status-height) - 92px), 760px); }
+  .workflow-palette, .workflow-properties { padding: 8px; gap: 6px; }
+  .workflow-palette .button, .workflow-toolbar .button { padding-inline: 6px; }
+  .scope-panel.chart-expanded { inset: 6px; padding-inline: 8px; overflow: auto; }
+  .scope-panel.chart-expanded .plot-area { min-height: 122px; }
+}
+
+/* 短屏优先把产品标识、导航及窗口按钮排在同一行，保留可拖动的标识区域。 */
+@media (min-width: 820px) and (max-height: 720px) {
+  .app, .app.desktop-shell { --header-height: 46px; }
+  .app .topbar { display: flex; gap: 8px; padding-left: 9px; }
+  .app .topbar .navigation {
+    display: flex; width: auto; margin-left: auto; gap: 3px;
+    border-top: 0; padding-top: 0; flex: 0 0 auto;
+  }
+  .app .topbar .brand { gap: 6px; font-size: 17px; }
+  .app .topbar .brand-mark { width: 30px; }
+  .app .topbar-waveform { block-size: 27px; }
+  .topbar .nav-button { height: 30px; gap: 4px; padding-inline: 6px; font-size: 11px; }
+  .topbar .nav-button svg { width: 14px; height: 14px; }
+  .topbar .nav-button.settings-button { margin-left: 0; }
+  .window-controls button { width: 32px; }
+}
+@media (min-width: 820px) and (max-width: 1070px) and (max-height: 720px) {
+  .topbar .brand-subtitle { display: none; }
+  .app .topbar .navigation { gap: 2px; }
+  .topbar .nav-button { padding-inline: 4px; }
+  :root[lang='en'] .topbar .nav-button svg { display: none; }
+}
+@media (min-width: 421px) and (max-width: 819px) and (max-height: 720px) {
+  .app, .app.desktop-shell { --header-height: 71px; }
+  .app .topbar { grid-template-rows: 35px 33px; column-gap: 6px; row-gap: 0; padding-left: 8px; }
+  .app .topbar .navigation { padding-top: 0; }
+  .topbar .brand-subtitle { display: none; }
+  .topbar .brand { gap: 6px; font-size: 16px; }
+  .topbar .brand-mark { width: 28px; }
+  .topbar-waveform { block-size: 25px; }
+  .topbar .nav-button { height: 28px; }
+}
+@media (max-width: 780px) {
+  .ai-status-caption, .statusbar > .status-divider { display: none; }
+  .statusbar { gap: 5px; padding-inline: 7px; }
+  .statusbar-right { gap: 4px; }
+  .workspace-heading { flex-wrap: wrap; gap: 6px; }
+  .heading-actions { gap: 5px; }
+}
+@media (max-width: 635px) {
+  .device-sidebar .sidebar-heading { min-height: 30px; }
+  .device-sidebar .device-card, .sidebar-workbenches .workbench-link { block-size: 38px; }
+  .device-sidebar .search { height: 29px; }
+  .split-page > .device-sidebar { padding: 6px 9px; }
+}
+@media (max-width: 545px) {
+  .topbar .navigation { grid-auto-columns: auto; }
+  .topbar .nav-button { padding-inline: 2px; }
+  .app.desktop-shell .topbar .navigation { justify-content: stretch; }
+}
+
+/* 使短屏弹窗尽量占用可用高度，并始终可用键盘滚到最后一个字段。 */
+.modal { overscroll-behavior: contain; }
+.modal-actions { flex-wrap: wrap; }
+.modal.ai-status-dialog { max-height: calc(100dvh - var(--status-height, 30px) - 16px); }
+.menu-anchor > .floating-menu {
+  max-width: min(300px, calc(100dvw - 24px));
+  right: auto; width: max-content; overflow: auto; overflow-wrap: anywhere;
+}
+@media (max-height: 720px) {
+  .modal:not(.ai-status-dialog, .status-log-dialog) { max-height: calc(100dvh - 20px); }
+  .modal:is(.appearance-dialog, .device-appearance-dialog) { height: calc(100dvh - 20px); }
+  .modal:not(.appearance-dialog) > .modal-inner { padding: 9px 13px; }
+  .modal .modal-inner > header { padding-block: 4px; }
+  .modal-inner > header > .icon-button { width: 28px; height: 28px; }
+  .modal .modal-actions { margin-top: 7px; padding-top: 6px; }
+  .appearance-dialog .settings-pages { margin-block: 5px; }
+  .appearance-dialog .settings-actions { margin: 0; padding-block: 5px; }
+  .theme-editor-sections { position: static; }
+  .app .scope-header { min-height: 40px; height: auto; flex-wrap: wrap; gap: 5px; padding-block: 5px; }
+  .app .scope-header .scope-tools { flex-wrap: wrap; }
+  .app .instrument-heading { row-gap: 5px; }
+  .settings-scroll > .appearance-body { margin-top: 5px; }
+  .device-editor-dialog { scroll-padding-block: 54px 66px; }
+  .modal.device-editor-dialog > .modal-inner { padding-block: 0; }
+  .device-editor-dialog .modal-inner > header, .device-editor-dialog .device-editor > .modal-actions {
+    position: sticky; z-index: 4; background: var(--panel);
+  }
+  .device-editor-dialog .modal-inner > header { top: 0; }
+  .device-editor-dialog .device-editor > .modal-actions { bottom: 0; padding-bottom: 6px; }
+  .device-editor .form-grid { margin-block: 8px; gap: 7px; }
+}
+@media (max-width: 730px) {
+  .appearance-dialog .settings-pages button { padding-inline: 6px; gap: 4px; }
+  .appearance-dialog .settings-pages { max-height: 28dvh; overflow-y: auto; }
+}
+@media (max-width: 570px) {
+  .appearance-dialog .settings-pages button svg { display: none; }
+  .appearance-dialog .settings-pages button { padding-inline: 4px; }
+}

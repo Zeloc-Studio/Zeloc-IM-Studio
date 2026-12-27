@@ -1,0 +1,13 @@
+.workflow-capabilities {
+  min-width: 0;
+  padding: 6px 0;
+  border-block: 1px solid var(--workflow-border);
+  color: var(--workflow-muted);
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.workflow-capabilities summary { cursor: pointer; color: var(--workflow-selection); }
+.workflow-capabilities strong { color: var(--workflow-text); }
+.workflow-capabilities p { margin: 0; }
+.workflow-capabilities > :is(p, div) { margin-top: 6px; }

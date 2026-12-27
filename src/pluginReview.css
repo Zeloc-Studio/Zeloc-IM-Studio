@@ -1,0 +1,23 @@
+.modal.plugin-review { width: min(94vw, 640px); }
+.plugin-summary, .plugin-changes, .plugin-changes section, .plugin-changes label {
+  display: grid; gap: 7px; min-width: 0; overflow-wrap: anywhere;
+}
+.plugin-summary, .plugin-changes { margin-block: 10px; }
+.plugin-summary code, .plugin-changes code, .plugin-changes output { color: var(--teal); white-space: pre-wrap; }
+.plugin-changes section { border-top: 1px solid var(--line); padding-top: 10px; }
+.plugin-summary p, .plugin-changes p { color: var(--muted); line-height: 1.5; }
+.plugin-changes pre { white-space: pre-wrap; font: 12px var(--mono); margin: 8px 0; }
+.plugin-changes summary { color: var(--teal); cursor: pointer; }
+.plugin-changes input { padding: 6px 8px; min-width: 0; width: 100%; }
+.extension-manager-heading .heading-actions, .plugin-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.plugin-scope { overflow-wrap: anywhere; }
+.plugin-scope summary { cursor: pointer; }
+
+.modal.plugin-editor { width: min(94vw, 780px); }
+.plugin-editor .plugin-bundle { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); }
+.plugin-editor .plugin-controls { align-items: end; }
+.plugin-editor .plugin-controls label { flex: 1 1 230px; }
+.plugin-editor label { display: grid; min-width: 0; gap: 5px; }
+.plugin-editor :is(input, select, textarea) { width: 100%; min-width: 0; padding: 6px 8px; }
+.plugin-editor textarea { resize: vertical; line-height: 1.5; min-height: 9em; }
+.plugin-editor .modal-actions { flex-wrap: wrap; }

@@ -1,0 +1,11 @@
+.workflow-write-note {
+  display: block;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  padding: 8px 10px;
+  border-inline-start: 3px solid var(--warning, var(--accent));
+  color: var(--text);
+  background: var(--app);
+}
+.workflow-properties .workflow-write-note { font-size: 12px; }
+.workflow-virtual-hint { color: var(--muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }

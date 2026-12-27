@@ -1,0 +1,21 @@
+export const meter419Messages={
+  "稳定性与分段统计": "Stability & segment statistics",
+  "偏差基准": "Deviation reference",
+  "初始读数": "Initial reading",
+  "累计平均": "Overall mean",
+  "标称值": "Nominal value",
+  "相对单位": "Relative units",
+  "当前段": "Current segment",
+  "开始新段": "Start segment",
+  "暂停统计": "Pause statistics",
+  "继续统计": "Resume statistics",
+  "统计窗口": "Window",
+  "均值偏差": "Mean deviation",
+  "相对标准差": "Relative standard deviation",
+  "相对峰峰值": "Relative span",
+  "累计有效时长": "Active time",
+  "读数中断": "Reading gaps",
+  "按秒聚合，保留最近 100 段。暂停仅影响本区统计。": "One-second bins, last 100 segments. Pause affects this section only.",
+  "基准为空或接近零，仅显示绝对值。": "Reference unavailable or near zero. Showing absolute readings only.",
+  "每秒均值趋势": "One-second mean trend"
+} as const;

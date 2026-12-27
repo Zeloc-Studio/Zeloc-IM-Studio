@@ -1,0 +1,16 @@
+export const wave503Messages = {
+  '模拟接线': 'Simulated input',
+  '默认演示信号': 'Demo signal',
+  '自动选择': 'Automatic selection',
+  '接线来源已移除，请重新选择。': 'The selected source was removed. Choose another source.',
+  '通用演示参数，不代表此型号实机支持。': 'Generic demo controls. Hardware support for this model may differ.',
+  '当前连接仅支持参数设置，没有波形传输。': 'This connection supports settings only. Waveform transfer is unavailable.',
+  '仅切换曲线显示。启停通道请使用采集设置。': 'Only changes trace visibility. Use Acquisition settings to switch channels.',
+  '已更新模拟参数。': 'Simulated settings updated.',
+  '该波形缺少预览参数，设置仍可使用。': 'Preview parameters are incomplete. Controls remain available.',
+  '参数预览，不代表实测输出。': 'Parameter preview. The output is not measured.',
+  '高级 IVI 操作': 'Advanced IVI operations',
+  '此驱动的参数读写请使用高级 IVI 操作。': 'Use Advanced IVI operations to read or write driver settings.',
+  '当前输出关闭': 'Output is off',
+  '当前没有启用通道，请在采集设置中打开通道。': 'Enable a channel in Acquisition settings before reading a waveform.',
+} as const;

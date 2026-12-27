@@ -1,0 +1,70 @@
+.hub-nav { align-items: center; gap: 7px; margin-bottom: 8px; }
+.hub-nav .search { flex: 1 1 310px; min-width: 0; max-width: 410px; margin-left: auto; color: var(--text); }
+.device-library > .library-card { display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.device-library .card-actions { margin-top: auto; }
+.hub-line, .hub-providers, .hub-results > div {
+  display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; min-width: 0;
+}
+.hub-line { min-height: 28px; }
+.hub-line strong, .library-card > .hub-alert { color: var(--amber); }
+.hub-line .text-button { margin-left: auto; }
+.hub-info, .hub-discover, .batch-panel > p, .batch-log { line-height: 1.55; overflow-wrap: anywhere; }
+.hub-info { margin: 8px 0 12px; font-size: 12px; }
+.hub-info > summary, .batch-panel > summary { cursor: pointer; color: var(--accent); }
+.hub-info label { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.hub-info p, .device-library .library-card > small, .batch-panel > p { color: var(--muted); }
+.hub-info input, .batch-panel td input:not([type=checkbox]) {
+  color: var(--text); background: var(--app); border: 1px solid var(--line);
+  border-radius: min(3px, var(--ui-corner-radius)); height: 30px; padding: 4px 7px; min-width: 0;
+}
+.hub-info input { flex: 1; }
+@media (max-width: 800px) {
+  .hub-nav .search { grid-column: 1 / -1; width: 100%; max-width: none; }
+}
+.hub-discover {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px;
+  padding: 16px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: min(10px, var(--ui-corner-radius));
+}
+.hub-discover .tool-fields > label:last-child:not(.search) { flex: 3 1 260px; }
+.hub-discover select { text-overflow: ellipsis; }
+.hub-providers span { padding: 3px 7px; background: var(--app); color: var(--muted); }
+.hub-results > div { padding: 10px 0; border-top: 1px solid var(--line); }
+.hub-results strong { color: var(--accent); min-width: 6ch; }
+.hub-results span { flex: 1 1 240px; min-width: 0; }
+.hub-results .button { max-width: 100%; height: auto; min-height: 30px; white-space: normal; }
+.hub-results code, .batch-log, .batch-panel td input { font-family: var(--mono); }
+
+.batch-panel { border-top: 1px solid var(--line); padding-top: 10px; min-width: 0; max-width: 100%; }
+.batch-panel > p { margin-block: 8px; }
+.batch-panel .tool-fields > label:has(input[type=checkbox]), .workflow-properties label:has(> input[type=checkbox]) {
+  display: flex; gap: 6px; align-items: center; min-height: 30px;
+}
+.batch-panel .tool-fields > label:not(.search):not(.sequence-check):has(input[type=checkbox]) { flex-basis: auto; }
+.batch-panel .meter-grid-scroll { margin-top: 10px; max-width: 100%; }
+.batch-panel .meter-grid-scroll :is(th, td) { text-align: left; padding: 5px; }
+.batch-panel td input[type=checkbox] { margin-right: 6px; }
+.batch-panel td input[type=number] { width: 10ch; }
+.batch-panel td input:not([type]) { width: 100%; min-width: 14ch; }
+.batch-panel td input.batch-cmd { min-width: 23ch; }
+.batch-panel td:nth-child(2) { width: 45%; }
+.batch-panel td input[aria-invalid=true] { border-color: var(--amber); }
+.batch-panel td .button + .button { margin-left: 6px; }
+.batch-log {
+  min-width: 0; max-height: min(36vh, 340px); overflow: auto; font-size: 12px;
+  padding: 10px; margin-block: 10px; border: 1px solid var(--line); background: var(--app);
+  white-space: pre-wrap;
+}
+.batch-log > div { padding: 4px 0; border-bottom: 1px solid var(--line); }
+.batch-log b { color: var(--accent); }
+.batch-log code { font: inherit; }
+.workflow-properties label > input[type=checkbox] { width: 13px; height: 13px; margin: 0; padding: 0; }
+.workflow-properties label > textarea { min-width: 0; }
+.hub-preview, .hub-serial { flex: 1 1 100%; min-width: 0; }
+.hub-preview {
+  display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 6px;
+  padding: 14px; background: var(--app); border-left: 2px solid var(--accent);
+}
+.hub-preview [role=alert], .hub-preview[role=alert] b { color: var(--amber); }
+.hub-serial summary { cursor: pointer; color: var(--accent); }
+.hub-serial .tool-fields { border: none; min-width: 0; padding: 8px 0; }

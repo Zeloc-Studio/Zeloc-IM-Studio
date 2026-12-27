@@ -1,0 +1,20 @@
+{
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "Zeloc I&M Studio · 载流子 仪器与测量 工作台",
+        "width": 1440,
+        "height": 900,
+        "center": true,
+        "preventOverflow": true,
+        "minWidth": 480,
+        "minHeight": 320,
+        "decorations": false,
+        "shadow": false,
+        "backgroundColor": "#24282c"
+      }
+    ]
+  }
+}

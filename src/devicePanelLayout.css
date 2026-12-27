@@ -1,0 +1,92 @@
+.device-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--device-panel-columns), minmax(0, 1fr));
+  align-items: start;
+  gap: 15px;
+}
+.instrument-view[data-compact='true'] .device-panel-grid { gap: 7px; }
+.instrument-dmm .device-panel-grid { gap: 9px; }
+.device-panel-grid > .device-panel-section {
+  grid-column: span var(--device-panel-span);
+  min-width: 0;
+  position: relative;
+}
+.device-panel-grid .device-panel-section[data-custom-height='true'] > .device-panel-content {
+  block-size: var(--device-panel-height);
+}
+.device-panel-grid .device-panel-section:is([data-custom-width='true'], [data-custom-height='true']) > .device-panel-content {
+  overflow: auto;
+}
+.device-panel-grid .device-panel-section > .device-panel-content:has(.chart-expanded) { overflow: visible; }
+.device-panel-section > .device-panel-content { min-width: 0; }
+.device-panel-section[data-custom-height='true'] .device-panel-content > :is(.panel:not(.chart-expanded), .instrument-channel-grid) {
+  min-height: 100%;
+}
+.device-panel-section[data-custom-height='true'] .device-panel-content > :is(.meter-curve, .supply-trend, .generator-console, .scope-panel:not(.chart-expanded)) {
+  display: flex;
+  flex-direction: column;
+}
+.device-panel-section[data-custom-height='true'] :is(.meter-curve, .supply-trend, .generator-console, .scope-panel:not(.chart-expanded)) :is(.plot-shell, .analysis-chart-surface, .scope-wave-view) {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.device-panel-grid .device-panel-section[data-custom-height='true'] :is(.supply-trend, .generator-console, .scope-panel:not(.chart-expanded)) .plot-area {
+  flex: 1;
+  min-height: 108px;
+  height: auto;
+}
+.device-panel-grid .device-panel-section[data-custom-height='true'] .meter-curve .analysis-chart-surface > canvas:not(.chart-cursor-layer) {
+  flex: 1;
+  min-height: 108px;
+  height: auto;
+}
+.device-panel-section[data-custom-width='true'][data-section='meter'] .readout {
+  font-size: clamp(26px, 4vw, 66px);
+}
+.device-panel-grid[data-editing='true'] > .device-panel-section:not([hidden]) {
+  outline: 1px dashed var(--accent-line);
+  outline-offset: -1px;
+}
+.device-panel-grid[data-editing='true'] .device-panel-content {
+  padding-inline-end: 6px;
+  padding-block-end: 31px;
+}
+.device-panel-resize-handle.button.icon-button {
+  position: absolute;
+  z-index: 2;
+  inset: auto 3px 3px auto;
+  touch-action: none;
+  cursor: nwse-resize;
+  color: var(--accent-active);
+  background: var(--panel);
+  border-color: var(--accent-line);
+}
+.device-panel-resize-hint {
+  padding: 6px 8px;
+  border: 1px dashed var(--accent-line);
+  font-size: 11px;
+}
+.panel-layout-list .device-layout-size-fields {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  column-gap: 10px;
+}
+.device-layout-size-fields > label {
+  display: grid;
+  flex: 1 1 85px;
+  min-width: 0;
+  gap: 4px;
+}
+.device-layout-size-fields :is(input, select) { min-width: 0; width: 100%; }
+.device-layout-size-fields .text-button { min-height: 30px; }
+@media (max-width: 1280px) {
+  .device-panel-grid { gap: 13px; }
+}
+@media (max-width: 930px) {
+  .device-panel-grid > .device-panel-section { grid-column: 1 / -1; }
+  .device-panel-resize-handle.button.icon-button { cursor: ns-resize; }
+}

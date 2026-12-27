@@ -1,0 +1,117 @@
+/* 工具栏以波形面板的可用宽度为准，工作台弹窗和半宽面板也能换行。 */
+.wave-tools {
+  container: wave-tools / inline-size;
+  display: flex;
+  flex-wrap: wrap;
+  flex: none;
+  gap: 6px;
+  padding-block: 4px 10px;
+}
+.wave-tools > button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 4px 8px;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--ui-corner-radius);
+  background: var(--app);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  text-align: start;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.wave-tools > button > svg:first-child { color: var(--accent); }
+.wave-tools > button > :is(small, svg:last-child) { color: var(--muted); }
+.wave-tools > button > small { font-size: 11px; font-variant-numeric: tabular-nums; }
+.wave-tools > button:hover { border-color: var(--accent); }
+.wave-tools > button[aria-expanded=true] {
+  background: var(--accent-fill);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.wave-tools > button[aria-expanded=true] > svg:last-child { transform: rotate(180deg); }
+.wave-tool-body {
+  min-width: 0;
+  flex: none;
+  padding-block: 0 10px;
+}
+.wave-tool-body > :is(.wave-inspect, .scope-spectrum, .scope-history) { padding-block: 0; border-bottom: 0; }
+.wave-tool-body .scope-spectrum > .tool-fields { margin-top: 0; }
+.wave-tool-body > .wave-inspect > .tool-fields { margin-top: 0; }
+.wave-tool-body .scope-view-tools > * { max-width: 100%; overflow-wrap: anywhere; }
+.wave-tool-body .scope-view-tools :is(input, select) { max-width: 100%; }
+.scope-panel.chart-expanded:has(.wave-tool-body:not([hidden])) { overflow: auto; }
+.scope-panel.chart-expanded:has(.wave-tool-body:not([hidden])) > .plot-shell { flex: 1 0 32vh; }
+@container wave-tools (max-width: 880px) {
+  .wave-tools > button { grid-template-columns: auto minmax(0, 1fr) auto; row-gap: 1px; }
+  .wave-tools > button > small { grid-column: 2; grid-row: 2; }
+  .wave-tools > button > svg { grid-row: 1 / span 2; }
+  .wave-tools > button > svg:last-child { grid-column: 3; }
+}
+@container wave-tools (max-width: 680px) {
+  .wave-tools > button { flex: 1 1 calc(50% - 3px); padding: 6px; }
+}
+@container wave-tools (max-width: 300px) {
+  .wave-tools > button { gap: 2px; }
+  .wave-tools > button > svg:first-child { display: none; }
+  .wave-tools > button > span { grid-column: 2; }
+}
+
+/* 保持信号形状与输出端的设置彼此独立，读回值单独查阅。 */
+.signal-settings .real-generator .generator-action-row h2 { margin: 0; }
+.generator-action-row .generator-output-state { margin-inline-start: auto; }
+.generator-action-row .generator-toggle { margin-inline-start: 0; }
+.generator-groups {
+  container: generator-groups / inline-size;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.generator-group {
+  container: generator-fields / inline-size;
+  flex: 2 1 0;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: 12px;
+  min-width: 0;
+  background: color-mix(in srgb, var(--app) 45%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--ui-corner-radius);
+}
+.generator-group.generator-terminal { flex: 1 1 0; }
+.generator-group-title { display: flex; gap: 4px 12px; align-items: center; flex-wrap: wrap; }
+.generator-group h3 { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 12px; }
+.generator-group h3 svg { color: var(--accent); }
+.generator-group p { line-height: 1.5; overflow-wrap: anywhere; }
+.generator-group p.form-error { color: var(--danger); }
+.generator-group .generator-limits strong { margin-inline-end: 6px; font-weight: 500; color: var(--text); }
+.generator-group :is(.tool-fields, .adapter-grid) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 124px), 1fr));
+  gap: 10px;
+  align-items: end;
+}
+.generator-group .adapter-grid { align-items: start; }
+.generator-group .adapter-field { padding: 0; border: 0; }
+.generator-group :is(input, select, button) { max-width: 100%; }
+.generator-group label { overflow-wrap: anywhere; }
+.generator-readback { min-width: 0; border-top: 1px solid var(--line); padding-top: 9px; }
+.generator-readback summary { font-size: 12px; font-weight: 600; cursor: pointer; color: var(--accent); }
+.generator-readback .signal-facts { margin-top: 9px; }
+.generator-reported .adapter-field { flex-direction: row; align-items: center; gap: 10px; flex-wrap: wrap; }
+@container generator-groups (max-width: 760px) {
+  .generator-groups > .generator-group { flex-basis: 100%; padding: 10px; }
+}
+@container generator-fields (min-width: 510px) and (max-width: 659px) {
+  .generator-group :is(.tool-fields,.adapter-grid):has(> :nth-child(5)):not(:has(> :nth-child(7))) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

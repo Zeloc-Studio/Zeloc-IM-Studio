@@ -1,0 +1,15 @@
+export const unifiedMessages = {
+  '定时采样与保存':'Timed sampling and saving',
+  '按间隔取新读数。没有新数据的时段留空。':'Uses fresh readings only. Intervals without a new reading are left blank.',
+  '模拟指令未实现或参数不适用':'Unsupported virtual command or invalid parameters',
+  '通用演示能力，实际功能以连接后识别的驱动为准。':'Generic demonstration. Hardware features depend on the connected driver.',
+  '退出模拟后可测试真实连接。':'Turn off simulation to test the physical connection.',
+  '实机已断开':'Hardware disconnected',
+  'IVI 会话':'IVI session',
+  '当前模式不支持原始指令。':'Raw commands are unavailable in this mode.',
+  '在工作台打开仪器面板':'Open instrument panel in workbench',
+  '虚拟仪器':'Virtual instrument',
+  '当前驱动没有可用的控制映射。':'This driver has no control mapping.',
+  '请先启动仪器采集。':'Start instrument acquisition first.',
+  '此命令未改变模拟设备状态。':'This command did not change the virtual instrument.',
+} as const;

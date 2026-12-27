@@ -1,0 +1,32 @@
+Zeloc attribution note (not an upstream license file)
+
+The following notice covers the SCPI query information indexed from
+RsSmbv 5.30.50, RsSmw 5.50.43, rsmxo 2.11.0 and rsrtx 5.60.1.
+Each distribution identifies the MIT license in its METADATA and the
+copyright holder and year in its package-level __init__.py. Neither the
+audited wheels nor the corresponding source archives included a separate
+LICENSE or NOTICE file. The following text was reconstructed by Zeloc from
+those copyright statements and the standard MIT license text present in
+the RsInstrument 1.132.0 LICENSE. It is not a verbatim upstream file.
+
+MIT License
+
+Copyright 2025 by Rohde & Schwarz GMBH & Co. KG
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

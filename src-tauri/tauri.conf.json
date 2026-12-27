@@ -1,0 +1,58 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Zeloc I&M Studio",
+  "version": "0.5.11",
+  "identifier": "local.labdeck.workbench",
+  "build": {
+    "beforeDevCommand": "npm run build:engine && npm run dev",
+    "devUrl": "http://127.0.0.1:4173",
+    "beforeBuildCommand": "npm run build:engine && npm run build",
+    "frontendDist": ["../dist/index.html"]
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Zeloc I&M Studio · 载流子 仪器与测量 工作台",
+        "width": 1440,
+        "height": 900,
+        "center": true,
+        "preventOverflow": true,
+        "minWidth": 480,
+        "minHeight": 320
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "copyright": "载流子 Zeloc",
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "resources": {
+      "binaries/engine-libs/": "engine-libs/",
+      "../lgpl-source/": "licenses/lgpl-source/",
+      "../LICENSE": "licenses/MPL-2.0.txt",
+      "../licenses/DEPENDENCIES.txt": "licenses/DEPENDENCIES.txt",
+      "../licenses/inventory.json": "licenses/inventory.json",
+      "../docs/DISTRIBUTION.md": "licenses/DISTRIBUTION.md",
+      "../docs/ASSETS.md": "licenses/ASSETS.md",
+      "../docs/DRIVER-LICENSES.md": "licenses/DRIVER-LICENSES.md",
+      "../THIRD_PARTY_NOTICES.txt": "licenses/THIRD_PARTY_NOTICES.txt",
+      "../engine/rs_scpi/LICENSE": "licenses/RsInstrument-LICENSE.txt",
+      "../server/zeloc-desktop.mjs": "AI/zeloc-desktop.mjs",
+      "../docs/desktop-skill/SKILL.md": "AI/zeloc-desktop/SKILL.md"
+    },
+    "externalBin": ["binaries/labdeck-engine"],
+    "windows": {
+      "webviewInstallMode": { "type": "offlineInstaller" },
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "headerImage": "installer/header.bmp",
+        "uninstallerHeaderImage": "installer/header.bmp",
+        "sidebarImage": "installer/sidebar.bmp",
+        "languages": ["English", "SimpChinese"],
+        "installerHooks": "installer/appearance.nsh"
+      }
+    }
+  }
+}

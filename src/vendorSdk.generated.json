@@ -1,0 +1,860 @@
+{
+  "packages": [
+    {
+      "name": "daqhats",
+      "vendor": "Measurement Computing",
+      "version": "1.4.1.0",
+      "license": "MIT",
+      "models": "MCC 118、128、134、152、172（Raspberry Pi DAQ HAT）",
+      "category": "数据采集/工业",
+      "requires": "Raspberry Pi 40-pin GPIO（SPI/I2C）+ 原生 libdaqhats；不支持 Windows，非 VISA/USB 台式 DAQ",
+      "python": "",
+      "platform": "sdist",
+      "docs": "https://mccdaq.github.io/daqhats/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": []
+    },
+    {
+      "name": "labjack-ljm",
+      "vendor": "LabJack Corporation",
+      "version": "1.23.0",
+      "license": "MIT",
+      "models": "LabJack T4、T7、T8（及 LJM 支持的其它设备）",
+      "category": "数据采集/工业",
+      "requires": "USB/Ethernet（LJM 原生库）；需安装 LJM 运行时/DLL",
+      "python": "",
+      "platform": "any",
+      "docs": "https://labjack.com/support/software/examples/ljm/python",
+      "bundled": false,
+      "verified": true,
+      "dependencies": []
+    },
+    {
+      "name": "lakeshore",
+      "vendor": "Lake Shore Cryotronics",
+      "version": "1.10.0",
+      "license": "MIT",
+      "models": "高级支持 F41/F71、121、155、M91、M81、224、240、335、336、346、372、643/648；基本支持 350、425",
+      "category": "专业仪器-低温/物性",
+      "requires": "PySerial 串口栈（pyserial>=3.0、iso8601、packaging、wakepy）；不依赖 PyVISA；Python>=3.7",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://lake-shore-python-driver.readthedocs.io/en/latest/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyserial>=3.0",
+        "iso8601",
+        "packaging",
+        "enum34",
+        "wakepy>=0.7.1"
+      ]
+    },
+    {
+      "name": "lecroydso",
+      "vendor": "Teledyne LeCroy",
+      "version": "0.4",
+      "license": "MIT",
+      "models": "Teledyne LeCroy 示波器（具体兼容型号以官方文档为准）",
+      "category": "电子测试测量-示波器",
+      "requires": "PyVISA（LeCroyVISA 后端）或 ActiveDSO ActiveX（仅 Windows）；依赖 numpy/pyvisa/pywin32；需安装 VISA",
+      "python": ">=3.6",
+      "platform": "any",
+      "docs": "https://lecroydso.readthedocs.io/en/latest/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "pyvisa",
+        "pywin32",
+        "typing-extensions",
+        "dataclasses",
+        "importlib-metadata"
+      ]
+    },
+    {
+      "name": "moku",
+      "vendor": "Liquid Instruments",
+      "version": "4.4.0.0",
+      "license": "MIT（PyPI 元数据）",
+      "models": "Moku:Go、Moku:Pro、Moku:Delta（Moku:Lab 已停产）",
+      "category": "专业仪器-量子/锁相",
+      "requires": "网络连接 Moku；4.4 需 MokuOS 4.4 + MokuCLI 4.4，Python>=3.11；不是 PyVISA",
+      "python": ">=3.11",
+      "platform": "any",
+      "docs": "https://apis.liquidinstruments.com/api/getting-started/starting-python.html",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "deprecated>=1.3.1",
+        "packaging>=20.0",
+        "pydantic>=2.10.6",
+        "requests<3.0,>=2.0",
+        "zeroconf>=0.47.0"
+      ]
+    },
+    {
+      "name": "nidaqmx",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.7.0",
+      "license": "MIT",
+      "models": "NI-DAQmx 运行时覆盖的 DAQ 硬件（USB/PCI/PXI/CompactDAQ/mioDAQ 等）",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "NumPy、hightime、nitypes 等；需 NI-DAQmx 运行时；Python>=3.9,<4",
+      "python": ">=3.9,<4.0",
+      "platform": "any",
+      "docs": "https://nidaqmx-python.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "click (>=8.0.0)",
+        "deprecation (>=2.1)",
+        "distro (>=1.9.0)",
+        "hightime (>=0.2.2)",
+        "nitypes (>=1.0.1)",
+        "numpy (>=1.22)",
+        "numpy (>=2.1)",
+        "python-decouple (>=3.8)",
+        "requests (>=2.25.0)",
+        "typing_extensions (>=4.0.0)",
+        "tzlocal (>=5.0,<6.0)"
+      ]
+    },
+    {
+      "name": "nidcpower",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.7.0",
+      "license": "MIT",
+      "models": "NI-DCPower 运行时支持的 NI SMU 与可编程电源（PXI/PXIe/USB 等）",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "hightime；可选 [grpc]；需 NI-DCPower 运行时；不是 PyVISA；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://nidcpower.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "hightime>=0.2.0"
+      ]
+    },
+    {
+      "name": "nidmm",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.6.0",
+      "license": "MIT",
+      "models": "NI-DMM 运行时支持的 NI 数字万用表",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "hightime；可选 [grpc]；需 NI-DMM 运行时；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://nimi-python.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "hightime>=0.2.0"
+      ]
+    },
+    {
+      "name": "nifgen",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.6.0",
+      "license": "MIT",
+      "models": "NI-FGEN 运行时支持的 NI AWG/函数发生器",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "hightime、nitclk；可选 [grpc]；需 NI-FGEN 运行时；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://nimi-python.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "hightime>=0.2.0",
+        "nitclk"
+      ]
+    },
+    {
+      "name": "nifpga",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "22.0.0",
+      "license": "MIT",
+      "models": "CompactRIO、Single-Board RIO、FlexRIO、R 系列多功能 RIO 等；需 .lvbitx bitfile",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "future；需 NI-RIO/FPGA Interface 运行时；非 VISA",
+      "python": ">3.4",
+      "platform": "any",
+      "docs": "https://nifpga-python.readthedocs.io/en/stable/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "future"
+      ]
+    },
+    {
+      "name": "niscope",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.6.0",
+      "license": "MIT",
+      "models": "NI-SCOPE 运行时支持的 NI 数字化仪/示波器",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "hightime、nitclk；可选 [grpc]；需 NI-SCOPE 运行时；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://nimi-python.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "hightime>=0.2.0",
+        "nitclk"
+      ]
+    },
+    {
+      "name": "niswitch",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.6.0",
+      "license": "MIT",
+      "models": "NI-SWITCH 运行时支持的 NI 开关模块与机箱",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "hightime；可选 [grpc]；需 NI-SWITCH 运行时；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://nimi-python.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "hightime>=0.2.0"
+      ]
+    },
+    {
+      "name": "nixnet",
+      "vendor": "National Instruments (NI) / Emerson",
+      "version": "1.0.0",
+      "license": "MIT",
+      "models": "NI-XNET 运行时支持的 CAN/LIN/FlexRay 接口",
+      "category": "电子测试测量-模块化仪器/数据采集",
+      "requires": "six；需 NI-XNET 运行时；Python>=3.9,<4",
+      "python": ">=3.9,<4.0",
+      "platform": "any",
+      "docs": "https://nixnet.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "six"
+      ]
+    },
+    {
+      "name": "picosdk",
+      "vendor": "Pico Technology",
+      "version": "1.1",
+      "license": "ISC",
+      "models": "旧款 PicoScope 2000/3000/4000/5000/6000 系列各驱动版本（以仓库为准）",
+      "category": "电子测试测量-示波器",
+      "requires": "USB + PicoSDK 原生库；numpy；不依赖 PyVISA",
+      "python": "",
+      "platform": "any",
+      "docs": "https://github.com/picotech/picosdk-python-wrappers",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy>=1.12.1"
+      ]
+    },
+    {
+      "name": "pypalmsens",
+      "vendor": "PalmSens",
+      "version": "2.4.0",
+      "license": "LicenseRef-Modified-BSD-3-Clause-PalmSens",
+      "models": "PalmSens4、EmStat4、EmStat Pico、Sensit Smart/Wearable、Nexus、Lablink Hub、RackMount 16CH 等",
+      "category": "专业仪器-电化学/电池",
+      "requires": "包装内含 PalmSens .NET 库；2.x 需 .NET 10、Python>=3.11；Windows/macOS/Linux（含 ARM 单板机）",
+      "python": ">=3.11",
+      "platform": "any",
+      "docs": "https://dev.palmsens.com/python/latest/_attachments/index.html",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "antlr4-python3-runtime>=4.13.1",
+        "httpx2",
+        "jinja2",
+        "pydantic",
+        "numpy",
+        "pythonnet",
+        "typing-extensions"
+      ]
+    },
+    {
+      "name": "pypicosdk",
+      "vendor": "Pico Technology",
+      "version": "1.7.5",
+      "license": "ISC 风格（见仓库）",
+      "models": "PicoScope 6000E (ps6000a)、3000E/5000E (psospa)、5000D (ps5000a)；不覆盖全部老款",
+      "category": "电子测试测量-示波器",
+      "requires": "USB + 厂商 PicoSDK 原生库；numpy；不需要 PyVISA；Python>=3.10",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://picotech.github.io/pyPicoSDK/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy"
+      ]
+    },
+    {
+      "name": "pypylon",
+      "vendor": "Basler AG",
+      "version": "26.11",
+      "license": "Other/Proprietary（Basler pylon 许可，见仓库）",
+      "models": "Basler GigE Vision/USB3 Vision 相机；4.0+ 还支持 Basler 3D/ToF 与 CXP-12（以官方为准）",
+      "category": "专业仪器-光学/相机",
+      "requires": "pylon C++ API/原生运行时；二进制 wheel，通常仍建议安装 pylon Software Suite",
+      "python": "",
+      "platform": "win_amd64",
+      "docs": "https://www.baslerweb.com/en/software/pylon/pypylon/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": []
+    },
+    {
+      "name": "pyrf",
+      "vendor": "ThinkRF",
+      "version": "2.8.0",
+      "license": "历史项目许可（见仓库）",
+      "models": "旧 WSA4000/WSA5000 等；现代设备需向 ThinkRF 确认 libtrf/pyRF4 适配",
+      "category": "电子测试测量-射频/网络",
+      "requires": "历史 Python 包/原生驱动；旧代码与旧 Python 生态相关，新项目不要直接采用",
+      "python": "",
+      "platform": "sdist",
+      "docs": "https://github.com/pyrf/pyrf",
+      "bundled": false,
+      "verified": true,
+      "dependencies": []
+    },
+    {
+      "name": "qblox-instruments",
+      "vendor": "Qblox",
+      "version": "1.4.2",
+      "license": "BSD-4-Clause",
+      "models": "Qblox Cluster 及 QCM/QRM 等模块（具体兼容表以官方为准）",
+      "category": "专业仪器-量子/锁相",
+      "requires": "以太网控制 Cluster；1.1.0 起包版本与固件解耦，兼容固件 >=0.13.0,<3.0.0",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://docs.qblox.com/en/v2026.10.2/quickstart/installation/cluster/updating.html",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "configparser",
+        "fastjsonschema",
+        "ifaddr",
+        "numpy",
+        "pysquashfsimage",
+        "qcodes>=0.52",
+        "semver>=3.1.0",
+        "spirack==0.2.12",
+        "typing-extensions"
+      ]
+    },
+    {
+      "name": "qm-qua",
+      "vendor": "Quantum Machines",
+      "version": "1.6.0",
+      "license": "BSD-3-Clause",
+      "models": "Quantum Machines OPX/OPX1000 等 QOP 控制器",
+      "category": "专业仪器-量子/锁相",
+      "requires": "网络连接 QM Gateway/控制器；Python>=3.10,<3.15；与 QOP 版本配套；非通用 SCPI",
+      "python": ">=3.10,<3.15",
+      "platform": "any",
+      "docs": "https://docs.quantum-machines.co/latest/docs/Releases/qm_qua_releases/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "datadog-api-client (>=2.6.0,<3.0.0)",
+        "grpcio (>=1.57,<2.0)",
+        "httpx[http2] (>=0.27.0,<1)",
+        "marshmallow (>=3,<4)",
+        "marshmallow-polyfield (>=5.7,<6.0)",
+        "multidict (>=6.7.0,<7.0.0)",
+        "numpy (<3)",
+        "numpy (>=2.4.4,<3)",
+        "plotly (>=5)",
+        "protobuf (>=4.25,<8)",
+        "tinydb (>=4.6.1,<5.0.0)",
+        "typing-extensions (>=4.5,<5.0)"
+      ]
+    },
+    {
+      "name": "rscmw-base",
+      "vendor": "Rohde & Schwarz",
+      "version": "4.0.250",
+      "license": "MIT",
+      "models": "R&S CMW 平台/base system（无线通信测试仪）",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rscmw-base.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "RsFsw",
+      "vendor": "Rohde & Schwarz",
+      "version": "6.31.0",
+      "license": "MIT",
+      "models": "R&S FSW / FSVA 频谱分析仪",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rohde-schwarz.github.io/RsFsw_PythonDocumentation/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "RsInstrument",
+      "vendor": "Rohde & Schwarz",
+      "version": "1.132.0",
+      "license": "MIT",
+      "models": "R&S 示波器、频谱/信号分析仪、电源、功率传感器、VNA 等 SCPI 仪器；也可用于其他厂商 SCPI",
+      "category": "电子测试测量-通用控制",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://rsinstrument.readthedocs.io/",
+      "bundled": true,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0",
+        "defusedxml>=0.7.1"
+      ]
+    },
+    {
+      "name": "rsmxo",
+      "vendor": "Rohde & Schwarz",
+      "version": "2.11.0",
+      "license": "MIT",
+      "models": "R&S MXO3、MXO44、MXO58、MXO58C、ScopeStudio",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rsmxo.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "rsrtx",
+      "vendor": "Rohde & Schwarz",
+      "version": "5.60.1",
+      "license": "MIT",
+      "models": "R&S RTO / RTP 数字示波器",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rsrtx.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "RsSmbv",
+      "vendor": "Rohde & Schwarz",
+      "version": "5.30.50",
+      "license": "MIT",
+      "models": "R&S SMBV100B Vector Signal Generator",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rohde-schwarz.github.io/RsSmbv_PythonDocumentation/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "RsSmw",
+      "vendor": "Rohde & Schwarz",
+      "version": "5.50.43",
+      "license": "MIT",
+      "models": "R&S SMW200A Vector Signal Generator",
+      "category": "电子测试测量-型号专用",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.9",
+      "platform": "any",
+      "docs": "https://rohde-schwarz.github.io/RsSmw_PythonDocumentation/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "pyvisa>=1.13.0",
+        "typing-extensions>=4.0.0"
+      ]
+    },
+    {
+      "name": "RsWaveform",
+      "vendor": "Rohde & Schwarz",
+      "version": "0.7.0",
+      "license": "MIT",
+      "models": "R&S 信号源/ARB 使用的 waveform 文件；兼容选件以官方文档为准",
+      "category": "电子测试测量-波形/数据格式",
+      "requires": "通过 PyVISA（pyvisa>=1.13）与 NI-VISA/R&S VISA 通信；RsInstrument 还支持纯 Socket（免 VISA）；多数包 Python>=3.9",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://rswaveform.readthedocs.io/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "typing_extensions>=4.13"
+      ]
+    },
+    {
+      "name": "srsinst.cs580",
+      "vendor": "Stanford Research Systems",
+      "version": "0.2.3",
+      "license": "MIT",
+      "models": "SRS CS580",
+      "category": "电子测试测量-型号专用",
+      "requires": "RS-232（9600, 8N, 无流控）",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.cs580",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "srsgui>=0.4.5"
+      ]
+    },
+    {
+      "name": "srsinst.dc205",
+      "vendor": "Stanford Research Systems",
+      "version": "0.0.5",
+      "license": "MIT",
+      "models": "SRS DC205",
+      "category": "电子测试测量-型号专用",
+      "requires": "srsgui；接口见官方 README",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.dc205",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "srsgui >=0.4.1"
+      ]
+    },
+    {
+      "name": "srsinst.dg645",
+      "vendor": "Stanford Research Systems",
+      "version": "0.1.0",
+      "license": "MIT",
+      "models": "SRS DG645",
+      "category": "电子测试测量-型号专用",
+      "requires": "VXI-11、原始 TCP Socket、VISA、RS-232",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.dg645",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "srsgui>=0.4.5",
+        "srsinst.interfaces"
+      ]
+    },
+    {
+      "name": "srsinst.qcm",
+      "vendor": "Stanford Research Systems",
+      "version": "0.1.0",
+      "license": "MIT",
+      "models": "SRS QCM200",
+      "category": "电子测试测量-型号专用",
+      "requires": "srsgui；接口见官方 README",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.qcm",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "srsgui >=0.4.6"
+      ]
+    },
+    {
+      "name": "srsinst.rga",
+      "vendor": "Stanford Research Systems",
+      "version": "0.3.9",
+      "license": "MIT",
+      "models": "SRS RGA 系列",
+      "category": "电子测试测量-型号专用",
+      "requires": "numpy/scipy/srsgui，物理接口见官方文档",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.rga",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "scipy >=1.0",
+        "srsgui >=0.4.3"
+      ]
+    },
+    {
+      "name": "srsinst.sr542",
+      "vendor": "Stanford Research Systems",
+      "version": "0.1.0",
+      "license": "MIT",
+      "models": "SRS SR542",
+      "category": "电子测试测量-型号专用",
+      "requires": "srsgui；接口见官方 README",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.sr542",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "srsgui (>=0.4.0)"
+      ]
+    },
+    {
+      "name": "srsinst.sr860",
+      "vendor": "Stanford Research Systems",
+      "version": "0.3.2",
+      "license": "MIT",
+      "models": "SR860 系列；官方支持页称 SR860 与 SR865A",
+      "category": "电子测试测量-型号专用",
+      "requires": "VXI-11 网络（python-vxi11），可选 srsgui GUI，不依赖 NI-VISA",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.sr860",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "python-vxi11",
+        "srsgui >=0.4.5"
+      ]
+    },
+    {
+      "name": "srsinst.uga",
+      "vendor": "Stanford Research Systems",
+      "version": "0.1.0",
+      "license": "MIT",
+      "models": "SRS UGA（依赖 srsinst.rga）",
+      "category": "电子测试测量-型号专用",
+      "requires": "numpy/scipy/srsgui/srsinst.rga；接口见官方 README",
+      "python": ">=3.7",
+      "platform": "any",
+      "docs": "https://github.com/thinkSRS/srsinst.uga",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "srsgui (>=0.4.0)",
+        "srsinst.rga (>=0.3.3)"
+      ]
+    },
+    {
+      "name": "stcrestclient",
+      "vendor": "VIAVI Solutions",
+      "version": "1.9.10",
+      "license": "MIT",
+      "models": "Spirent TestCenter 机箱/服务器及其 ReST API；部分批量能力需 TestCenter 5.12+",
+      "category": "电子测试测量-射频/网络",
+      "requires": "HTTP ReST 到 TestCenter/LabServer；需相应许可；非 VISA",
+      "python": "",
+      "platform": "any",
+      "docs": "https://github.com/Viavi-TestCenter/py-stcrestclient",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "requests>=2.7",
+        "tciqrestclient>=0.1.0"
+      ]
+    },
+    {
+      "name": "tekhsi",
+      "vendor": "Tektronix",
+      "version": "1.3.0",
+      "license": "Apache-2.0",
+      "models": "4 Series B MSO、5 Series MSO/5 Series B MSO/5 Series MSO (LP)、6 Series MSO/6 Series B MSO/6 Series LPD；固件须支持 HSI",
+      "category": "电子测试测量-高速波形传输",
+      "requires": "gRPC over LAN（grpcio/protobuf/TLS），numpy/scipy/tm_data_types；64 位 Python；不依赖 PyVISA",
+      "python": ">=3.11.5,<3.16",
+      "platform": "any",
+      "docs": "https://tekhsi.readthedocs.io/stable/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "colorlog (>=6.9,<7.0)",
+        "cryptography (>=42.0.0)",
+        "grpcio (>=1.66,<2.0)",
+        "grpcio-tools (>=1.66,<2.0)",
+        "numpy (>=2.0,<3.0)",
+        "protobuf (>=7.35,<8.0)",
+        "python-dateutil (>=2.8,<3.0)",
+        "scipy (>=1.13,<2.0)",
+        "tm_data_types (>=0.6.0,<0.7.0)",
+        "typing_extensions (>=4.12,<5.0)",
+        "tzlocal (>=5.2,<6.0)"
+      ]
+    },
+    {
+      "name": "tm-data-types",
+      "vendor": "Tektronix",
+      "version": "0.6.0",
+      "license": "Apache-2.0",
+      "models": "不控制任何仪器；读写 Tektronix WFM、CSV 等波形文件，与 tm_devices / TekHSI 配套",
+      "category": "电子测试测量-波形/数据格式",
+      "requires": "无 VISA；NumPy/SciPy/Pydantic 等纯数据处理，Python >=3.11,<3.16",
+      "python": ">=3.11,<3.16",
+      "platform": "any",
+      "docs": "https://tm-data-types.readthedocs.io/stable/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "bidict (>=0.23.1,<0.24.0)",
+        "certifi (>=2026.7.22)",
+        "numba (>=0.68.0,<0.69.0)",
+        "numpy (>=2.0,<3.0)",
+        "pydantic (>=2.7,<3.0)",
+        "python-dateutil (>=2.8,<3.0)",
+        "scipy (>=1.13,<2.0)"
+      ]
+    },
+    {
+      "name": "tm_devices",
+      "vendor": "Tektronix",
+      "version": "3.8.0",
+      "license": "Apache-2.0",
+      "models": "Tektronix 多系列 MSO/DPO/MDO、TekScope PC、AFG/AWG；大量 Keithley SMU（2450/2460/2601B/2602B/2651A 等）、DMM6500/7510、DAQ6510、SS3706A 等（以官方支持表为准）",
+      "category": "电子测试测量-通用控制",
+      "requires": "USB/LAN/GPIB/串口；PyVISA + PyVISA-Py、PyUSB、pyvicp、pyserial、gpib-ctypes；不强制 TekVISA",
+      "python": ">=3.11.5,<3.16",
+      "platform": "any",
+      "docs": "https://tm-devices.readthedocs.io/stable/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "colorlog (>=6.9,<7.0)",
+        "dc-schema (>=0.0.8,<0.1.0)",
+        "gpib-ctypes (>=0.3,<1.0)",
+        "jsonschema[format-nongpl] (>=4.23,<5.0)",
+        "libusb-package (>=1.0,!=1.0.26.2,!=1.0.26.3,<2.0)",
+        "packaging (>=24.0)",
+        "psutil (>=6.0.0)",
+        "pyserial (>=3.5,<4.0)",
+        "python-dateutil (>=2.8,<3.0)",
+        "pyusb (>=1.2,<2.0)",
+        "pyvicp (>=1.1,<2.0)",
+        "pyvisa (>=1.12,<2.0)",
+        "pyvisa-py (>=0.7,<1.0)",
+        "pyvisa-sim (>=0.6,<1.0)",
+        "pyyaml (>=6.0,<7.0)",
+        "requests (>=2.31,<3.0)",
+        "tomli (>=2.0,<3.0)",
+        "tomli-w (>=1.0,<2.0)",
+        "typing-extensions (>=4.10,<5.0)",
+        "tzlocal (>=5.2,<6.0)",
+        "urllib3 (>=2.0,<3.0)",
+        "zeroconf (>=0.148,<1.0)"
+      ]
+    },
+    {
+      "name": "vmbpy",
+      "vendor": "Allied Vision",
+      "version": "1.2.3",
+      "license": "BSD-2-Clause（PyPI 元数据）",
+      "models": "Vimba X 支持的 Allied Vision 相机（接口取决于型号）",
+      "category": "专业仪器-光学/相机",
+      "requires": "需安装 Vimba X runtime；支持 Windows x64、Linux x64/aarch64 等（以版本文档为准）",
+      "python": ">=3.10",
+      "platform": "win_amd64",
+      "docs": "https://docs.alliedvision.com/vimba_x/installation.html",
+      "bundled": false,
+      "verified": true,
+      "dependencies": []
+    },
+    {
+      "name": "zhinst",
+      "vendor": "Zurich Instruments",
+      "version": "26.10.0",
+      "license": "MIT（组件）",
+      "models": "LabOne 支持的所有 Zurich Instruments 设备（UHFLI、MFLI、HF2LI、HDAWG、SHFQA/SHFSG/SHFQC、PQSC、QHub 等）",
+      "category": "专业仪器-量子/锁相",
+      "requires": "LabOne Data Server（ziServer）；不是 PyVISA；官方元包当前固定 zhinst-core/toolkit 的配套版本",
+      "python": ">=3.10",
+      "platform": "any",
+      "docs": "https://docs.zhinst.com/labone_api_user_manual",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "zhinst.core==26.10.0.988",
+        "zhinst.utils==0.7.2",
+        "zhinst.toolkit==1.4.0"
+      ]
+    },
+    {
+      "name": "zhinst-core",
+      "vendor": "Zurich Instruments",
+      "version": "26.10.0.988",
+      "license": "MIT",
+      "models": "LabOne 支持的 ZI 设备（同上）",
+      "category": "专业仪器-量子/锁相",
+      "requires": "经 LabOne Data Server；二进制扩展依赖 numpy 等；不是 PyVISA",
+      "python": ">=3.10",
+      "platform": "win_amd64",
+      "docs": "https://docs.zhinst.com/labone_api_user_manual",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "typing-extensions",
+        "numpy>=1.26.0"
+      ]
+    },
+    {
+      "name": "zhinst-toolkit",
+      "vendor": "Zurich Instruments",
+      "version": "1.6.0",
+      "license": "MIT",
+      "models": "官方称适用于可连接的 LabOne 支持的 ZI 设备，重点覆盖 HDAWG、SHFQA/SHFSG/SHFQC、UHFLI、QHub 等",
+      "category": "专业仪器-量子/锁相",
+      "requires": "LabOne Data Server；依赖 zhinst-core/zhinst-utils/numpy/jsonref/jsonschema 等；Python>=3.11；不是 PyVISA",
+      "python": ">=3.11",
+      "platform": "any",
+      "docs": "https://docs.zhinst.com/zhinst-toolkit/en/latest/",
+      "bundled": false,
+      "verified": true,
+      "dependencies": [
+        "jsonref>=0.2",
+        "jsonschema>=3.2.0",
+        "numpy>=1.13",
+        "pyelftools>=0.29",
+        "typing-extensions>=4.1.1",
+        "zhinst-core>=25.04",
+        "zhinst-utils>=0.4.0"
+      ]
+    }
+  ],
+  "files": 80,
+  "verifiedFiles": 80,
+  "repositories": 76
+}

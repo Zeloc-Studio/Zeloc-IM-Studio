@@ -1,0 +1,30 @@
+.supply-overview { display: flex; flex-wrap: wrap; gap: 8px; min-height: 100%; }
+.supply-overview > .instrument-channel-grid { flex: 8 1 380px; min-width: 0; }
+.supply-overview .output-channel { flex-basis: 120px; flex-shrink: 1; }
+/* 操作反馈的长短不改变总控列宽，避免写入时通道和按键跳位。 */
+.supply-overview > .supply-master { flex: 1 1 312px; }
+.supply-console > .supply-master { margin-block-end: 10px; }
+.panel.supply-master {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap;
+  padding: 6px 9px; font-size: 12px; overflow-wrap: anywhere;
+}
+.supply-master-state { display: grid; gap: 3px; }
+.supply-master-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.supply-master-actions .button { padding-inline: 10px; min-height: 34px; height: auto; max-width: 100%; white-space: normal; }
+.supply-master > [role='status'] { flex-basis: 100%; }
+.supply-controls { display: grid; min-width: 0; gap: 10px; padding-block-start: 12px; }
+.supply-controls :is(form, .supply-switches) { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+.supply-controls .supply-switches { align-items: center; justify-content: space-between; }
+.supply-controls label { flex: 1 1 165px; min-width: 0; display: grid; gap: 5px; }
+.supply-controls :is(h3, label) { font-size: 12px; }
+.supply-controls :is(label, h3, span) { overflow-wrap: anywhere; }
+.supply-controls input {
+  min-width: 0; width: 100%; height: 34px; padding-inline: 8px;
+  color: var(--text); background: var(--input, var(--app)); border: 1px solid var(--line);
+}
+.supply-controls input:disabled, .supply-controls input:read-only { opacity: .65; }
+.supply-controls input[aria-invalid='true'] { border-color: var(--danger); }
+.supply-controls .button { max-width: 100%; height: auto; min-height: 34px; white-space: normal; overflow-wrap: anywhere; }
+.supply-console .supply-hint { margin: 10px 0 0; overflow-wrap: anywhere; }
+.supply-console .supply-readings { grid-template-columns: repeat(auto-fit, minmax(min(205px, 100%), 1fr)); }
+.supply-console .supply-readings > div { min-width: 0; }

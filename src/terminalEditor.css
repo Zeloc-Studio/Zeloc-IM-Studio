@@ -1,0 +1,84 @@
+.terminal-command-editor {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 31px;
+  border-radius: min(6px, var(--ui-corner-radius));
+  background: var(--input, var(--app));
+}
+
+.command-form .terminal-command-input,
+.terminal-command-mirror {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0 7px;
+  border: 1px solid transparent;
+  font: 11px/29px var(--mono);
+  font-variant-ligatures: none;
+  letter-spacing: normal;
+}
+
+.command-form .terminal-command-input {
+  display: block;
+  position: relative;
+  border-color: var(--line);
+  border-radius: inherit;
+  background: transparent;
+  color: transparent;
+  caret-color: var(--text);
+}
+
+.terminal-command-input::placeholder { color: var(--muted); }
+.terminal-command-input::selection { color: var(--on-accent); background: var(--accent-solid); }
+
+.terminal-command-mirror {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--text);
+  white-space: pre;
+}
+
+.terminal-command-suggestions {
+  position: absolute;
+  z-index: 5;
+  inset: calc(100% + 4px) 0 auto;
+  max-height: 195px;
+  overflow: auto;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: min(7px, var(--ui-corner-radius));
+  background: var(--panel);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--shadow-ink) 18%, transparent);
+  list-style: none;
+}
+
+.terminal-command-suggestions > li {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  gap: 7px;
+  padding: 5px 7px;
+  border-radius: min(4px, var(--ui-corner-radius));
+  cursor: pointer;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.terminal-command-suggestions > li:hover,
+.terminal-command-suggestions > li[aria-selected='true'] { background: var(--accent-fill); }
+.terminal-command-suggestions code { font-family: var(--mono); }
+.terminal-command-suggestions li > span { color: var(--muted); }
+
+.terminal-token-header { color: var(--accent); }
+.terminal-token-query { color: var(--teal); }
+.terminal-token-number { color: var(--sky, var(--accent)); }
+.terminal-token-string { color: var(--amber); }
+.terminal-token-separator { color: var(--muted); }
+
+@media (forced-colors: active) {
+  .terminal-command-mirror { display: none; }
+  .command-form .terminal-command-input { color: CanvasText; caret-color: CanvasText; }
+}

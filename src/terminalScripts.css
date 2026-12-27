@@ -1,0 +1,17 @@
+.terminal-scripts { border-top: 1px solid var(--line); padding-top: 10px; }
+.terminal-scripts > summary { cursor: pointer; }
+.terminal-scripts > summary span { color: var(--muted); }
+.terminal-scripts-content { display: grid; gap: 8px; margin-top: 8px; }
+.terminal-script-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.terminal-script-tools select { min-width: 140px; max-width: 100%; }
+.terminal-script-dialog .editor { display: grid; gap: 10px; }
+.terminal-script-dialog textarea { min-height: 140px; width: 100%; resize: vertical; }
+.terminal-script-dialog h3 { margin-top: 12px; }
+.terminal-script-review {
+  max-height: 36vh;
+  overflow: auto;
+  padding: 10px;
+  border: 1px solid var(--line);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

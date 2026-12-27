@@ -1,0 +1,24 @@
+.meter-statistics {
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+.meter-statistics header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.meter-statistics h3 { margin: 0; font-size: 1em; }
+.meter-statistics header .muted { flex: 1 1 230px; font-size: .92em; }
+.meter-statistics header .button, .meter-impedance .button { min-height: 28px; height: auto; white-space: normal; }
+.meter-statistics dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 1fr));
+  gap: 6px 10px;
+  margin: 6px 0 0;
+}
+.meter-statistics dt { color: var(--muted); font-size: .92em; }
+.meter-statistics dd { margin: 2px 0 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }

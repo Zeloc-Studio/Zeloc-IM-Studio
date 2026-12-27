@@ -1,0 +1,18 @@
+.modal.driver-studio { width: min(780px, 94vw); }
+.driver-studio fieldset, .driver-package, .driver-confirm { display:grid; gap:10px; min-width:0; padding:0; margin:0; border:none; }
+.driver-studio fieldset > label { display:grid; gap:5px; }
+.driver-studio :is(textarea,select) { width:100%; max-width:100%; min-width:0; padding:6px 8px; background:var(--panel); color:var(--text); border:1px solid var(--line); }
+.driver-studio textarea { resize:vertical; margin-top:6px; }
+.driver-studio summary { cursor:pointer; }
+.driver-studio { overflow-wrap:anywhere; }
+.driver-studio p { line-height:1.5; margin:0; font-size:12px; }
+.driver-studio fieldset > p:not(.form-error), .driver-package p { color:var(--muted); }
+.driver-tools { display:flex; flex-wrap:wrap; gap:8px; align-items:center; min-width:0; }
+.driver-tools select { width:auto; }
+.driver-tools .button { white-space:normal; height:auto; min-height:32px; }
+.driver-row { display:grid; grid-template-columns:1fr 1.7fr 1.2fr; gap:8px; padding-top:8px; border-top:1px solid var(--line); min-width:0; font-size:12px; }
+.driver-row code { color:var(--accent); }
+.driver-package, .driver-confirm { padding:12px; border:1px solid var(--line); border-radius:var(--ui-corner-radius); }
+.driver-confirm, .driver-studio [role=status] { margin-top:10px; background:var(--accent-fill); border:1px solid var(--accent-line); padding:10px; }
+.driver-confirm { position:sticky; bottom:0; background:var(--panel); }
+@media (max-width:600px) { .driver-row { grid-template-columns:1fr; gap:4px; } }

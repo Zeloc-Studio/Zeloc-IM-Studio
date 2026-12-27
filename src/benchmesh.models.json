@@ -1,0 +1,1976 @@
+[
+  {
+    "vendor": "Aim-TTi",
+    "model": "CPX400DP",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tti_cpx/cpx400dp"
+  },
+  {
+    "vendor": "Aim-TTi",
+    "model": "MX100TP",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tti_mx/mx100tp"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4055B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4050b/4055b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4054B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4050b/4054b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4053B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4050b/4053b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4050B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4050b/4050b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4064B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4060b/4064b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4063B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4060b/4063b"
+  },
+  {
+    "vendor": "B&K Precision",
+    "model": "4062B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/bk_4060b/4062b"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-20M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-20m"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-30M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-30m"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-40M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-40m"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-50M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-50m"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-60M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-60m"
+  },
+  {
+    "vendor": "FeelTech",
+    "model": "FY6900-100M",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/feeltech_fy6900/fy6900-100m"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2005",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2005"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2012",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2012"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2025",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2025"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2105",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2105"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2112",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2112"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2125",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2000/afg-2125"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-2225",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg2225/afg-2225"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-3051",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg3000/afg-3051"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "AFG-3081",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/gwinstek_afg3000/afg-3081"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDM8342",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/gwinstek_gdm8300/gdm8342"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDM8341",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/gwinstek_gdm8300/gdm8341"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDM8351",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/gwinstek_gdm8300/gdm8351"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDM9061",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/gwinstek_gdm9000/gdm9061"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDM9060",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/gwinstek_gdm9000/gdm9060"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDS-1054B",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/gwinstek_gds1000b/gds-1054b"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDS-1072B",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/gwinstek_gds1000b/gds-1072b"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDS-1074B",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/gwinstek_gds1000b/gds-1074b"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDS-1102B",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/gwinstek_gds1000b/gds-1102b"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GDS-1104B",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/gwinstek_gds1000b/gds-1104b"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-3303D",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpd3303d/gpd-3303d"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-2303S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpd/gpd-2303s"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-3303S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpd/gpd-3303s"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPD-4303S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpd/gpd-4303s"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPP-1326",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpp/gpp-1326"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPP-2323",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpp/gpp-2323"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPP-3323",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpp/gpp-3323"
+  },
+  {
+    "vendor": "GW Instek",
+    "model": "GPP-4323",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/gwinstek_gpp/gpp-4323"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDG2032B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/hantek_hdg2000b/hdg2032b"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDG2062B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/hantek_hdg2000b/hdg2062b"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDG2082B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/hantek_hdg2000b/hdg2082b"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDG2102B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/hantek_hdg2000b/hdg2102b"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDM3055",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/hantek_hdm3000/hdm3055"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDM3065",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/hantek_hdm3000/hdm3065"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "HDM3075",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/hantek_hdm3000/hdm3075"
+  },
+  {
+    "vendor": "Hantek",
+    "model": "PPS2320A",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/hantek_pps/pps2320a"
+  },
+  {
+    "vendor": "Agilent",
+    "model": "34401A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/agilent_34401a/34401a"
+  },
+  {
+    "vendor": "Juntek",
+    "model": "DPM8605",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/juntek_dpm86xx/dpm8605"
+  },
+  {
+    "vendor": "Juntek",
+    "model": "DPM8608",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/juntek_dpm86xx/dpm8608"
+  },
+  {
+    "vendor": "Juntek",
+    "model": "DPM8616",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/juntek_dpm86xx/dpm8616"
+  },
+  {
+    "vendor": "Juntek",
+    "model": "DPM8624",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/juntek_dpm86xx/dpm8624"
+  },
+  {
+    "vendor": "Juntek",
+    "model": "DPM8650",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/juntek_dpm86xx/dpm8650"
+  },
+  {
+    "vendor": "Keithley",
+    "model": "DMM6500",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keithley_dmm6500/dmm6500"
+  },
+  {
+    "vendor": "Keithley",
+    "model": "2000",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keithley_2000/2000"
+  },
+  {
+    "vendor": "Keithley",
+    "model": "2100",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keithley_2100/2100"
+  },
+  {
+    "vendor": "Keithley",
+    "model": "2110",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keithley_2110/2110"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33220A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33220a/33220a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33210A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33220a/33210a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33509B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33509b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33510B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33510b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33511B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33511b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33512B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33512b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33519B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33519b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33520B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33520b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33521B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33521b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33522B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33522b"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33611A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33611a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33612A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33612a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33621A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33621a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "33622A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_33500b/33622a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "EDU33211A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_edu33210/edu33211a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "EDU33212A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/keysight_edu33210/edu33212a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "EDUX1002A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/edux1002a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "EDUX1052G",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/edux1052g"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSOX1102A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dsox1102a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSOX1202G",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dsox1202g"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSOX1204G",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dsox1204g"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2002A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2002a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2004A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2004a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2012A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2012a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2014A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2014a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2022A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2022a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSO-X 2024A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dso-x-2024a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSOX3000T",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dsox3000t"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "DSOX3000T 2ch",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/keysight_infiniivision/dsox3000t-2ch"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "34461A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keysight_truevolt/34461a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "34460A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keysight_truevolt/34460a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "34465A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keysight_truevolt/34465a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "34470A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keysight_truevolt/34470a"
+  },
+  {
+    "vendor": "Keysight",
+    "model": "U3606B",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/keysight_u3606/u3606b"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA3003P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka3003p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA3005P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka3005p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KD3005P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/kd3005p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA3010P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka3010p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA6002P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka6002p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA6003P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka6003p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA6005P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka6005p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KD6005P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/kd6005p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA3303P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka3303p"
+  },
+  {
+    "vendor": "KORAD",
+    "model": "KA3305P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ka3305p"
+  },
+  {
+    "vendor": "Velleman",
+    "model": "PS3005D",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/korad_ka/ps3005d"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3102",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs_10ma/hcs-3102"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3104",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs_10ma/hcs-3104"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3204/1685B",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs_10ma/hcs-3204-1685b"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3100",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3100"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3150",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3150"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3200/1688B",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3200-1688b"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3202/1687B",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3202-1687b"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3300",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3300"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3302",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3302"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3304",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3304"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3400",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3400"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3402",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3402"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3404",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3404"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3600",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3600"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3602",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3602"
+  },
+  {
+    "vendor": "Manson",
+    "model": "HCS-3604",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/manson_hcs/hcs-3604"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE2070",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge2070"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE2035",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge2035"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE3032",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge3032"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE3062",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge3062"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE3031",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge3031"
+  },
+  {
+    "vendor": "OWON",
+    "model": "DGE3061",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_dge/dge3061"
+  },
+  {
+    "vendor": "OWON",
+    "model": "ODP3033",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_odp/odp3033"
+  },
+  {
+    "vendor": "OWON",
+    "model": "ODP3063",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_odp/odp3063"
+  },
+  {
+    "vendor": "OWON",
+    "model": "ODP6033",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_odp/odp6033"
+  },
+  {
+    "vendor": "OWON",
+    "model": "ODP3122",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_odp/odp3122"
+  },
+  {
+    "vendor": "OWON",
+    "model": "ODP6062",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_odp/odp6062"
+  },
+  {
+    "vendor": "OWON",
+    "model": "P4305",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_p4000/p4305"
+  },
+  {
+    "vendor": "OWON",
+    "model": "P4603",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_p4000/p4603"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE3051",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe3051"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE3102",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe3102"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE3103",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe3103"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE6053",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe6053"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE6102",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe6102"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPE6103",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/spe6103"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SP3103",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/sp3103"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SP6103",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/sp6103"
+  },
+  {
+    "vendor": "Kiprim",
+    "model": "DC310S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/dc310s"
+  },
+  {
+    "vendor": "Kiprim",
+    "model": "DC605S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/dc605s"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SP/SPE/SPS",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spe/sp-spe-sps"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPM3103",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_spm/spm3103"
+  },
+  {
+    "vendor": "OWON",
+    "model": "SPM3103",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/owon_spm/spm3103"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG2035",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg2035"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG2060",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg2060"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG2080",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg2080"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG2100",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg2100"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG3082",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg3082"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG3102",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg3102"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG3162",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg3162"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG3202",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg3202"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDG3252",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/owon_xdg/xdg3252"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM1241",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm/xdm1241"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM1041",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm/xdm1041"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM1141",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm/xdm1141"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM2041",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm/xdm2041"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM3051",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm3000/xdm3051"
+  },
+  {
+    "vendor": "OWON",
+    "model": "XDM3041",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/owon_xdm3000/xdm3041"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6006",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6006/rd6006"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RK6006",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6006/rk6006"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6006P",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6006p/rd6006p"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6012",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6012/rd6012"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6018",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6012/rd6018"
+  },
+  {
+    "vendor": "Riden",
+    "model": "RD6024",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/riden_rd6012/rd6024"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG1022Z",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg1000z/dg1022z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG1032Z",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg1000z/dg1032z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG1062Z",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg1000z/dg1062z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG2052",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg2000/dg2052"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG2072",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg2000/dg2072"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG2102",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg2000/dg2102"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG4062",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg4000/dg4062"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG4102",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg4000/dg4102"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG4162",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg4000/dg4162"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG4202",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg4000/dg4202"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG811",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg811"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG812",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg812"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG821",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg821"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG822",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg822"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG831",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg831"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG832",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg832"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG952",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg952"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG972",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg972"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DG992",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/rigol_dg800/dg992"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1072",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1072"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1074",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1074"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1102",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1102"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1104",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1104"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1202",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1202"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO1204",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho1204"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO4204",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho4204"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO4404",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho4404"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO4804",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho1000/dho4804"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO804",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho804"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO802",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho802"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO814",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho814"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO812",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho812"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO914",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho914"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DHO924",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_dho800/dho924"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DM3058",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/rigol_dm3000/dm3058"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DM3058E",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/rigol_dm3000/dm3058e"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DM3068",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/rigol_dm3000/dm3068"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DM858",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/rigol_dm858/dm858"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DM858E",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/rigol_dm858/dm858e"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP711",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp700/dp711"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP712",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp700/dp712"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP832A",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp832a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP832",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp832"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP831A",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp831a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP831",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp831"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP821A",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp821a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP821",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp821"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP811A",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp811a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DP811",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/rigol_dp800/dp811"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS2102A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/ds2102a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS2202A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/ds2202a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS2302A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/ds2302a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO2102A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/mso2102a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO2202A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/mso2202a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO2302A",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds2000a/mso2302a"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS1054Z",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/ds1054z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS1074Z",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/ds1074z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS1104Z",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/ds1104z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO1074Z",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/mso1074z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO1104Z",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/mso1104z"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS1102Z-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/ds1102z-e"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "DS1202Z-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_ds1000z/ds1202z-e"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5072",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5072"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5074",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5074"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5102",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5102"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5104",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5104"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5204",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5204"
+  },
+  {
+    "vendor": "RIGOL",
+    "model": "MSO5354",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/rigol_mso5000/mso5354"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG1062X Plus",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg1000x/sdg1062x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG1032X Plus",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg1000x/sdg1032x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG1022X Plus",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg1000x/sdg1022x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG1062X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg1000x/sdg1062x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG1032X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg1000x/sdg1032x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG2122X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg2000x/sdg2122x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG2082X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg2000x/sdg2082x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG2042X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg2000x/sdg2042x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG6052X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg6000x/sdg6052x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG6032X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg6000x/sdg6032x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDG6022X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/siglent_sdg6000x/sdg6022x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDM3055",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/siglent_sdm3000/sdm3055"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDM3045X",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/siglent_sdm3000/sdm3045x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDM3065X",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/siglent_sdm3000/sdm3065x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDM4065A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/siglent_sdm4000/sdm4065a"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDM4055A",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/siglent_sdm4000/sdm4055a"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1102X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xhd/sds1102x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1104X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xhd/sds1104x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1202X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xhd/sds1202x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1204X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xhd/sds1204x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1104X-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xe/sds1104x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1204X-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xe/sds1204x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1052X-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xe/sds1052x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1102X-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xe/sds1102x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS1202X-E",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds1000xe/sds1202x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2104X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xhd/sds2104x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2204X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xhd/sds2204x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2354X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xhd/sds2354x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2504X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xhd/sds2504x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2102X Plus",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xplus/sds2102x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2104X Plus",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xplus/sds2104x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2202X Plus",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xplus/sds2202x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2204X Plus",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xplus/sds2204x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS2354X Plus",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds2000xplus/sds2354x-plus"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS804X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds800xhd/sds804x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS814X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds800xhd/sds814x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SDS824X HD",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/siglent_sds800xhd/sds824x-hd"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD1168X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd1000x/spd1168x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD1305X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd1000x/spd1305x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD3303X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd3303x/spd3303x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD3303X-E",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd3303x/spd3303x-e"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD3303C",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd3303x/spd3303c"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD4323X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd4000x/spd4323x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD4121X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd4000x/spd4121x"
+  },
+  {
+    "vendor": "SIGLENT",
+    "model": "SPD4306X",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/siglent_spd4000x/spd4306x"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "AFG1022",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/tek_afg1000/afg1022"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "AFG1062",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/tek_afg1000/afg1062"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "DMM4050",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/tektronix_dmm4000/dmm4050"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "DMM4040",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/tektronix_dmm4000/dmm4040"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "TBS1052C",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/tektronix_tbs1000c/tbs1052c"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "TBS1072C",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/tektronix_tbs1000c/tbs1072c"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "TBS1102C",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/tektronix_tbs1000c/tbs1102c"
+  },
+  {
+    "vendor": "Tektronix",
+    "model": "TBS1202C",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/tektronix_tbs1000c/tbs1202c"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2535",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2535"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2540",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2540"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2545",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2545"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2550",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2550"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2705",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2705"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2710",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2710"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2930",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2930"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-2940",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-2940"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-13320",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-13320"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-13330",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-13330"
+  },
+  {
+    "vendor": "TENMA",
+    "model": "72-13360",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/tenma_72/72-13360"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UPO2072CS",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/unit_upo2000/upo2072cs"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UPO2102CS",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/unit_upo2000/upo2102cs"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UPO2104CS",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/unit_upo2000/upo2104cs"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "MSO2102CS",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/unit_upo2000/mso2102cs"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "MSO2104CS",
+    "kind": "scope",
+    "url": "https://benchmesh.online/instruments/unit_upo2000/mso2104cs"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP3305S",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp3000s/udp3305s"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP3305S-E",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp3000s/udp3305s-e"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP6720",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp6700/udp6720"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP6721",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp6700/udp6721"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP6722",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp6700/udp6722"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP6730",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp6700/udp6730"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UDP6731",
+    "kind": "supply",
+    "url": "https://benchmesh.online/instruments/unit_udp6700/udp6731"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UT8805E",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/unit_ut8805e/ut8805e"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UT8806E",
+    "kind": "dmm",
+    "url": "https://benchmesh.online/instruments/unit_ut8806e/ut8806e"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG1022X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg1000x/utg1022x"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG1042X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg1000x/utg1042x"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG1000X",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg1000x/utg1000x"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG2062B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg2000b/utg2062b"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG2082B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg2000b/utg2082b"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG2122B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg2000b/utg2122b"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG2000B",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg2000b/utg2000b"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG4082A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg4000a/utg4082a"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG4122A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg4000a/utg4122a"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG4162A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg4000a/utg4162a"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG4202A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg4000a/utg4202a"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG4000A",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg4000a/utg4000a"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG932E",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg900e/utg932e"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG962E",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg900e/utg962e"
+  },
+  {
+    "vendor": "UNI-T",
+    "model": "UTG900E",
+    "kind": "generator",
+    "url": "https://benchmesh.online/instruments/unit_utg900e/utg900e"
+  }
+]

@@ -1,0 +1,18 @@
+.storage-settings-section { display: grid; gap: 9px; }
+.storage-settings :is(label, p, code) { min-width: 0; overflow-wrap: anywhere; }
+.storage-settings label { display: grid; gap: 5px; color: var(--muted); font-size: 12px; }
+.storage-settings input {
+  width: 100%; min-width: 0; min-height: 33px; padding: 4px 7px;
+  background: var(--input, var(--app)); color: var(--text); border: 1px solid var(--line);
+}
+.storage-settings [aria-invalid='true'] { border-color: var(--danger); }
+.storage-settings-quantity, .storage-settings-directory {
+  display: flex; flex-wrap: wrap; align-items: end; gap: 6px 10px;
+}
+.storage-settings-quantity label { flex: 0 1 140px; }
+.storage-settings-quantity p { flex: 1 1 220px; align-self: end; }
+.storage-settings-directory label { flex: 1 1 235px; }
+.storage-settings-location { display: grid; gap: 4px; font-size: 11px; }
+.storage-settings-location code { font-family: var(--mono); color: var(--text); user-select: text; }
+.storage-settings-confirm { display: grid; gap: 8px; padding: 9px; border: 1px solid var(--danger-line); }
+.storage-settings-save { align-items: center; }

@@ -1,0 +1,230 @@
+{
+  "format": "labdeck.theme",
+  "version": 2,
+  "name": "默认",
+  "palette": {
+    "accent": "#a6d3ed",
+    "background": "#08090b",
+    "colors": {
+      "bar": "#08090b",
+      "header": "#15181d",
+      "sidebar": "#15181d",
+      "input": "#08090b",
+      "panel": "#15181d",
+      "raised": "#15181d",
+      "text": "#f2f2f7",
+      "muted": "#d1d1d6",
+      "dim": "#d1d1d6",
+      "line": "#3a3a3c",
+      "strong-line": "#48484a",
+      "selection": "#a6d3ed",
+      "teal": "#6ee7b7",
+      "sky": "#8cc8ff",
+      "amber": "#ffcc66",
+      "danger": "#ff8a8f",
+      "danger-fill": "#321a1e",
+      "accent-line": "#677a86",
+      "accent-fill": "#262e36",
+      "accent-trim": "#829eaf"
+    },
+    "instruments": {
+      "dmm": {
+        "colors": {
+          "screen-bg": "#050608",
+          "screen-border": "#282d36",
+          "screen-grid": "#181a1f",
+          "screen-axis": "#3a3f48",
+          "screen-muted": "#8c929d",
+          "screen-text": "#f1f4f8",
+          "screen-cursor": "#ffc20d",
+          "ch1": "#90e174",
+          "ch2": "#79c9ff",
+          "ch3": "#c084fc",
+          "ch4": "#6ee7b7"
+        },
+        "readouts": {
+          "vfd": {
+            "background": "#050608",
+            "border": "#004433",
+            "digits": "#00ffee",
+            "unit": "#00ffee",
+            "glow": "#00ffee",
+            "inactive": "#004433"
+          }
+        }
+      },
+      "supply": {
+        "colors": {
+          "screen-bg": "#050608",
+          "screen-border": "#282d36",
+          "screen-grid": "#181a1f",
+          "screen-axis": "#3a3f48",
+          "screen-muted": "#8c929d",
+          "screen-text": "#f1f4f8",
+          "screen-cursor": "#ffc20d",
+          "ch1": "#f2dc62",
+          "ch2": "#90e174",
+          "ch3": "#79c9ff",
+          "ch4": "#fb93c8"
+        },
+        "readouts": {
+          "vfd": {
+            "background": "#050608",
+            "border": "#282d36"
+          },
+          "matrix": {
+            "digits": "#ffc20d",
+            "unit": "#ffc20d",
+            "glow": "#ffc20d",
+            "border": "#403817"
+          }
+        },
+        "display": "matrix"
+      },
+      "scope": {
+        "colors": {
+          "screen-bg": "#050608",
+          "screen-border": "#282d36",
+          "screen-grid": "#181a1f",
+          "screen-axis": "#3a3f48",
+          "screen-muted": "#8c929d",
+          "screen-text": "#f1f4f8",
+          "screen-cursor": "#ffc20d",
+          "ch1": "#f2dc62",
+          "ch2": "#90e174",
+          "ch3": "#79c9ff",
+          "ch4": "#fb93c8"
+        },
+        "readouts": {
+          "vfd": {
+            "background": "#050608",
+            "border": "#282d36"
+          },
+          "oled": {
+            "border": "#48484a"
+          }
+        },
+        "display": "oled"
+      },
+      "generator": {
+        "colors": {
+          "screen-bg": "#050608",
+          "screen-border": "#282d36",
+          "screen-grid": "#181a1f",
+          "screen-axis": "#3a3f48",
+          "screen-muted": "#8c929d",
+          "screen-text": "#f1f4f8",
+          "screen-cursor": "#ffc20d",
+          "ch1": "#90e174",
+          "ch2": "#79c9ff",
+          "ch3": "#c084fc",
+          "ch4": "#6ee7b7"
+        },
+        "readouts": {
+          "vfd": {
+            "background": "#050608",
+            "border": "#282d36"
+          },
+          "nixie": {
+            "glow": "#ff5417",
+            "digits": "#ffb45d",
+            "unit": "#ffb45d",
+            "border": "#604531",
+            "inactive": "#604531"
+          }
+        },
+        "display": "nixie"
+      }
+    },
+    "workflow": {
+      "canvas": "#090a0d",
+      "grid": "#181a1f",
+      "panel": "#131417",
+      "node": "#1a1c20",
+      "border": "#474b54",
+      "text": "#f3f4f6",
+      "muted": "#bac0ca",
+      "edge": "#9aa6b5",
+      "instrument": "#6db4ff",
+      "flow": "#ffcc66",
+      "analysis": "#c084fc",
+      "selection": "#6db4ff",
+      "running": "#ffcc66",
+      "success": "#6ee7b7",
+      "failure": "#ff8a8f",
+      "trace": "#6db4ff",
+      "trace-secondary": "#ff7a80"
+    },
+    "workbench": {
+      "charts": {
+        "analysis": {
+          "colors": {
+            "screen-bg": "#050608",
+            "screen-border": "#282d36",
+            "screen-grid": "#181a1f",
+            "screen-axis": "#3a3f48",
+            "screen-muted": "#8c929d",
+            "screen-text": "#f1f4f8",
+            "screen-cursor": "#ffa100",
+            "a": "#90e174",
+            "b": "#ff7a80",
+            "c": "#c084fc",
+            "d": "#6ee7b7"
+          },
+          "trace": {
+            "render": "points",
+            "mask": true
+          }
+        },
+        "waveform": {
+          "colors": {
+            "screen-bg": "#050608",
+            "screen-border": "#282d36",
+            "screen-grid": "#181a1f",
+            "screen-axis": "#3a3f48",
+            "screen-muted": "#8c929d",
+            "screen-text": "#f2f2f7",
+            "screen-cursor": "#ffa100",
+            "a": "#f2dc62",
+            "b": "#90e174",
+            "c": "#79c9ff",
+            "d": "#fb93c8"
+          },
+          "trace": {
+            "sinc": false
+          }
+        },
+        "math": {
+          "colors": {
+            "screen-bg": "#050608",
+            "screen-border": "#282d36",
+            "screen-grid": "#181a1f",
+            "screen-axis": "#3a3f48",
+            "screen-muted": "#8c929d",
+            "screen-text": "#f1f4f8",
+            "screen-cursor": "#ffc20d",
+            "a": "#00ffee",
+            "b": "#ff7a80",
+            "c": "#c084fc",
+            "d": "#6ee7b7"
+          },
+          "trace": {
+            "sinc": true
+          }
+        }
+      },
+      "layout": {
+        "accent": "#a6d3ed"
+      }
+    },
+    "baseScheme": "dark",
+    "cornerShape": "rounded",
+    "fontsByCorner": {
+      "rounded": {
+        "chineseFont": "Maple Mono NF CN",
+        "latinFont": "Maple Mono NF CN",
+        "monoFont": "Maple Mono NF CN"
+      }
+    }
+  }
+}

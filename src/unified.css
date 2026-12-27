@@ -1,0 +1,19 @@
+/* 工作台弹窗复用完整设备面板，固定关闭按钮，面板内部独立滚动。 */
+dialog.modal.unified-instrument-dialog {
+  width: min(1320px, 96vw);
+  max-width: 96vw;
+  max-height: 94dvh;
+}
+.unified-instrument-dialog > .modal-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: 92dvh;
+  overflow: hidden;
+}
+.unified-instrument-dialog .instrument-view {
+  overflow: auto;
+  min-height: 0;
+  height: auto;
+  max-height: calc(92dvh - 70px);
+  width: 100%;
+}

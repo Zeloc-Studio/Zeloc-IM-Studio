@@ -1,0 +1,13 @@
+.scanner-meters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: .5rem; }
+.scanner-meters .button { white-space: normal; height: auto; overflow-wrap: anywhere; padding: .6rem; }
+.meter-scanner .analysis-stats { grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); }
+.meter-scanner .analysis-stats span { white-space: normal; overflow-wrap: anywhere; }
+.record-origin { display: grid; gap: .15rem; }
+.record-origin small, .record-source-hint { color: var(--muted); }
+.record-origin small[data-origin="simulation"] { color: var(--accent); }
+.record-environment-filter { display: inline-flex; gap: .5rem; align-items: center; margin-inline-start: .75rem; }
+.record-environment-filter select { width: auto; }
+.record-source-hint { font-size: .9em; margin: 0 0 .6rem; }
+@media (max-width: 720px) {
+  .record-environment-filter { display: flex; margin: 0 0 .5rem; }
+}

@@ -1,0 +1,11 @@
+.scope-spectrum {
+  min-width: 0;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.scope-spectrum summary { cursor: pointer; }
+.scope-spectrum .tool-fields { margin-top: 10px; }
+.scope-spectrum .tool-fields > label:has(input[type="number"]) { flex-basis: 180px; }
+.scope-spectrum p { margin: 4px 0; font-size: 11px; }
+.scope-spectrum .analysis-legend { flex-wrap: wrap; }
+.scope-spectrum .analysis-chart-surface > canvas:not(.chart-cursor-layer) { min-height: 150px; }

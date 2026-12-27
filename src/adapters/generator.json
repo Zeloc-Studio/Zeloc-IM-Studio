@@ -1,0 +1,58 @@
+[
+  {
+    "id": "unit-utg1022x",
+    "kind": "generator",
+    "vendor": "UNI-T",
+    "models": ["UTG1022X"],
+    "manufacturers": ["UNI-T Technologies", "UNI-T"],
+    "series": ["UTG1000X"],
+    "channels": 2,
+    "source": "UNI-T UTG1000X Programming Manual pp.5,9,11-16 / Data Sheet pp.5-7",
+    "gaps": [
+      {"key": "modulation", "status": "unmapped", "evidence": "UTG1000X · MODE MOD"},
+      {"key": "sweep", "status": "unmapped", "evidence": "UTG1000X · MODE SWE"},
+      {"key": "burst", "status": "unmapped", "evidence": "UTG1000X · MODE BURS"}
+    ],
+    "fields": [
+      {"key": "output", "type": "enum", "query": ":CHAN{ch}:OUTP?", "write": ":CHAN{ch}:OUTP {value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "mode", "type": "enum", "query": ":CHAN{ch}:MODE?", "choices": {"CONT": ["CONTINUE"], "MOD": ["MODULATION"], "SWE": ["SWEEP"], "BURS": ["BURST"]}},
+      {"key": "waveform", "type": "enum", "query": ":CHAN{ch}:BASE:WAV?", "write": ":CHAN{ch}:BASE:WAV {value}", "choices": {"SIN": ["SINE"], "SQU": ["SQUARE"], "PULS": ["PULSE"], "RAMP": [], "NOIS": ["NOISE"], "DC": [], "ARB": []}, "requires": {"output": ["OFF"], "mode": ["CONT"]}},
+      {"key": "frequency", "type": "number", "query": ":CHAN{ch}:BASE:FREQ?", "write": ":CHAN{ch}:BASE:FREQ {value}", "unit": "Hz", "min": 0.000001, "max": 20000000, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"]}, "maxBy": {"key": "waveform", "values": {"SIN": 20000000, "SQU": 10000000, "PULS": 10000000, "RAMP": 400000}}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP", "ARB"]}},
+      {"key": "amplitudeUnit", "type": "enum", "query": ":CHAN{ch}:AMPL:UNIT?", "choices": {"VPP": [], "VRMS": [], "DBM": []}},
+      {"key": "amplitude", "type": "number", "query": ":CHAN{ch}:BASE:AMPL?", "write": ":CHAN{ch}:BASE:AMPL {value}", "min": 0.002, "max": 20, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"], "amplitudeUnit": ["VPP"]}, "unitFrom": "amplitudeUnit", "envelope": {"load": "load", "amplitude": "amplitude", "offset": "offset", "seriesOhms": 50, "peak": 10}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP", "ARB", "NOIS"]}},
+      {"key": "offset", "type": "number", "query": ":CHAN{ch}:BASE:OFFS?", "write": ":CHAN{ch}:BASE:OFFS {value}", "unit": "V", "min": -10, "max": 10, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"], "amplitudeUnit": ["VPP"]}, "envelope": {"load": "load", "amplitude": "amplitude", "offset": "offset", "seriesOhms": 50, "peak": 10}},
+      {"key": "phase", "type": "number", "query": ":CHAN{ch}:BASE:PHAS?", "write": ":CHAN{ch}:BASE:PHAS {value}", "unit": "°", "min": -360, "max": 360, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"]}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP"]}},
+      {"key": "load", "type": "number", "query": ":CHAN{ch}:LOAD?", "write": ":CHAN{ch}:LOAD {value}", "unit": "Ω", "min": 1, "max": 10000, "highImpedanceAt": 10000, "requires": {"output": ["OFF"], "mode": ["CONT"]}},
+      {"key": "duty", "type": "number", "query": ":CHAN{ch}:BASE:DUTY?", "write": ":CHAN{ch}:BASE:DUTY {value}", "unit": "%", "min": 0, "max": 100, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SQU"]}, "readRequires": {"waveform": ["SQU"]}},
+      {"key": "symmetry", "type": "number", "query": ":CHAN{ch}:RAMP:SYMM?", "write": ":CHAN{ch}:RAMP:SYMM {value}", "unit": "%", "min": 0, "max": 100, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["RAMP"]}, "readRequires": {"waveform": ["RAMP"]}}
+    ]
+  },
+  {
+    "id": "unit-utg1042x",
+    "kind": "generator",
+    "vendor": "UNI-T",
+    "models": ["UTG1042X"],
+    "manufacturers": ["UNI-T Technologies", "UNI-T"],
+    "series": ["UTG1000X"],
+    "channels": 2,
+    "source": "UNI-T UTG1000X Programming Manual pp.5,9,11-16 / Data Sheet pp.5-7",
+    "gaps": [
+      {"key": "modulation", "status": "unmapped", "evidence": "UTG1000X · MODE MOD"},
+      {"key": "sweep", "status": "unmapped", "evidence": "UTG1000X · MODE SWE"},
+      {"key": "burst", "status": "unmapped", "evidence": "UTG1000X · MODE BURS"}
+    ],
+    "fields": [
+      {"key": "output", "type": "enum", "query": ":CHAN{ch}:OUTP?", "write": ":CHAN{ch}:OUTP {value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "mode", "type": "enum", "query": ":CHAN{ch}:MODE?", "choices": {"CONT": ["CONTINUE"], "MOD": ["MODULATION"], "SWE": ["SWEEP"], "BURS": ["BURST"]}},
+      {"key": "waveform", "type": "enum", "query": ":CHAN{ch}:BASE:WAV?", "write": ":CHAN{ch}:BASE:WAV {value}", "choices": {"SIN": ["SINE"], "SQU": ["SQUARE"], "PULS": ["PULSE"], "RAMP": [], "NOIS": ["NOISE"], "DC": [], "ARB": []}, "requires": {"output": ["OFF"], "mode": ["CONT"]}},
+      {"key": "frequency", "type": "number", "query": ":CHAN{ch}:BASE:FREQ?", "write": ":CHAN{ch}:BASE:FREQ {value}", "unit": "Hz", "min": 0.000001, "max": 20000000, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"]}, "maxBy": {"key": "waveform", "values": {"SIN": 20000000, "SQU": 20000000, "PULS": 20000000, "RAMP": 1000000}}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP", "ARB"]}},
+      {"key": "amplitudeUnit", "type": "enum", "query": ":CHAN{ch}:AMPL:UNIT?", "choices": {"VPP": [], "VRMS": [], "DBM": []}},
+      {"key": "amplitude", "type": "number", "query": ":CHAN{ch}:BASE:AMPL?", "write": ":CHAN{ch}:BASE:AMPL {value}", "min": 0.002, "max": 5, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"], "amplitudeUnit": ["VPP"]}, "unitFrom": "amplitudeUnit", "envelope": {"load": "load", "amplitude": "amplitude", "offset": "offset", "seriesOhms": 50, "peak": 5}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP", "ARB", "NOIS"]}},
+      {"key": "offset", "type": "number", "query": ":CHAN{ch}:BASE:OFFS?", "write": ":CHAN{ch}:BASE:OFFS {value}", "unit": "V", "min": -5, "max": 5, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"], "amplitudeUnit": ["VPP"]}, "envelope": {"load": "load", "amplitude": "amplitude", "offset": "offset", "seriesOhms": 50, "peak": 5}},
+      {"key": "phase", "type": "number", "query": ":CHAN{ch}:BASE:PHAS?", "write": ":CHAN{ch}:BASE:PHAS {value}", "unit": "°", "min": -360, "max": 360, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SIN", "SQU", "PULS", "RAMP"]}, "readRequires": {"waveform": ["SIN", "SQU", "PULS", "RAMP"]}},
+      {"key": "load", "type": "number", "query": ":CHAN{ch}:LOAD?", "write": ":CHAN{ch}:LOAD {value}", "unit": "Ω", "min": 1, "max": 10000, "highImpedanceAt": 10000, "requires": {"output": ["OFF"], "mode": ["CONT"]}},
+      {"key": "duty", "type": "number", "query": ":CHAN{ch}:BASE:DUTY?", "write": ":CHAN{ch}:BASE:DUTY {value}", "unit": "%", "min": 0, "max": 100, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["SQU"]}, "readRequires": {"waveform": ["SQU"]}},
+      {"key": "symmetry", "type": "number", "query": ":CHAN{ch}:RAMP:SYMM?", "write": ":CHAN{ch}:RAMP:SYMM {value}", "unit": "%", "min": 0, "max": 100, "requires": {"output": ["OFF"], "mode": ["CONT"], "waveform": ["RAMP"]}, "readRequires": {"waveform": ["RAMP"]}}
+    ]
+  }
+]

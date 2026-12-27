@@ -1,0 +1,47 @@
+{
+  "format": "zeloc.driver",
+  "id": "example.utg1022x-sweep",
+  "version": "1.0.0",
+  "name": "UTG1022X · Sweep readback",
+  "source": "UNI-T UTG1000X Programming Manual, Frequency Sweep, PDF pp.22–23 · https://unitrend.oss-cn-hongkong.aliyuncs.com/uploads/attach/20250624/172034c84c362ff50eff93dc09323.pdf",
+  "kind": "generator",
+  "vendor": "UNI-T",
+  "model": "UTG1022X",
+  "fields": [
+    {
+      "key": "sweepStart",
+      "type": "number",
+      "query": ":CHAN{ch}:SWE:FREQ:STAR?",
+      "unit": "Hz"
+    },
+    {
+      "key": "sweepStop",
+      "type": "number",
+      "query": ":CHAN{ch}:SWE:FREQ:STOP?",
+      "unit": "Hz"
+    },
+    {
+      "key": "sweepTime",
+      "type": "number",
+      "query": ":CHAN{ch}:SWE:TIM?",
+      "unit": "s"
+    }
+  ],
+  "samples": [
+    {
+      "key": "sweepStart",
+      "response": "1e+3",
+      "expected": 1000
+    },
+    {
+      "key": "sweepStop",
+      "response": "2e+3",
+      "expected": 2000
+    },
+    {
+      "key": "sweepTime",
+      "response": "2e+0",
+      "expected": 2
+    }
+  ]
+}

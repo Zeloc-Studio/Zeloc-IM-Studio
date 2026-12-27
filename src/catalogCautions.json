@@ -1,0 +1,8 @@
+[
+  {
+    "file": "devices/owon_spe.yaml",
+    "models": ["DC310S", "DC605S"],
+    "command": "MEAS:ALL:INFO?",
+    "reason": "MEAS:ALL:INFO? support unconfirmed"
+  }
+]

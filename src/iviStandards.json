@@ -1,0 +1,462 @@
+[
+  {
+    "id": "IVI-2026",
+    "title": "IVI-2026",
+    "file": "IVI-2026.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/IVI%20Generations/IVI%202026.pdf",
+    "blob": "5badbb1a4f76c735f65e7b21379f353a513d693d",
+    "bytes": 51417,
+    "sha256": "ca69eb4249ece40b56934d8b11bba8e1bf70d9cbae44013c0eb75f7246eed67c",
+    "pages": 2
+  },
+  {
+    "id": "IVI-2014",
+    "title": "IVI-2014",
+    "file": "IVI-2014.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/IVI%20Generations/IVI%202014.pdf",
+    "blob": "7db03839487ab2c7b596d236c551f7a0b0d4f8cb",
+    "bytes": 451227,
+    "sha256": "89436e5e46f61784c8d6bfaec16474ab11d976237ab81c5d013f7317e211fd93",
+    "pages": 1
+  },
+  {
+    "id": "IVI-2003",
+    "title": "IVI-2003",
+    "file": "IVI-2003.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/IVI%20Generations/IVI-2003.pdf",
+    "blob": "5d7c165fb49c47f3bffc802fb9d4209441244f42",
+    "bytes": 351512,
+    "sha256": "9685cc4219611bff3419eed363896386e1dc1246d8874b6667cca6471cf6c470",
+    "pages": 1
+  },
+  {
+    "id": "IVI Driver Core",
+    "title": "IVI Driver Core",
+    "file": "IVI-Driver-Core.pdf",
+    "source": "https://github.com/IviFoundation/IviDrivers/blob/f57b76ad0f6a2911a72565a165d27c55101fbf2a/IviDriverCore/1.0/Spec/IviDriverCore-1.0.pdf",
+    "blob": "91206254a6cbeece5d28ab871217068269f998a4",
+    "bytes": 182846,
+    "sha256": "98fc83fedb6df57ce5d0098c6ccfd040b8e6c038be0fba241e14a51283e14399",
+    "pages": 20
+  },
+  {
+    "id": "IVI Driver ANSI-C",
+    "title": "IVI Driver ANSI-C",
+    "file": "IVI-Driver-ANSI-C.pdf",
+    "source": "https://github.com/IviFoundation/IviDrivers/blob/f57b76ad0f6a2911a72565a165d27c55101fbf2a/IviDriverAnsiC/1.0/Spec/IviDriverAnsi-C-1.0.pdf",
+    "blob": "aeb6d424c799b54ecd4d285182f6a81438713f56",
+    "bytes": 169865,
+    "sha256": "03c4678dd6cf167e5690c06b5e409c90a9ef81ba487fd2666e866f46efc7f7c7",
+    "pages": 18
+  },
+  {
+    "id": "IVI Driver .NET",
+    "title": "IVI Driver .NET",
+    "file": "IVI-Driver-Net.pdf",
+    "source": "https://github.com/IviFoundation/IviDrivers/blob/f57b76ad0f6a2911a72565a165d27c55101fbf2a/IviDriverNet/1.0/Spec/IviDriverNet-1.0.pdf",
+    "blob": "c918d304f629efeca0d20331b881ee2b4266464f",
+    "bytes": 138080,
+    "sha256": "2c463783ed9ab234898d0c5d7dcfe21fcb2e38333f95276f04378c7165144bff",
+    "pages": 11
+  },
+  {
+    "id": "IVI Driver Python",
+    "title": "IVI Driver Python",
+    "file": "IVI-Driver-Python.pdf",
+    "source": "https://github.com/IviFoundation/IviDrivers/blob/f57b76ad0f6a2911a72565a165d27c55101fbf2a/IviDriverPython/1.0/Spec/IviDriverPython-1.0.pdf",
+    "blob": "6b58412190912bcd204bf986fa4e235226ea7d1d",
+    "bytes": 158144,
+    "sha256": "488c6fad5f4a347a9790b90e65fba8b2b45a7e7392cff3e9b67cddc474add0b8",
+    "pages": 16
+  },
+  {
+    "id": "IVI-3.1",
+    "title": "Driver Architecture Specification",
+    "file": "IVI-3.1.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.1_Architecture_2022-12-19.pdf",
+    "blob": "a9f93c1f61ca1a6304c704cb27197ef2d4841093",
+    "bytes": 1882187,
+    "sha256": "5925590b116c1d4d2c17599ec44d4c5f6e949a6c58116537bf1edf7db5edc74a",
+    "pages": 144
+  },
+  {
+    "id": "IVI-3.2",
+    "title": "Inherent Capabilities Specification",
+    "file": "IVI-3.2.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.2_Inherent_Capabilities_2017-02-07.pdf",
+    "blob": "5aef9192fb158438b91f0906459aef828607a154",
+    "bytes": 1690295,
+    "sha256": "474fb075c0aac82612f63fe6c1885b23c42fc8e21adf14043ca2638f09d26431",
+    "pages": 176
+  },
+  {
+    "id": "IVI-3.3",
+    "title": "Standard Cross-Class Capabilities",
+    "file": "IVI-3.3.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.3_CrossClassCapabilities_2016-02-23.pdf",
+    "blob": "4061157835a07626b48a80c7d10a69c6840957ce",
+    "bytes": 813279,
+    "sha256": "10a86b745f0dae7d0a567c3d493dfa4f3cdc9cbfff02596167cf5c3de5492778",
+    "pages": 43
+  },
+  {
+    "id": "IVI-3.4",
+    "title": "API Style Guide",
+    "file": "IVI-3.4.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.4_APIStyleGuide_2020-03-24.pdf",
+    "blob": "0a998ce0557cdbfcb365f6f3d0240287a8c090a5",
+    "bytes": 818044,
+    "sha256": "3937bcbe70587d6c557ebfe74578885e909af17b03561a4b0dc96f32b3d6e202",
+    "pages": 86
+  },
+  {
+    "id": "IVI-3.5",
+    "title": "Configuration Server Specification",
+    "file": "IVI-3.5.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.5_ConfigurationServer_2022-12-19.pdf",
+    "blob": "a429fd75f5c357da0ff322fea61e522e96b829b5",
+    "bytes": 2711995,
+    "sha256": "f1e18fd9b0d52fb51d362d7cac4e4c4a933d850edee74fa96f76ae3a6917b327",
+    "pages": 275
+  },
+  {
+    "id": "IVI-3.6",
+    "title": "COM Session Factory Specification",
+    "file": "IVI-3.6.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3%206_COMFactory_v1%200_May08_.pdf",
+    "blob": "793195bda15fe527c4303116021039f315cb2668",
+    "bytes": 249232,
+    "sha256": "47a90ea0642a6191875432c39a207427abc0a944612b8be6df6ed0624235107f",
+    "pages": 10
+  },
+  {
+    "id": "IVI-3.9",
+    "title": "C Shared Components Specification",
+    "file": "IVI-3.9.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVICSdCp_2013-03-06.pdf",
+    "blob": "6ee0178440960ab9faf79c83cc9a0099a103af80",
+    "bytes": 493673,
+    "sha256": "cb6d3acd4593b43b1ff6989e69dd8e8ebd97e7b60368882a278980993b912d01",
+    "pages": 33
+  },
+  {
+    "id": "IVI-3.10",
+    "title": "Measurement and Stimulus Subsystems (IVI-MSS) Specification",
+    "file": "IVI-3.10.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.10_MSSSpec_v1.0.1_2008-03.pdf",
+    "blob": "97b38431af7c16b844c724ded39f7d1518e669c7",
+    "bytes": 682954,
+    "sha256": "09bcc42fbe196062ee0637a1b50d07782be286191398f0c9cc145fe15fd77f35",
+    "pages": 31
+  },
+  {
+    "id": "IVI-3.12",
+    "title": "Floating Point Services Specification",
+    "file": "IVI-3.12.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/Ivi312.pdf",
+    "blob": "e2f247da6089f7e26390f6a0ea3ed25d5d5bc9ca",
+    "bytes": 178677,
+    "sha256": "2f4bbfbde35c8407900bc8b1d4f4331e8eb1c68658a2981522d4a9e37c0c409a",
+    "pages": 7
+  },
+  {
+    "id": "IVI-3.14",
+    "title": "Primary Interop Assembly Specification",
+    "file": "IVI-3.14.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.14_Primary_Interop_Assembly_2014-11-26.pdf",
+    "blob": "9d0ca39e3a6b2530688dd2b269332b4a8e576a26",
+    "bytes": 495129,
+    "sha256": "4649efa2b763c01e2a99fff93185c4edf81e7da924ee91e8dd2bd0d1e742fe70",
+    "pages": 21
+  },
+  {
+    "id": "IVI-3.15",
+    "title": "IviLxiSync Specification",
+    "file": "IVI-3.15.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.15_LxiSync_2018-08-23.pdf",
+    "blob": "d6d482665438c97de54569021b709899e6b13155",
+    "bytes": 1369882,
+    "sha256": "0de0f817758a9990127fa3d6130dba04e2faea1c292210d57093507bb044e422",
+    "pages": 159
+  },
+  {
+    "id": "IVI-3.17",
+    "title": "Installation Requirements Specification",
+    "file": "IVI-3.17.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3.17_Installation_2022-12-19.pdf",
+    "blob": "2c56ab27df7d7994c70db552bcc9151c204c09d4",
+    "bytes": 1434368,
+    "sha256": "fdf0c02fbdf57cb3d4ec1cd3595ba014d7f3a9a5f1ce931a5a2fa285e41514c9",
+    "pages": 91
+  },
+  {
+    "id": "IVI-3.18",
+    "title": "IVI.NET Utility Classes and Interfaces Specification",
+    "file": "IVI-3.18.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-3%2018_%20NET_Utility_Classes_and_Interfaces_2016-02-26.pdf",
+    "blob": "4cb231f27cffcf583dc86e8ac3e74fba845d6583",
+    "bytes": 1547414,
+    "sha256": "b74cbff4c1d00c898087d7fdf52a7fe24cc8f0d8540d01c9bd6b8fc798a434a6",
+    "pages": 209
+  },
+  {
+    "id": "IVI-5.0",
+    "title": "Glossary",
+    "file": "IVI-5.0.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-5_Glossary_2022-12-19.pdf",
+    "blob": "7346f21c87f325da56c3d31f5a815662b4354bbb",
+    "bytes": 207050,
+    "sha256": "e1c2ca922c2d2969230692408dbb31504173c421f0d54fc261dbf82750e9f8af",
+    "pages": 13
+  },
+  {
+    "id": "IVI-4.1",
+    "title": "IviScope Class Specification",
+    "file": "IVI-4.1.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.1_Scope_2016-10-14.pdf",
+    "blob": "18200c4d28b91c35f9273c1e6ccc5c75c8156405",
+    "bytes": 2071526,
+    "sha256": "fc6a356e2156a3a3db993d3eb1415c9c48225396f656588ee94b7384363191e4",
+    "pages": 310
+  },
+  {
+    "id": "IVI-4.2",
+    "title": "IviDmm Class Specification",
+    "file": "IVI-4.2.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.2_DMM_2016-10-14.pdf",
+    "blob": "f86dd79ff5c603696709bf5b63815e880e575a58",
+    "bytes": 965417,
+    "sha256": "e029d02e35e9273f0c37d8321b7d8ebd0f9f2963666d63da1b04d81143bf2e3a",
+    "pages": 188
+  },
+  {
+    "id": "IVI-4.3",
+    "title": "IviFgen Class Specification",
+    "file": "IVI-4.3.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.3_Fgen_2016-10-14.pdf",
+    "blob": "43df612fe85f980be5839a143fa214630745197e",
+    "bytes": 2015615,
+    "sha256": "88fac7e968a031b3150b7c3f9029f23688349cc0262d756af457f12d5062c801",
+    "pages": 378
+  },
+  {
+    "id": "IVI-4.4",
+    "title": "IviDCPwr Class Specification",
+    "file": "IVI-4.4.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.4_DCPwr_2015-09-24.pdf",
+    "blob": "e09a296302555f84b4e126abd697a977031d9864",
+    "bytes": 1206816,
+    "sha256": "657578b5cac9aa848671db7663f768187aef8d1d8d74d7ee956b1196593713d2",
+    "pages": 78
+  },
+  {
+    "id": "IVI-4.5",
+    "title": "IviACPwr Class Specification",
+    "file": "IVI-4.5.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.5_ACPwr_2011-03-11.pdf",
+    "blob": "561a3198af5e862acd7ea883b2791b41103ca8fe",
+    "bytes": 793830,
+    "sha256": "0ba3232115a28fb2e269bf6b00b064f430cfaad45bbe8057708a0e4e2120d4bf",
+    "pages": 176
+  },
+  {
+    "id": "IVI-4.6",
+    "title": "IviSwtch Class Specification",
+    "file": "IVI-4.6.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.6_Swtch_2017-03-03.pdf",
+    "blob": "85c39d5c94623cc77d486246fffb89fa52750d54",
+    "bytes": 1567888,
+    "sha256": "c915ed0a6bfc35f19b8ecdf31ab0c876e91eaa8f1eff4441663c5ea6abf7afac",
+    "pages": 132
+  },
+  {
+    "id": "IVI-4.7",
+    "title": "IviPwrMeter Class Specification",
+    "file": "IVI-4.7.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.7_PwrMeter_2016-10-14%20%282%29.pdf",
+    "blob": "3c8f86fbd4ccc6b589faa15c6fd964be99c97286",
+    "bytes": 1655554,
+    "sha256": "f2975cbb12b497e97e74a61c52e889e02b0f233dd585a7aaf10d2a189c385bd1",
+    "pages": 146
+  },
+  {
+    "id": "IVI-4.8",
+    "title": "IviSpecAn Class Specification",
+    "file": "IVI-4.8.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.8_IviSpecAn_2017-03-03.pdf",
+    "blob": "d63a8f6f83ad2d916cf819ab241ed03d8395af0f",
+    "bytes": 1947645,
+    "sha256": "8db7b67b2d6ae2731cd36e0cffc693b1ebb6f6173051fee2824f1fb904f45eef",
+    "pages": 205
+  },
+  {
+    "id": "IVI-4.10",
+    "title": "IviRFSigGen Class Specification",
+    "file": "IVI-4.10.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.10_RfSigGen_2016-10-14.pdf",
+    "blob": "ff1a39cce9333f7fcd6c2d362dc4b7055bd49b72",
+    "bytes": 1739643,
+    "sha256": "e286da6646a51524ee71afb9cbf15820e0fbb7bddd5d74c57ac9f2bf9d839473",
+    "pages": 446
+  },
+  {
+    "id": "IVI-4.12",
+    "title": "IviCounter Class Specification",
+    "file": "IVI-4.12.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.12_Counter_2017-09-06.pdf",
+    "blob": "7a6e17c736f08b2a6e54a0341480cd6d7086f653",
+    "bytes": 1830204,
+    "sha256": "44b021ca89cce643fe6e166752cbec2a97d3d030167174a1d92458fca92a6417",
+    "pages": 193
+  },
+  {
+    "id": "IVI-4.13",
+    "title": "IviDownconverter Class Specification",
+    "file": "IVI-4.13.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.13_Downconverter_2016-10-14.pdf",
+    "blob": "271f4084a3ef0c4c04b5e2332334b17d346b374d",
+    "bytes": 1020169,
+    "sha256": "f190aba769a8434729049f4b18250dd6e926fa52c0b18525d6a3e72f3c6a2a40",
+    "pages": 182
+  },
+  {
+    "id": "IVI-4.14",
+    "title": "IviUpconverter Class Specification",
+    "file": "IVI-4.14.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.14_Upconverter_2016-10-14.pdf",
+    "blob": "dcc7e2497412015f1d93d67c519ee89b03b279ff",
+    "bytes": 1608657,
+    "sha256": "8b64052e90dd4d99423a9f73452d986e6e49acaa54b772e78fed47018ba832b0",
+    "pages": 334
+  },
+  {
+    "id": "IVI-4.15",
+    "title": "IviDigitizer Class Specification",
+    "file": "IVI-4.15.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Class%20Specifications/IVI-4.15_IviDigitizer_2019-06-07.pdf",
+    "blob": "6d2a5c4e43fec70dab8d0814692398d3c0d3c391",
+    "bytes": 3723002,
+    "sha256": "df982aa963ddaa456e6367d854d1eae153756dcb6867a1e4b76b15bc4074164a",
+    "pages": 448
+  },
+  {
+    "id": "IVI-6.1",
+    "title": "High-Speed LAN Instrument Protocol (HiSLIP) v2.0 April 23, 2020",
+    "file": "IVI-6.1.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Protocol%20Specifications/IVI-6.1_HiSLIP-2.0-2020-04-23.pdf",
+    "blob": "93329e7005fe6a5ea2bee0ca21fc32f38809e95c",
+    "bytes": 1746387,
+    "sha256": "9bf6b89f30efdf34c1646178dae2c53cdfa5c8dd281fbee4c9f74fcaf35b5ebb",
+    "pages": 67
+  },
+  {
+    "id": "IVI-6.2",
+    "title": "IVI Interoperability Requirements for USBTMC Specification",
+    "file": "IVI-6.2.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/Ivi-6%202_USBTMC_2018-11-01.pdf",
+    "blob": "5f8f1023f0be7777c6d050b596e93cd5ac2548b1",
+    "bytes": 708792,
+    "sha256": "fac5a7a3ad40151598f739ba0d166636d31902d51d14154b4e78794e952f4cad",
+    "pages": 31
+  },
+  {
+    "id": "IVI-6.3",
+    "title": "IVI VISA PXI Plug-in",
+    "file": "IVI-6.3.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Architecture%20Specifications/IVI-6.3_VisaPxiPlugIn_2022-12-19.pdf",
+    "blob": "e657c5ae893054063ff562b0eb196f1a321fe93c",
+    "bytes": 642594,
+    "sha256": "9873e3f0882d259dc9a809cf478468c3ce4da3a6bafed639aa956645603c0a89",
+    "pages": 30
+  },
+  {
+    "id": "IVI-6.4",
+    "title": "IVI File Format Specification",
+    "file": "IVI-6.4.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Protocol%20Specifications/IVI-6.4_FileFormat_2014_03_07.pdf",
+    "blob": "65b4c8193469bbd6efb0f737081e105bdc0aa905",
+    "bytes": 1059273,
+    "sha256": "1a58be6146052d6ddd4c02802297810a653ed6077f69ae49ece702192d569311",
+    "pages": 44
+  },
+  {
+    "id": "IVI-6.5",
+    "title": "SASL Mechanism Specification",
+    "file": "IVI-6.5.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/Protocol%20Specifications/IVI-6.5_SASLMechanismSpecification_2022-05-19.pdf",
+    "blob": "53f1aea09fdbcc5966f62a65382c93c1ac8bcced",
+    "bytes": 234765,
+    "sha256": "7fd0c8c22ab9e5f4ecb8268b08fb31f7544b9a1d430e63309111616646b452d6",
+    "pages": 10
+  },
+  {
+    "id": "SCPI-99",
+    "title": "SCPI-99",
+    "file": "SCPI-99.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/SCPI/scpi-99.pdf",
+    "blob": "4bfbd75bde1a5f345e1242268e51ce3de6b848c9",
+    "bytes": 4368141,
+    "sha256": "09b60c1400a973b1d0a983cdf8f2cb403bbe225b0acf4c01e4e324ab7833dece",
+    "pages": 819
+  },
+  {
+    "id": "VPP-4.3",
+    "title": "The VISA Library",
+    "file": "VPP-4.3.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp43_2024-01-04.pdf",
+    "blob": "b4bf675d6ee7b70ac3a7a0738c508db479c02143",
+    "bytes": 2878959,
+    "sha256": "4d4fc622a92f7fa44e7c88985afb9e8c94c8812618b0cf48c89dbd474b64dd3e",
+    "pages": 329
+  },
+  {
+    "id": "VPP-4.3.2",
+    "title": "VISA Implementation Specification For Textual Languages",
+    "file": "VPP-4.3.2.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp432_2022-05-19.pdf",
+    "blob": "4e6db274d62a7423507b9b96aed229903dabede1",
+    "bytes": 1017509,
+    "sha256": "a2ca50fb7f59339b89910a06a978723a6e0d9294efc7f8db95d8739c52dfaef2",
+    "pages": 86
+  },
+  {
+    "id": "VPP-4.3.3",
+    "title": "VISA Implementation Specification For The G Language",
+    "file": "VPP-4.3.3.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp433_2016-02-26.pdf",
+    "blob": "938d025a1250ecb2f838afb1c62f8737aaee9de9",
+    "bytes": 993102,
+    "sha256": "ac9925b07a1588b469c97c54b80f935831cc47e3d770a65920e53ed383b3178e",
+    "pages": 51
+  },
+  {
+    "id": "VPP-4.3.4",
+    "title": "VISA Implementation Specification For COM",
+    "file": "VPP-4.3.4.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp434_2022-12-19.pdf",
+    "blob": "985d342e051444933070bb405a2bea853537ff1e",
+    "bytes": 1472100,
+    "sha256": "60c545be76f8e566fbd7486513cf1db5db3529e83b3702778b968b8b75e30cfb",
+    "pages": 178
+  },
+  {
+    "id": "VPP-4.3.5",
+    "title": "VISA Shared Components",
+    "file": "VPP-4.3.5.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp435_2025-02-24.pdf",
+    "blob": "49d351968c8d95282057543f82c00aed6b026e32",
+    "bytes": 1102818,
+    "sha256": "2d4e9d6228cb2d2cb5061df192468dffdff4be7295fafe312f1df7ff6dafdd80",
+    "pages": 91
+  },
+  {
+    "id": "VPP-4.3.6",
+    "title": "VISA Implementation Specification for .NET",
+    "file": "VPP-4.3.6.pdf",
+    "source": "https://github.com/IviFoundation/ivifoundation.github.io/blob/db395f90ea2f39c4179ed05b3346a6c4ee9f2c49/site/downloads/VISA/vpp436_2025-01-13.pdf",
+    "blob": "ed1437ab94fd7a45adb366d632a96ac3fb34e306",
+    "bytes": 2158754,
+    "sha256": "58ebe94a6926dc85e93714d64f6bd823b384bd6b0990884444f1899aa5ce98cd",
+    "pages": 275
+  }
+]

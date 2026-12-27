@@ -1,0 +1,25 @@
+/* 卡片复用模拟通道的主题和颜色。窄面板逐行排布，保证电源键与参数按钮各自可点击。 */
+.generator-channel-bar { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.generator-channel-bar .instrument-channel-grid { align-items: stretch; }
+.generator-channel-bar .output-channel { flex: 1 1 238px; gap: 8px; container-type: inline-size; }
+.generator-channel-bar .output-channel-select { text-align: start; }
+.generator-channel-bar .output-channel-select :is(span, strong) {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.generator-channel-bar .output-channel-select small {
+  color: var(--muted);
+  font-size: inherit;
+  margin-inline-start: 10px;
+}
+.generator-channel-info strong { min-width: 0; overflow-wrap: anywhere; }
+.generator-channel-bar .generator-output-state { flex: none; color: var(--muted); font-size: 11px; }
+.generator-channel-bar .generator-output-state[data-enabled='true'] { color: var(--channel-ink); }
+.generator-channel-bar .generator-output-state[data-enabled='true']::before { background: currentColor; }
+.generator-channel-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.generator-channel-bar .modal p { margin-block: 12px; font-size: 13px; line-height: 1.6; }
+@container (max-width: 204px) {
+  .generator-channel-bar .generator-output-state { display: none; }
+}

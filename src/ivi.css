@@ -1,0 +1,62 @@
+.ivi-settings, .ivi-readback { display: grid; gap: 12px; align-content: start; min-width: 0; padding: 14px; font-size: 12px; overflow-wrap: anywhere; }
+.ivi-settings details { border-block-start: 1px solid var(--line); padding-block-start: 10px; }
+.ivi-settings summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.ivi-settings details[open] > summary { margin-bottom: 10px; }
+.ivi-settings small, .ivi-settings p, .ivi-readback p { display: block; line-height: 1.6; font-size: 11px; color: var(--muted); }
+.ivi-settings small { margin-block-start: 3px; }
+.ivi-settings .ivi-notice { color: var(--accent); position: sticky; top: 0; background: var(--panel); padding: 8px; z-index: 1; }
+.ivi-settings .catalog-toolbar, .ivi-readback .catalog-toolbar, .ivi-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.ivi-settings .tool-fields { flex-wrap: wrap; min-width: 0; }
+.ivi-settings .search { flex: 1 1 170px; }
+.ivi-settings input, .ivi-settings select { min-width: 0; max-width: 100%; }
+.ivi-settings .ivi-row { padding-block: 8px; border-bottom: 1px solid var(--line); }
+.ivi-row > div:first-child { flex: 1 1 190px; min-width: 0; }
+.ivi-settings a, .ivi-row b, .ivi-readback dd { color: var(--accent); }
+.ivi-row b, .ivi-readback dd { font-family: var(--mono); }
+.ivi-settings h4, .ivi-settings details > .tool-fields { margin-block: 10px; }
+.ivi-channel h4 { margin-block-end: 6px; }
+.ivi-readback dd { font-size: 15px; }
+.ivi-readback .form-error, .ivi-settings .form-error { color: var(--danger); }
+
+.driver-cards { display: grid; min-width: 0; gap: 10px; }
+.driver-cards section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: min(5px, var(--ui-corner-radius));
+}
+.driver-cards section > div:first-child { flex: 1 1 320px; min-width: 0; }
+.driver-cards h4 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 0 6px;
+}
+.driver-cards h4 > svg { color: var(--accent); }
+.driver-cards h4 > span { color: var(--muted); font-weight: 400; font-size: 0.92em; }
+.driver-cards h4 > span[data-ready=true] { color: var(--teal); }
+.driver-actions {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 0 1 184px;
+  min-width: 0;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+.driver-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.driver-actions a, .driver-actions .button {
+  width: 100%;
+  white-space: normal;
+  height: auto;
+  line-height: 1.4;
+  padding: 0.5em 0.7em;
+}
+.driver-actions a:hover { text-decoration: underline; }

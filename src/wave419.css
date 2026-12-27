@@ -1,0 +1,36 @@
+.wave-inspect {
+  min-width: 0;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.wave-inspect summary { cursor: pointer; overflow-wrap: anywhere; }
+.wave-inspect .tool-fields { margin-block: 9px; }
+.wave-inspect p, .scope-history p { font-size: 11px; margin-block: 4px; overflow-wrap: anywhere; }
+.wave-inspect .scope-view-tools label { max-width: 100%; }
+.wave-inspect .scope-view-tools :is(input,select), .scope-history :is(input,select) {
+  min-width: 0;
+  background: var(--app);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--ui-corner-radius);
+  padding: 4px 6px;
+}
+.wave-results { max-height: 270px; overflow: auto; margin-block: 8px; }
+.wave-results table { border-collapse: collapse; width: 100%; font: 12px var(--mono); }
+.wave-results th, .wave-results td { padding: 6px; text-align: start; border-bottom: 1px solid var(--line); }
+.wave-results th { position: sticky; top: 0; background: var(--app); color: var(--muted); }
+.wave-results td[data-invalid=true] { color: var(--danger); }
+.wave-results td:first-child { white-space: nowrap; }
+.wave-waterfall i {
+  display: inline-block; width: 70px; height: 9px;
+  background: linear-gradient(to right, var(--screen-bg), var(--screen-c), var(--screen-b), var(--screen-a));
+}
+.wave-waterfall canvas { display: block; width: 100%; height: 192px; image-rendering: pixelated; background: var(--screen-bg); }
+.wave-thumbs { display: flex; overflow-x: auto; gap: 6px; padding-block: 8px; }
+.wave-thumbs .button { display: grid; flex: 0 0 114px; width: 114px; height: auto; justify-content: stretch; }
+.wave-thumbs .button[aria-pressed=true] { border-color: var(--accent); }
+.wave-thumbs svg { width: 100%; color: var(--accent); }
+
+.wave-inspect input[type=number] { width: 9em; max-width: 100%; }

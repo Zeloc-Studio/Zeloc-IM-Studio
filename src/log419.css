@@ -1,0 +1,13 @@
+.capture-volumes { padding: 10px 14px; font-size: 12px; overflow-wrap: anywhere; line-height: 1.6; }
+.capture-volumes summary { cursor: pointer; font-weight: 600; }
+.capture-volumes summary svg { vertical-align: middle; margin-inline: 5px; color: var(--accent); }
+.capture-volumes summary :is(span, strong) { display: inline-block; margin-inline-start: 14px; }
+.capture-volumes summary span { font-weight: 400; color: var(--muted); }
+.capture-volumes strong { color: var(--amber); }
+.capture-volumes p:not(.form-error) { color: var(--muted); }
+.capture-volumes details > p, .capture-volumes > p { margin-top: 7px; }
+.capture-tools, .capture-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.capture-row { justify-content: space-between; padding-block: 8px; border-top: 1px solid var(--line); }
+.capture-row > div { min-width: 0; }
+.capture-volumes details > .capture-tools { margin-block: 12px; }
+.capture-tools select { margin-inline-start: 8px; background: var(--app); color: var(--text); border: 1px solid var(--line); padding: 6px; border-radius: var(--ui-corner-radius); }

@@ -1,0 +1,38 @@
+{
+  "id": "example.analysis",
+  "name": "Signal analysis",
+  "version": "1.0.0",
+  "description": "FFT and sample-by-sample exponential smoothing.",
+  "schema": "labdeck.extension/v3",
+  "contributions": [
+    {
+      "id": "fft",
+      "name": "FFT 1024",
+      "contribution": {
+        "type": "widget",
+        "base": "math",
+        "operation": "fft",
+        "parameters": {
+          "size": 1024,
+          "window": "hann",
+          "removeDc": true
+        }
+      }
+    },
+    {
+      "id": "ema",
+      "name": "Exponential moving average",
+      "contribution": {
+        "type": "workflow",
+        "node": {
+          "kind": "math",
+          "mode": "samples",
+          "expression": "prev + alpha * (x - prev)",
+          "phase": "0",
+          "parameters": "alpha = 0.5",
+          "unit": ""
+        }
+      }
+    }
+  ]
+}

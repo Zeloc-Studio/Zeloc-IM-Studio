@@ -1,0 +1,11 @@
+.adapter-controls { display: grid; gap: 10px; min-width: 0; }
+.adapter-controls p { margin: 0; overflow-wrap: anywhere; font-size: 12px; }
+.adapter-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.adapter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 196px), 1fr)); gap: 10px 14px; }
+.adapter-field { min-width: 0; display: flex; flex-direction: column; gap: 5px; border-top: 1px solid var(--line); padding-block: 8px 2px; overflow-wrap: anywhere; }
+.adapter-field > span { color: var(--muted); font-size: 12px; }
+.adapter-field strong { line-height: 2; }
+.adapter-value { min-width: 0; }
+.adapter-value :is(input,select) { min-width: 0; width: 100%; }
+.adapter-value input[type=number] { color: var(--text); background: var(--panel); border: 1px solid var(--line); padding-inline: 8px; }
+.adapter-controls small { font-size: 11px; }

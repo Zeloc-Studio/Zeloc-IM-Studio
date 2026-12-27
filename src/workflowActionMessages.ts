@@ -1,0 +1,18 @@
+export const actionMessages = {
+  '执行后保留该设置': 'This setting is retained',
+  '等待测量条件超时。': 'Timed out waiting for the measurement.',
+  '实测电压': 'Measured voltage',
+  '实测电流': 'Measured current',
+  '实测峰峰值': 'Measured peak-to-peak voltage',
+  '实测频率': 'Measured frequency',
+  '波形采样点': 'Waveform samples',
+  '超时时间': 'Timeout',
+  '指定参数': 'Parameter',
+  '触发一次测量并返回直流电压。请先确认万用表档位，流程不会切档。': 'Trigger one reading and return the DC voltage. Select DC voltage on the meter before running.',
+  '以实际采样间隔返回电压序列。请先开启目标通道。': 'Return voltage samples with their actual time step. Enable the channel first.',
+  '按间隔重新测量，进入范围后输出该值。超时停止流程。': 'Take new readings until one is within range. Return that value or stop on timeout.',
+  '设置后立即回读，保留新值。电源和信号源请使用各自的配置节点。': 'Read back and keep the new value. For supplies and generators, use their dedicated configuration nodes.',
+  '通道需在仪器上开启。': 'Enable the channel on the instrument.',
+  '先将万用表置于直流电压档。': 'Select DC voltage on the meter first.',
+  '超时后不再发起新测量，正在执行的仪器查询会等待应答或通讯超时。': 'No new reading starts after the deadline. An outstanding query waits for its reply or communication timeout.',
+} as const;

@@ -1,0 +1,135 @@
+[
+  {
+    "version": 1,
+    "id": "rigol-dp711",
+    "kind": "supply",
+    "vendor": "RIGOL",
+    "models": ["DP711"],
+    "manufacturers": ["RIGOL TECHNOLOGIES"],
+    "channels": 1,
+    "source": "DP700 Programming Guide, pp. 2-4, 2-9, 2-14, 2-21–25",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": ":MEAS? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": ":MEAS:CURR? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": ":MEAS:POWE? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": ":OUTP:CVCC? CH{ch}", "choices": {"CV": [], "CC": [], "UR": []}},
+      {"key": "output", "type": "enum", "query": ":OUTP? CH{ch}", "write": ":OUTP CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOUR{ch}:VOLT?", "write": ":SOUR{ch}:VOLT {value}", "min": 0, "maxByChannel": [30], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOUR{ch}:CURR?", "write": ":SOUR{ch}:CURR {value}", "min": 0, "maxByChannel": [5], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "rigol-dp712",
+    "kind": "supply",
+    "vendor": "RIGOL",
+    "models": ["DP712"],
+    "manufacturers": ["RIGOL TECHNOLOGIES"],
+    "channels": 1,
+    "source": "DP700 Programming Guide, pp. 2-4, 2-9, 2-14, 2-21–25",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": ":MEAS? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": ":MEAS:CURR? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": ":MEAS:POWE? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": ":OUTP:CVCC? CH{ch}", "choices": {"CV": [], "CC": [], "UR": []}},
+      {"key": "output", "type": "enum", "query": ":OUTP? CH{ch}", "write": ":OUTP CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOUR{ch}:VOLT?", "write": ":SOUR{ch}:VOLT {value}", "min": 0, "maxByChannel": [50], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOUR{ch}:CURR?", "write": ":SOUR{ch}:CURR {value}", "min": 0, "maxByChannel": [3], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "rigol-dp821",
+    "kind": "supply",
+    "vendor": "RIGOL",
+    "models": ["DP821", "DP821A"],
+    "manufacturers": ["RIGOL TECHNOLOGIES"],
+    "channels": 2,
+    "source": "DP800 Programming Guide (2015), pp. 2-8, 2-24, 2-34–36, 2-53, 2-63, 2-83, 2-90",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": ":MEAS? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": ":MEAS:CURR? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": ":MEAS:POWE? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": ":OUTP:CVCC? CH{ch}", "choices": {"CV": [], "CC": [], "UR": []}},
+      {"key": "output", "type": "enum", "query": ":OUTP? CH{ch}", "write": ":OUTP CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOUR{ch}:VOLT?", "write": ":SOUR{ch}:VOLT {value}", "min": 0, "maxByChannel": [60, 8], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOUR{ch}:CURR?", "write": ":SOUR{ch}:CURR {value}", "min": 0, "maxByChannel": [1, 10], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "rigol-dp832",
+    "kind": "supply",
+    "vendor": "RIGOL",
+    "models": ["DP832", "DP832A"],
+    "manufacturers": ["RIGOL TECHNOLOGIES"],
+    "channels": 3,
+    "source": "DP800 Programming Guide (2015), pp. 2-8, 2-24, 2-34–36, 2-53, 2-63, 2-83, 2-90",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": ":MEAS? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": ":MEAS:CURR? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": ":MEAS:POWE? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": ":OUTP:CVCC? CH{ch}", "choices": {"CV": [], "CC": [], "UR": []}},
+      {"key": "output", "type": "enum", "query": ":OUTP? CH{ch}", "write": ":OUTP CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOUR{ch}:VOLT?", "write": ":SOUR{ch}:VOLT {value}", "min": 0, "maxByChannel": [30, 30, 5], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOUR{ch}:CURR?", "write": ":SOUR{ch}:CURR {value}", "min": 0, "maxByChannel": [3, 3, 3], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "siglent-spd4121x",
+    "kind": "supply",
+    "vendor": "Siglent",
+    "models": ["SPD4121X"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 4,
+    "source": "SPD4000X User Manual / Programming Guide, pp. 17, 53–58, 72",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": "MEASure:VOLTage? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": "MEASure:CURRent? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": "MEASure:POWER? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": "MEASure:RUN:MODE? CH{ch}", "choices": {"CV": [], "CC": []}},
+      {"key": "output", "type": "enum", "query": "OUTPut? CH{ch}", "write": "OUTPut CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOURce:VOLTage:SET? CH{ch}", "write": ":SOURce:VOLTage:SET CH{ch},{value}", "min": 0, "maxByChannel": [15, 12, 12, 15], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOURce:CURRent:SET? CH{ch}", "write": ":SOURce:CURRent:SET CH{ch},{value}", "min": 0, "maxByChannel": [1.5, 10, 10, 1.5], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "siglent-spd4306x",
+    "kind": "supply",
+    "vendor": "Siglent",
+    "models": ["SPD4306X"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 4,
+    "source": "SPD4000X User Manual / Programming Guide, pp. 17, 53–58, 72",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": "MEASure:VOLTage? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": "MEASure:CURRent? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": "MEASure:POWER? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": "MEASure:RUN:MODE? CH{ch}", "choices": {"CV": [], "CC": []}},
+      {"key": "output", "type": "enum", "query": "OUTPut? CH{ch}", "write": "OUTPut CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOURce:VOLTage:SET? CH{ch}", "write": ":SOURce:VOLTage:SET CH{ch},{value}", "min": 0, "maxByChannel": [15, 30, 30, 15], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOURce:CURRent:SET? CH{ch}", "write": ":SOURce:CURRent:SET CH{ch},{value}", "min": 0, "maxByChannel": [1.5, 6, 6, 1], "requires": {"output": ["OFF"]}}
+    ]
+  },
+  {
+    "version": 1,
+    "id": "siglent-spd4323x",
+    "kind": "supply",
+    "vendor": "Siglent",
+    "models": ["SPD4323X"],
+    "manufacturers": ["SIGLENT TECHNOLOGIES", "SIGLENT"],
+    "channels": 4,
+    "source": "SPD4000X User Manual / Programming Guide, pp. 17, 53–58, 72",
+    "fields": [
+      {"key": "voltage", "type": "number", "unit": "V", "query": "MEASure:VOLTage? CH{ch}"},
+      {"key": "current", "type": "number", "unit": "A", "query": "MEASure:CURRent? CH{ch}"},
+      {"key": "power", "type": "number", "unit": "W", "query": "MEASure:POWER? CH{ch}"},
+      {"key": "regulation", "type": "enum", "query": "MEASure:RUN:MODE? CH{ch}", "choices": {"CV": [], "CC": []}},
+      {"key": "output", "type": "enum", "query": "OUTPut? CH{ch}", "write": "OUTPut CH{ch},{value}", "choices": {"OFF": ["0"], "ON": ["1"]}},
+      {"key": "setVoltage", "type": "number", "unit": "V", "query": ":SOURce:VOLTage:SET? CH{ch}", "write": ":SOURce:VOLTage:SET CH{ch},{value}", "min": 0, "maxByChannel": [6, 32, 32, 6], "requires": {"output": ["OFF"]}},
+      {"key": "currentLimit", "type": "number", "unit": "A", "query": ":SOURce:CURRent:SET? CH{ch}", "write": ":SOURce:CURRent:SET CH{ch},{value}", "min": 0, "maxByChannel": [3.15, 3.15, 3.15, 3.15], "requires": {"output": ["OFF"]}}
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "name": "labdeck",
+  "version": "0.5.11",
+  "license": "MPL-2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4173 --strictPort",
+    "build": "node node_modules/typescript/bin/tsc --noEmit && node node_modules/vite/bin/vite.js build",
+    "audit:catalog": "node scripts/audit-catalog.mjs",
+    "test": "node --test scripts/check-discover-507.mjs scripts/check-panels-508.mjs scripts/check-panel-recording.mjs scripts/check-library-layout-506.mjs scripts/check-defaults-506.mjs scripts/check-cool-white-506.mjs scripts/check-brands-505.mjs scripts/check-bundled-fonts-505.mjs scripts/check-interface-504.mjs scripts/check-installer-drivers-504.mjs scripts/check-supply-504.mjs scripts/check-session-503.mjs scripts/check-log-503.mjs scripts/check-flow-503.mjs scripts/check-wave-503.mjs scripts/check-studio-419.mjs scripts/check-log-419.mjs scripts/check-flow-419.mjs scripts/check-wave-419.mjs scripts/check-reviewed-417.mjs scripts/check-command-audit.mjs scripts/check-regressions.mjs scripts/check-scope-spectrum.mjs scripts/check-scope-cursors.mjs scripts/check-scope-profiles.mjs scripts/check-model-capabilities.mjs scripts/check-meter-controls.mjs scripts/check-generator-profiles.mjs scripts/check-generator-readback.mjs scripts/check-generator-panel.mjs scripts/check-generator-control.mjs scripts/check-generator-arb.mjs scripts/check-generator-library.mjs scripts/check-portability.mjs scripts/check-adapter-bench.mjs scripts/check-adapter-scope.mjs scripts/check-adapter-generator.mjs scripts/check-adapter-core.mjs scripts/check-instrument-service.mjs scripts/check-ivi-capabilities.mjs scripts/check-native-service.mjs scripts/check-meter-supply-service.mjs scripts/check-supply-control.mjs scripts/check-generator-apply.mjs scripts/check-workflow-capabilities.mjs scripts/check-workflow-palette.mjs scripts/check-workflow-actions.mjs scripts/check-workflow-ai.mjs scripts/check-workflow-processing.mjs scripts/check-plugin-sdk.mjs scripts/check-desktop-transport.mjs scripts/check-driver-packages.mjs scripts/check-desktop-proposals.mjs scripts/check-desktop-plugin-tools.mjs scripts/check-desktop-control.mjs scripts/check-desktop-device-command.mjs scripts/check-desktop-authorization.mjs scripts/check-experiment-416.mjs scripts/check-physical-416.mjs scripts/check-adapt-416.mjs scripts/check-plugin-416.mjs scripts/check-physical-workflow.mjs scripts/check-physical-iv.mjs scripts/check-physical-bode.mjs scripts/check-workflow-inputs.mjs scripts/check-workflow-outputs.mjs scripts/check-session-workflow.mjs scripts/check-workbench-capabilities.mjs scripts/check-generic-bindings.mjs scripts/check-generic-workspace.mjs scripts/check-generic-devices.mjs",
+    "ai": "npm run build && node node_modules/esbuild/bin/esbuild server/ai.ts --bundle --platform=node --format=esm --packages=external --outfile=.labdeck-ai/ai.mjs && node .labdeck-ai/ai.mjs",
+    "cli": "node server/zeloc-cli.mjs",
+    "build:engine": "node scripts/build-engine.mjs",
+    "package:windows": "node scripts/package-windows.mjs",
+    "package:desktop": "node node_modules/@tauri-apps/cli/tauri.js build",
+    "tauri": "node node_modules/@tauri-apps/cli/tauri.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@xyflow/react": "^13.0.3",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "esbuild": "0.28.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4",
+    "zod": "4.6.7"
+  }
+}

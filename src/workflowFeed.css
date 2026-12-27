@@ -1,0 +1,6 @@
+.workflow-feed { padding: 9px 12px; min-width: 0; }
+.workflow-feed > summary { font-weight: 600; cursor: pointer; overflow-wrap: anywhere; }
+.workflow-feed-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.workflow-feed-tools select { flex: 1 1 12rem; min-width: 0; max-width: 100%; }
+.workflow-feed-tools strong { color: var(--workflow-trace); overflow-wrap: anywhere; }
+.workflow-feed .workflow-chart strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }

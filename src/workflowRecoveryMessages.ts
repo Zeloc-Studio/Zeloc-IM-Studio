@@ -1,0 +1,16 @@
+export const workflowRecoveryMessages = {
+  '实机准备': 'Hardware preparation',
+  '执行异常': 'Execution issue',
+  '收尾异常': 'Cleanup issue',
+  '输出回读': 'Output readback',
+  '上次确认': 'Last confirmed',
+  '输出状态未知': 'Output state unknown',
+  '请先在仪器上确认输出状态，再核对档案、地址和连接后重新预检。': 'Check the output on the instrument, then verify the profile, address and connection before a new preflight.',
+  '请先核对仪器输出和采集状态。若连接已中断，请在仪器上手动确认关断。': 'Check output and acquisition on the instrument. If disconnected, confirm shutdown at the instrument.',
+  '请核对接线、档位、量程与读数单位。': 'Check leads, measurement mode, range and units.',
+  '请核对通道、触发、时基和输入输出信号。': 'Check channels, trigger, timebase and both signals.',
+  '请核对响应时间与通信配置。先回读状态，避免重复写入。': 'Check the response time and connection settings. Read back the state before repeating any write.',
+  '请检查输出、负载、限值和仪器模式，并比对实际回读。': 'Check output, load, limits and instrument mode against the readback.',
+  '请核对失败节点的输入、单位和设备能力。': 'Check inputs, units and device capabilities for the failed step.',
+  '已停止，请核对收尾结果和实际输出。': 'Stopped. Check cleanup results and the actual output.',
+} as const;

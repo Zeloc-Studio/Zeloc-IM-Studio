@@ -1,0 +1,44 @@
+{
+  "id": "example.dmm6500-bench",
+  "name": "DMM6500 Bench Tools",
+  "version": "1.0.0",
+  "description": "Instrument panel, RMS widget and settling delay for a DMM6500 bench.",
+  "schema": "labdeck.extension/v3",
+  "contributions": [
+    {
+      "id": "diagnostics",
+      "name": "DMM6500 Diagnostics",
+      "contribution": {
+        "type": "panel",
+        "vendor": "Keithley",
+        "model": "DMM6500",
+        "actions": [
+          {
+            "label": "Read identity",
+            "command": "*IDN?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rms",
+      "name": "RMS Monitor",
+      "contribution": {
+        "type": "widget",
+        "base": "math",
+        "operation": "rms"
+      }
+    },
+    {
+      "id": "settling-delay",
+      "name": "Settling delay",
+      "contribution": {
+        "type": "workflow",
+        "node": {
+          "kind": "wait",
+          "ms": 250
+        }
+      }
+    }
+  ]
+}

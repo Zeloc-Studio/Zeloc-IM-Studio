@@ -1,0 +1,24 @@
+.modal.sequence-dialog { width: min(910px, calc(100vw - 24px)); }
+.sequence-dialog .modal-inner { display: flex; flex-direction: column; max-height: 86dvh; min-width: 0; }
+.sequence-body { display: grid; gap: 12px; overflow-y: auto; padding: 12px 3px; min-height: 0; font-size: 13px; overflow-wrap: anywhere; }
+.sequence-body p, .sequence-body small { color: var(--muted); line-height: 1.55; }
+.sequence-body p + p { margin-top: -8px; }
+.sequence-body summary { cursor: pointer; }
+.sequence-body summary + * { margin-top: 10px; }
+.sequence-body label { display: grid; gap: 5px; font-size: 12px; }
+.sequence-body :is(input, select) {
+  min-width: 0; width: 100%; max-width: 100%; background: var(--app); color: var(--text);
+  padding: 6px; border: 1px solid var(--line); border-radius: var(--ui-corner-radius); height: 32px;
+}
+.sequence-commands { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.sequence-commands > strong:first-child { margin-inline-end: auto; }
+.sequence-commands select { flex: 1 1 140px; }
+.sequence-stage { padding: 11px; border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: var(--ui-corner-radius); min-width: 0; }
+.sequence-stage code { display: block; margin-top: 6px; font: 12px/1.45 var(--mono); }
+.sequence-branches { margin-top: 9px; display: grid; gap: 8px; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr)); }
+.sequence-branch { display: grid; gap: 10px; border: 1px solid var(--line); border-radius: var(--ui-corner-radius); padding: 9px; min-width: 0; }
+.sequence-branch .mono { color: var(--accent); }
+.sequence-fields { font-size: 12px; min-width: 0; }
+.sequence-fields label { margin: 8px 0; }
+.sequence-dialog .form-error { font-size: 12px; padding: 8px; overflow-wrap: anywhere; }
+.sequence-dialog .workflow-results { min-width: 0; }

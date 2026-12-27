@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "file": "zeroconf-0.154.1.tar.gz",
+      "sha256": "2fca3578ef75cbb4d623b35679849b7dfbb2ed956910153039354d297e1910b9",
+      "url": "https://files.pythonhosted.org/packages/66/84/bfbf32f777495ff9d96aff380570cd1b38e05f8787c0d6d4cc6a144c2033/zeroconf-0.154.1.tar.gz",
+      "licenseFile": "zeroconf-COPYING.txt"
+    },
+    {
+      "file": "libusb-package-1.0.30.1.tar.gz",
+      "sha256": "4d3921a0c303f078b014ef73fc221a2a5a003375627dd298257a0bd7190e2760",
+      "url": "https://codeload.github.com/pyocd/libusb-package/tar.gz/09711f4056efd55f5591ecfad1826c83b411c7c2",
+      "commit": "09711f4056efd55f5591ecfad1826c83b411c7c2",
+      "licenseFile": "libusb-package-LICENSE.txt"
+    },
+    {
+      "file": "libusb-1.0.30.tar.gz",
+      "sha256": "26733c3eee2475c062e14f80a62ece4b33ee3b33fc0c88b2758964412a42b7e0",
+      "url": "https://codeload.github.com/libusb/libusb/tar.gz/87a55632db62c9bdc58cd31d3ccfa673f1bb017f",
+      "commit": "87a55632db62c9bdc58cd31d3ccfa673f1bb017f",
+      "licenseFile": "libusb-COPYING.txt"
+    }
+  ],
+  "wheels": [
+    {
+      "file": "libusb_package-1.0.30.1-py3-none-win_amd64.whl",
+      "sha256": "57ed575796016854a85fb6e58a6735e26b166c46a98a6bd2d636caae98638a68",
+      "url": "https://files.pythonhosted.org/packages/da/68/08ff45393bf018d40c6a3483830c47a0fcc72b942f51f5b10ec41a214c00/libusb_package-1.0.30.1-py3-none-win_amd64.whl"
+    },
+    {
+      "file": "zeroconf-0.154.1-cp314-cp314-win_amd64.whl",
+      "sha256": "d3af6b50fb4e9878b4f88f367ba06013904734262763ce4b6183b8defa067a8d",
+      "url": "https://files.pythonhosted.org/packages/1b/a8/070f6d8ae0e7cbe59b05df7a2326ce592503c30ac913b3d27d9868f438f3/zeroconf-0.154.1-cp314-cp314-win_amd64.whl"
+    }
+  ],
+  "libusbDllSHA256": "698752cd7f4634c36a7e5dd18006ef27b839fd851db571b3991c750351d8bf55"
+}

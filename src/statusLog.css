@@ -1,0 +1,43 @@
+.modal.log-center { width: min(930px, calc(100dvw - 24px)); max-height: 90dvh; }
+.log-center h3 { font-size: 14px; }
+.log-center-content { display: grid; gap: 12px; padding-top: 12px; min-width: 0; }
+.log-center-toolbar {
+  display: grid; grid-template-columns: minmax(170px, 2fr) repeat(3, minmax(100px, 1fr)); gap: 8px;
+  align-items: end;
+}
+.log-center-toolbar label { min-width: 0; }
+.log-select, .log-report-field { display: grid; gap: 5px; color: var(--muted); font-size: 11px; }
+.log-center :is(select, textarea) {
+  width: 100%; min-width: 0; color: var(--text); background: var(--input, var(--app));
+  border: 1px solid var(--line); border-radius: var(--ui-corner-radius); font: inherit;
+}
+.log-center select { padding-inline: 8px; min-height: 35px; }
+.log-center textarea { padding: 7px 8px; resize: vertical; font-size: 12px; }
+.log-center textarea.mono { font-family: var(--mono); }
+.log-checkbox { display: flex; align-items: center; gap: 5px; font-size: 11px; grid-column: 1 / -1; }
+.log-center-list {
+  min-height: 120px; max-height: min(50dvh, 500px); overflow: auto; overscroll-behavior: contain;
+  border: 1px solid var(--line); background: var(--app);
+}
+.log-center-list ul { list-style: none; margin: 0; padding: 0; }
+.log-center-list li { display: grid; gap: 5px; padding: 7px 10px; overflow-wrap: anywhere; }
+.log-center-list li + li { border-top: 1px solid var(--line); }
+.log-center-list .status-log-empty { padding-inline: 10px; }
+.log-center .status-run-row { padding-inline: 10px; overflow-wrap: anywhere; }
+.log-item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; color: var(--muted); font-size: 11px; }
+.log-item-meta strong { color: var(--text); font-weight: 620; }
+.log-item-meta .log-level { width: auto; }
+.log-item-meta .log-level.error { color: var(--on-danger); background: var(--danger-fill); }
+.log-center-footer, .log-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; min-width: 0; }
+.log-center-footer > .muted, .log-confirm p { margin-inline-end: auto; }
+.log-confirm { padding: 8px; border: 1px solid var(--danger-line); }
+.log-retention { font-size: 11px; }
+@media (max-width: 650px) {
+  .log-center-toolbar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .log-center-toolbar .search { grid-column: 1 / -1; }
+}
+@media (max-width: 430px) {
+  .log-center-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .log-center .modal-inner { padding: 12px; }
+}
+.log-channel-tabs { flex-wrap: wrap; justify-self: start; }

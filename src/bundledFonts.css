@@ -1,0 +1,9 @@
+/* 与默认主题原机一致，使用唯一安装的 Bold 字重。保持家族名便于旧主题直接命中。
+   不使用 local()，避免在其他电脑上误选不同版本。许可见 licenses/Maple-Mono.txt。 */
+@font-face {
+  font-family: 'Maple Mono NF CN';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./assets/fonts/MapleMono-NF-CN-Bold.woff2') format('woff2');
+}

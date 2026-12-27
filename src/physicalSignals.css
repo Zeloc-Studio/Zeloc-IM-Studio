@@ -1,0 +1,80 @@
+.physical-waveform { padding-bottom: 12px; }
+.physical-waveform .scope-header, .physical-waveform .scope-tools { flex-wrap: wrap; height: auto; gap: 6px; }
+.physical-waveform .scope-header { padding-block: 8px; }
+.physical-waveform .scope-title { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.physical-waveform .scope-title .mono { color: var(--muted); font-size: 12px; }
+.physical-waveform .plot-shell { margin-top: 0; }
+.signal-empty.plot-area {
+  display: grid; place-items: center; padding: 12px; color: var(--screen-text); text-align: center;
+  background-color: var(--screen-bg);
+  background-image: linear-gradient(to right, var(--screen-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--screen-grid) 1px, transparent 1px);
+  background-size: 10% 12.5%;
+}
+.signal-empty span { padding: 8px 12px; border: 1px solid var(--screen-border); background: var(--screen-bg); font-size: 12px; }
+.instrument-view .signal-settings { display: grid; padding: 12px; gap: 8px; }
+.signal-settings h2 { font-size: 13px; margin: 0; }
+.signal-facts { display: grid; margin: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 1fr)); gap: 8px; }
+.signal-facts div { padding: 7px 9px; min-width: 0; border-left: 2px solid var(--line); background: var(--app); }
+.signal-facts dt, .signal-settings p, .generator-console p { margin: 0; font-size: 11px; color: var(--muted); }
+.signal-facts dd { margin: 4px 0 0; font-size: 13px; color: var(--text); overflow-wrap: anywhere; }
+.instrument-view .form-error { overflow-wrap: anywhere; color: var(--danger); }
+
+.instrument-view .scope-panel.physical-waveform:not(.chart-expanded) .plot-area { height: clamp(220px, 32vh, 410px); }
+.physical-waveform .scope-tools .button { min-height: 31px; }
+
+.scope-read-hint { font-size: 11px; line-height: 1.5; padding: 4px 0 8px; overflow-wrap: anywhere; }
+.scope-read-hint [role=alert] { color: var(--danger); }
+.physical-waveform .plot-topline { flex-wrap: wrap; height: auto; min-height: 30px; gap: 6px; }
+.physical-widget .widget-wave-toolbar { flex-wrap: wrap; height: auto; gap: 4px; padding: 4px 6px; }
+.physical-widget .scope-read-hint { color: var(--screen-muted); padding: 2px 6px; }
+.physical-widget .button { min-height: 25px; padding: 2px 6px; }
+
+.physical-controls { container-type: inline-size; padding: 3px 0 10px; }
+.physical-controls .scope-view-tools h3 { margin: 0 auto 0 0; font-size: 13px; }
+.physical-controls [role=status] { overflow-wrap: anywhere; }
+.scope-hardware-grid { display: grid; gap: 8px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.scope-hardware-row { display: grid; gap: 6px; min-width: 0; padding: 10px; border: 1px solid var(--line);
+  border-top: 2px solid var(--channel-ink, var(--line)); background: var(--panel); border-radius: var(--ui-corner-radius); }
+.scope-hardware-row .property { min-width: 0; flex-wrap: wrap; gap: 4px; }
+.scope-hardware-row .property > span { white-space: normal; }
+.scope-hardware-row .property select { min-width: 0; flex: 1 1 105px; width: 105px; max-width: 100%; }
+.scope-hardware-name { display: flex; align-items: center; justify-content: space-between; color: var(--channel-ink); padding-bottom: 5px; }
+.scope-hardware-row.scope-timing { grid-column: 1/-1; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 24px; border: 0; }
+@container (max-width: 895px) {
+  .scope-hardware-grid, .scope-hardware-row.scope-timing { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@container (max-width: 470px) {
+  .scope-hardware-grid, .scope-hardware-row.scope-timing { grid-template-columns: minmax(0,1fr); }
+}
+
+.scope-hardware-row .scope-unavailable { min-width: 0; flex: 1 1 105px; justify-content: flex-start;
+  min-height: 28px; padding: 3px 7px; color: var(--muted); font-size: 11px; white-space: normal; }
+.scope-hardware-row .scope-unavailable:hover { color: var(--text); }
+.scope-feedback { color: var(--text); border-left: 2px solid var(--amber); padding-left: 7px; }
+@container (min-width: 896px) {
+  .scope-hardware-grid[data-channels="2"] > .scope-hardware-row:not(.scope-timing) { grid-column: span 2; }
+}
+
+.generator-channel-bar { display: grid; gap: 8px; }
+.generator-channel-bar .instrument-channel-grid, .generator-channel-info, .generator-model-notice {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+}
+.generator-channel-info { gap: 8px 16px; padding-inline: 6px; font-size: 12px; }
+.generator-channel-bar .button[aria-pressed=true] { background: var(--accent-fill); border-color: var(--accent); color: var(--accent); }
+.generator-output-state { display: inline-flex; align-items: center; gap: 6px; }
+.generator-output-state::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--dim); }
+.generator-output-state[data-enabled=true]::before { background: var(--teal); }
+.generator-model-notice { padding: 7px 10px; border-left: 2px solid var(--amber); background: var(--panel); font-size: 12px; }
+.generator-model-notice span { overflow-wrap: anywhere; }
+.generator-channel-bar p { margin: 0; }
+.generator-load { display: flex; align-items: center; min-height: 57px; font-size: clamp(18px, 3vw, 36px); color: var(--text); }
+
+.real-generator { display: grid; gap: 10px; min-width: 0; }
+.generator-action-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; }
+.generator-action-row h2 { margin: 0; }
+.generator-action-row .generator-toggle { margin-inline-start: auto; border-color: var(--accent); color: var(--accent); }
+.generator-action-row .generator-toggle[data-on=true] { border-color: var(--danger); color: var(--danger); }
+.real-generator .tool-fields input, .real-generator .tool-fields select { width: 100%; min-width: 0; }
+.real-generator .generator-success { color: var(--teal); }
+.real-generator .modal p { color: var(--text); margin-block: 12px; font-size: 13px; line-height: 1.6; }
