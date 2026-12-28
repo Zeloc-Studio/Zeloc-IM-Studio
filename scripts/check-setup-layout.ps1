@@ -127,7 +127,7 @@ internal static class CheckLayout {
                         Check(license, culture+"-license");
                         var notice = (TextBox)license.Controls[0];
                         Assert(notice.ReadOnly && notice.Text.Contains("Mozilla Public License Version 2.0")
-                            && notice.Text.Contains("https://zeloc-studio.com"), "Missing MPL-2.0 or studio link");
+                            && notice.Text.Contains("http://zeloc-studio.com"), "Missing MPL-2.0 or studio link");
                         if (SetupProgram.HasUsbLicense) {
                             license.Show();
                             ((Button)license.Controls[2]).PerformClick();

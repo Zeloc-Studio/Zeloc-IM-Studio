@@ -30,7 +30,7 @@ export function AboutProject() {
   const [query, setQuery] = useState('');
   const matches = entries.filter(entry => (entry.name + ' ' + entry.license).toLowerCase().includes(query.trim().toLowerCase()));
   return <div className="about-project">
-    <p><strong>载流子 Zeloc</strong> · <ExternalLink address="https://zeloc-studio.com">zeloc-studio.com</ExternalLink></p>
+    <p><strong>载流子 Zeloc</strong> · <ExternalLink address="http://zeloc-studio.com">zeloc-studio.com</ExternalLink></p>
     <License name="Mozilla Public License 2.0" license="MPL-2.0" text={mpl} />
     <p>{t('工作室原创代码采用 MPL 2.0。配套源码与安装包一同提供。')}</p>
     <code>Zeloc-IM-Studio_{version}_source.zip</code>

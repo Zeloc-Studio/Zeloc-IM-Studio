@@ -12,7 +12,7 @@
   <a href="docs/quickstart.md">快速入门</a> ·
   <a href="docs/RELEASE-0.5.12.md">发布</a> ·
   <a href="sdk/README.md">插件开发</a> ·
-  <a href="https://zeloc-studio.com/">官网</a>
+  <a href="http://zeloc-studio.com">官网</a>
 </p>
 
 **Zeloc I&M Studio 是一款跨品牌的仪器控制与自动化测试软件。** 在同一页查看多台仪器的读数和波形，用拖拽节点的方式搭建实验，也可以让本机 AI 助手操作工作台。没有仪器时，打开模拟环境就能试跑。
@@ -88,6 +88,6 @@ npm.cmd run dev
 
 ## 许可与致谢
 
-[载流子 Zeloc](https://zeloc-studio.com/) 的项目原创代码采用 [MPL-2.0](LICENSE)。感谢 Tauri、React、React Flow、PyVISA、PyVISA-py 等开源项目及仪器资料贡献者。第三方组件、字体、资料和标识各自适用其授权条款。
+[载流子 Zeloc](http://zeloc-studio.com) 的项目原创代码采用 [MPL-2.0](LICENSE)。感谢 Tauri、React、React Flow、PyVISA、PyVISA-py 等开源项目及仪器资料贡献者。第三方组件、字体、资料和标识各自适用其授权条款。
 
 [社区行为准则](CODE_OF_CONDUCT.md) · [第三方声明](THIRD_PARTY_NOTICES.txt) · [仪器资料与标识](docs/ASSETS.md) · [配套源码与替换外置库](lgpl-source/README.md) · [分发说明](docs/DISTRIBUTION.md)

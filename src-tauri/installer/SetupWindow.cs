@@ -424,7 +424,7 @@ internal sealed partial class SetupWindow : SetupSurface
             Bounds = new Rectangle(20, 20, 616, 356), Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical,
             BackColor = Surface, ForeColor = TextColor, AccessibleName = dialog.Text,
         };
-        var project = "Zeloc I&M Studio  ·  载流子 Zeloc  ·  https://zeloc-studio.com\r\n\r\n" +
+        var project = "Zeloc I&M Studio  ·  载流子 Zeloc  ·  http://zeloc-studio.com\r\n\r\n" +
             T("本项目自有代码采用 Mozilla Public License 2.0（MPL 2.0）。第三方组件和字体适用各自许可，详见「设置 → 关于」。仪器驱动请在「设置 → 驱动管理」查看。",
               "Our code is licensed under the Mozilla Public License 2.0 (MPL 2.0). See Settings → About for third-party licenses and Settings → Driver management for instrument drivers.") +
             "\r\n" + T("同版源码随安装包单独提供", "Matching source archive supplied alongside setup") +

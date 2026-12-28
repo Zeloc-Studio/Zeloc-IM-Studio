@@ -9,7 +9,7 @@
 
 ## 私密报告
 
-如发现可能涉及未经授权的操作、敏感数据暴露或设备异常输出的问题，请避免在公开 Issue 或合并请求中上传详细材料。仓库启用 GitHub 私密报告时，可从 **Security → Report a vulnerability** 联系维护者。若该入口不可用，请通过[载流子 Zeloc 官网](https://zeloc-studio.com)公布的联系方式向维护者确认私密渠道，或仅在公开渠道请求私下联系。
+如发现可能涉及未经授权的操作、敏感数据暴露或设备异常输出的问题，请避免在公开 Issue 或合并请求中上传详细材料。仓库启用 GitHub 私密报告时，可从 **Security → Report a vulnerability** 联系维护者。若该入口不可用，请通过[载流子 Zeloc 官网](http://zeloc-studio.com)公布的联系方式向维护者确认私密渠道，或仅在公开渠道请求私下联系。
 
 请提供版本、操作系统、环境、问题影响及脱敏的最小复现信息。优先使用模拟样例。不要发送有效连接串或未授权数据，不必在真实设备上重新触发问题。
 
@@ -19,4 +19,4 @@ Grant access only to trusted local tools. An AI grant lasts up to 24 hours in th
 
 Keep the temporary connection string private. If exposed, disable **Allow AI access**, close connected tools and terminals, review logs and check actual output and configuration. Revocation cannot undo commands already sent.
 
-Use **Security → Report a vulnerability** if private reporting is enabled. Otherwise, confirm a private channel with the maintainer via contact information published on the [studio website](https://zeloc-studio.com), or request private contact without disclosing details. Include version, OS, mode, impact and minimal redacted information. Do not share live credentials or repeat potentially harmful operations on hardware.
+Use **Security → Report a vulnerability** if private reporting is enabled. Otherwise, confirm a private channel with the maintainer via contact information published on the [studio website](http://zeloc-studio.com), or request private contact without disclosing details. Include version, OS, mode, impact and minimal redacted information. Do not share live credentials or repeat potentially harmful operations on hardware.

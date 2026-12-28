@@ -11,7 +11,7 @@
 
 ## 反馈与处理
 
-遇到不当行为，请通过[载流子 Zeloc 官网](https://zeloc-studio.com/)公布的联系方式确认私密反馈渠道。提供相关讨论链接、时间和简要说明即可。涉及安全漏洞或异常输出时，参阅[私密报告说明](SECURITY.md)，无需在实机上再次触发问题。
+遇到不当行为，请通过[载流子 Zeloc 官网](http://zeloc-studio.com)公布的联系方式确认私密反馈渠道。提供相关讨论链接、时间和简要说明即可。涉及安全漏洞或异常输出时，参阅[私密报告说明](SECURITY.md)，无需在实机上再次触发问题。
 
 维护者会结合上下文核实情况，根据影响提醒参与者、隐藏或移除违规内容、限制参与。处理时仅向必要人员分享报告信息。禁止报复善意反馈者。
 
@@ -26,6 +26,6 @@ These guidelines apply to issues, discussions, pull requests and code reviews. W
 
 ### Reporting and moderation
 
-Use the contact information on the [Zeloc Studio website](https://zeloc-studio.com/) to arrange a private report. A link to the discussion, the time and a brief description are enough. For security issues or unexpected outputs, follow [SECURITY.md](SECURITY.md). You do not need to reproduce the incident on hardware.
+Use the contact information on the [Zeloc Studio website](http://zeloc-studio.com) to arrange a private report. A link to the discussion, the time and a brief description are enough. For security issues or unexpected outputs, follow [SECURITY.md](SECURITY.md). You do not need to reproduce the incident on hardware.
 
 Maintainers review reports in context and may issue a reminder, hide or remove content, or restrict participation according to the impact. Report details are shared only with those who need them to handle the incident. Retaliation against anyone reporting in good faith is prohibited.

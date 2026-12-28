@@ -118,7 +118,7 @@ try {
     try {
         $text = $license.Controls[0].Text
         if (!$text.Contains('Mozilla Public License Version 2.0') -or !$text.Contains('载流子 Zeloc') -or
-            !$text.Contains('https://zeloc-studio.com') -or !$text.Contains("Zeloc-IM-Studio_$($version)_source.zip")) {
+            !$text.Contains('http://zeloc-studio.com') -or !$text.Contains("Zeloc-IM-Studio_$($version)_source.zip")) {
             throw 'MPL-2.0 or project information missing'
         }
     } finally { $license.Dispose() }

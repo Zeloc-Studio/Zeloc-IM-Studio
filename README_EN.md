@@ -12,7 +12,7 @@
   <a href="docs/quickstart-en.md">Quick&nbsp;start</a> ·
   <a href="docs/RELEASE-0.5.12.md">Release&nbsp;notes</a> ·
   <a href="sdk/README.md">Plugin&nbsp;SDK</a> ·
-  <a href="https://zeloc-studio.com/">Zeloc&nbsp;Studio</a>
+  <a href="http://zeloc-studio.com">Zeloc&nbsp;Studio</a>
 </p>
 
 **Zeloc I&M Studio brings instruments from different vendors onto one workbench.** Watch readings and traces side by side, connect nodes into a repeatable test, or give a local AI assistant access to the desktop app. Try a complete experiment in simulation without any hardware.
@@ -88,6 +88,6 @@ Follow the [quick start](docs/quickstart-en.md) to grant access in simulation, t
 
 ## License and acknowledgments
 
-[Zeloc Studio](https://zeloc-studio.com/) licenses original project code under [MPL-2.0](LICENSE). Thanks to the contributors to Tauri, React, React Flow, PyVISA, PyVISA-py and the instrument data projects. Third-party components, fonts, data and marks retain their own terms.
+[Zeloc Studio](http://zeloc-studio.com) licenses original project code under [MPL-2.0](LICENSE). Thanks to the contributors to Tauri, React, React Flow, PyVISA, PyVISA-py and the instrument data projects. Third-party components, fonts, data and marks retain their own terms.
 
 [Community guidelines](CODE_OF_CONDUCT.md#english) · [Third-party notices](THIRD_PARTY_NOTICES.txt) · [Instrument data and marks](docs/ASSETS.md) · [Library sources and replacement](lgpl-source/README.md) · [Distribution notes](docs/DISTRIBUTION.md)
