@@ -50,6 +50,18 @@ Assert-Artifact (Join-Path $PayloadRoot 'labdeck-engine.exe') (Get-FileHash -Lit
 $bytes = [IO.File]::ReadAllBytes((Get-Item -LiteralPath (Join-Path $release 'labdeck.exe')).FullName)
 $marker = '__TAURI_BUNDLE_TYPE_VAR_UNK'
 $ascii = [Text.Encoding]::ASCII.GetString($bytes)
+# 编译器的错误位置应映射到通用路径，避免公开构建机的用户目录和工程位置。
+$unicode = [Text.Encoding]::Unicode.GetString($bytes)
+$utf8 = [Text.Encoding]::UTF8.GetString($bytes)
+foreach ($prefix in @($env:USERPROFILE, $root)) {
+    if ([string]::IsNullOrWhiteSpace($prefix)) { continue }
+    foreach ($variant in @($prefix, $prefix.Replace('\','/'))) {
+        if ($utf8.IndexOf($variant, [StringComparison]::OrdinalIgnoreCase) -ge 0 -or
+            $unicode.IndexOf($variant, [StringComparison]::OrdinalIgnoreCase) -ge 0) {
+            throw 'Local build path embedded in desktop binary'
+        }
+    }
+}
 $at = $ascii.IndexOf($marker, [StringComparison]::Ordinal)
 if ($at -lt 0 -or $at -ne $ascii.LastIndexOf($marker, [StringComparison]::Ordinal)) { throw 'Unexpected Tauri bundle marker' }
 [Text.Encoding]::ASCII.GetBytes('NSS').CopyTo($bytes, $at + $marker.Length - 3)

@@ -21,6 +21,10 @@ Thumbs.db
 /release/
 /驱动/
 /local-only/
+/.codex/
+/AGENTS.md
+/.cargo/
+codex-clipboard-*.png
 /Zeloc-IM-Studio_*.exe
 /Zeloc-IM-Studio*.zip
 /Zeloc-IM-Studio-*-SHA256.txt

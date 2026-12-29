@@ -1,12 +1,8 @@
-# V0.5.12 仪器资料、图片与字体审查
+# 仪器资料、图片与字体的来源和许可
 
-## 范围与计划
+Zeloc 原创文件采用仓库根目录的 [MPL-2.0](../LICENSE)。第三方项目保留原有许可、版权和署名。本文中的相对链接以同版本项目源码为准。
 
-从 V0.5.9 的归档源码（提交 `5b51787`）核对文件、构建输入和内置索引，再查上游许可及内容来源，最后逐项标记授权状态。原始项目、厂商程序和设备均未运行。以下数字来自归档基线，描述源文件中的行或分组，不能作为新版本实机适配数量。
-
-本轮计划从本地留存的原始数据恢复 21 张品牌图和全部命令分组，移除手册索引、检索页与生成脚本。核对品牌图摘要、命令量和界面展示，保留关于页面、许可文件和内部来源记录，最后回归命令检索及模板填充。
-
-Zeloc 原创文件采用仓库根目录的 [MPL-2.0](../LICENSE)。第三方项目保留原有许可、版权和署名。下表的分发范围仅指本次核对的版本与文件。来源一致与语法正确各自独立，也不能据此判断某台设备支持对应功能。
+下表按源文件中的记录或分组计数，同一命令可能出现在多份资料中。命令收录数量不能用于推算已适配的仪器数量。具体设备能否执行某条命令，取决于型号、固件、接口和当前设置。
 
 ## 已核对出处的主要资料
 
@@ -20,11 +16,11 @@ Zeloc 原创文件采用仓库根目录的 [MPL-2.0](../LICENSE)。第三方项�
 | `src/vendorSdk.generated.json` | 44 个 SDK 的名称、版本、依赖、适用范围和文档链接等资料。描述的是资料索引，使用厂商完整 SDK 另查对应条款。 | 除下述 RsInstrument 模块外，该资料索引未将这批 SDK 的 wheel、示例或代码库作为附件。 |
 | `engine/rs_scpi/` | RsInstrument 的 Conversions、Properties、ScpiEnums、Utilities 和 InstrumentErrors 模块。已逐字节匹配原 wheel 内五份源码及原许可，另有 Zeloc 编写的模块入口。 | [上游 MIT](../engine/rs_scpi/LICENSE) |
 
-已将使用的 TC-Drivers、BenchMesh、scopehal-apps、scopehal-docs 许可与各自固定提交的上游文本比对。BenchMesh 目录与源码数量差异来自仅见于本地 YAML 的四个型号。SDK 中的调用例程与原始驱动包不随索引分发。
+TC-Drivers、BenchMesh、scopehal-apps、scopehal-docs 的许可文本对应各自固定的上游提交。BenchMesh 源码中的 YAML 比仪器目录多列出四个型号。SDK 中的调用例程与原始驱动包不随索引分发。
 
 ## Python 来源和可复查证据
 
-已读取本机对应 wheel 的 METADATA、版权信息和许可文件，并将下列六个发行文件的 SHA-256 与 PyPI 同版本 JSON 中同名文件的摘要逐一比对，全部一致。链接指向该版本元数据，文件名均为包名小写、连字符、版本号和 `-py3-none-any.whl`。没有运行下载文件。
+下列六个 wheel 的 SHA-256 与 PyPI 对应版本元数据中的摘要一致。项目链接指向版本元数据，文件名由小写包名、连字符、版本号和 `-py3-none-any.whl` 组成。
 
 | 项目版本 | 索引或复制范围 | SHA-256 |
 | --- | --- | --- |
@@ -38,33 +34,34 @@ Zeloc 原创文件采用仓库根目录的 [MPL-2.0](../LICENSE)。第三方项�
 - [RsInstrument 许可副本](../licenses/assets/RsInstrument-1.132.0-LICENSE.txt)与其 wheel 的 LICENSE 一致。
 - [tm_devices 许可](../licenses/assets/tm_devices-3.8.0-LICENSE.md)保留原发行包中的 Apache-2.0 全文及 Tektronix 2022 年版权信息。变更仅涉及整理命令索引，包括提取查询、生成标签、分组和去重。
 - 其余四个 Rohde & Schwarz 包的 METADATA 均声明 MIT，各自包入口 `__init__.py` 均注明 2025 年版权归属和 MIT。所查 wheel 和对应源码归档中未找到独立 LICENSE。[R&S 查询资料声明](../licenses/assets/Rohde-Schwarz-Queries-MIT.txt)标明了补录过程，使用各自版权信息与同一厂商 RsInstrument 中的标准 MIT 正文。该补录不代表上游提供过同名文件或另行出具授权。
-- 六个 wheel 均未找到独立 NOTICE。后续更新依赖时应检查新发行物及其声明，不能沿用这次的结论。
+- 上述六个 wheel 中均未找到独立的 NOTICE 文件。更新依赖时需核对新版发行物及其声明。
 
 ## 图形、字体与其他附件
 
-- `src/assets/zeloc-logo.png`、`src-tauri/icons/` 与安装器的 header.bmp、sidebar.bmp 属于 Zeloc 项目标识。两张安装器位图已检查，均为网格背景和项目图标。建议在其他发行版本中明确标注发布主体，避免用户误认为工作室官方版本。
-- [Maple Mono NF CN v7.6](https://github.com/subframe7536/maple-font/blob/v7.6/OFL.txt) 随附 Bold 字重的 WOFF2，实测 SHA-256 为 `7b19494252f02e21bf289750ec834bc484aeb24ca4b905222c0de8f756b32718`。与[原字体转换记录](0.5.5-字体.md)吻合，保留[上游 OFL 1.1](../src/licenses/Maple-Mono.txt)。本次核对的是该发布字体，没有独立复盘每个第三方图标字形的历史。
-- [Inter Variable](../src/licenses/Inter.txt) 与 [IBM Plex Mono](../src/licenses/IBM-Plex-Mono.txt) 均来自 Fontsource 5.3.0，许可与本次安装依赖中的 LICENSE 逐字节一致。微软雅黑仅调用系统字体，没有复制该字体文件。
-- [HarmonicDemo.csv](HarmonicDemo.csv) 含 512 个归一化谐波样点。未在归档源码发现仪器实物照片、原始手册 PDF、厂商驱动二进制文件、旧项目压缩包或 SDK 安装包。源码内的 `src/iviStandards.json` 记录规范 URL、版本、哈希与页数等索引信息。安装构建可能另取外部资料，实际二进制包需另行核对。
+- `src/assets/zeloc-logo.png`、`src-tauri/icons/` 与安装器的 header.bmp、sidebar.bmp 属于 Zeloc 项目标识。两张安装器位图均为网格背景和项目图标。其他发行版本请明确标注发布主体。
+- [Maple Mono NF CN v7.6](https://github.com/subframe7536/maple-font/blob/v7.6/OFL.txt) 随附 Bold 字重的 WOFF2，实测 SHA-256 为 `7b19494252f02e21bf289750ec834bc484aeb24ca4b905222c0de8f756b32718`。与[字体转换说明](0.5.5-字体.md)吻合，保留[上游 OFL 1.1](../src/licenses/Maple-Mono.txt)。上述摘要仅对应随附字体，第三方图标字形的来源未逐一核实。
+- [Inter Variable](../src/licenses/Inter.txt) 与 [IBM Plex Mono](../src/licenses/IBM-Plex-Mono.txt) 均来自 Fontsource 5.3.0，所附许可与对应依赖中的 LICENSE 逐字节一致。微软雅黑仅调用系统字体，没有复制该字体文件。
+- [HarmonicDemo.csv](HarmonicDemo.csv) 含 512 个归一化谐波样点。源码包不含仪器实物照片、原始手册 PDF、厂商驱动二进制文件或 SDK 安装包。源码内的 `src/iviStandards.json` 记录规范 URL、版本、哈希与页数等索引信息。安装构建可能另取外部资料，实际二进制包需另行核对。
 
-## 已恢复的资料与分发待核项
+## 再分发范围待确认的资料
 
-下表列出的资料已进入本地 Git 仓库。厂商图标及生成的命令表会随前端引入客户端。没有查到覆盖这些文件的统一再分发证明，也没有逐条判定命令的权利归属。仓库根目录的 MPL-2.0 仅适用于项目有权以此许可发布的文件。
+以下资料包含在源码中，前端也会加载厂商图标及生成的命令表。尚未找到覆盖这些文件的统一再分发证明，单条命令的权利归属也未逐项确认。MPL-2.0 仅适用于项目有权以此许可发布的文件。
 
-| 本轮恢复内容 | 复查结果 |
+| 资料 | 范围与说明 |
 | --- | --- |
-| `src/catalog.generated.json` | TestController 261 份档案、12,032 项命令，DMM PC-TOOL 60 份档案、1,771 项命令。含原标签、连接参数及命令序列。`catalogChains.json` 中的 `reference` 段同步恢复 96 个键。 |
-| `src/reviewed.generated.json` 的 `NSF` 与 `TestFlow` | NSF 765 组、43,612 行，TestFlow 327 组、26,934 行。含语法、标签、参数等批量提取内容。审查使用已有结构化结果，未访问受保护容器。 |
+| `src/catalog.generated.json` | TestController 261 份档案、12,032 项命令，DMM PC-TOOL 60 份档案、1,771 项命令。含原标签、连接参数及命令序列。`catalogChains.json` 中的 `reference` 段包含 96 个键。 |
+| `src/reviewed.generated.json` 的 `NSF` 与 `TestFlow` | NSF 765 组、43,612 行，TestFlow 327 组、26,934 行。含语法、标签、参数等批量提取内容。统计依据为结构化数据。 |
 | `src/assets/brands/` 的 21 张厂商 PNG 原图 | [原图 SHA-256](../licenses/brand-originals.json) 配合 [加载代码](../src/instrumentBrands.ts) 复查。其中部分图有来源链接，仍待核对图形使用条款。品牌名称用于识别设备，不代表厂商背书。 |
 
-## 修订结果
+## 统计与复核
 
-- 将 21 张原图以及三份命令 JSON 与本地留存文件逐字节核对。基础档案与命令参考合计 30,637 项，另有 NSF、TestFlow、Python 共 1,118 组、77,838 行。各表有重叠，未将其相加作为独立命令总数。
-- 已从源码和界面移除旧手册索引、检索组件及配套脚本。仪器命令库保留命令检索和厂商 Python 库，本地命令资料可在检索页展开导入。内置命令可按功能、类型检索，并对照参数和应答。原始出处仍保留在资料文件、桌面查询接口和许可文档中。
-- 运行 `node --test scripts/check-command-audit.mjs scripts/check-reviewed-417.mjs scripts/check-model-capabilities.mjs scripts/check-brands-505.mjs`，16 项测试通过。未连接实机。
+基础档案与命令参考合计 30,637 项，另有 NSF、TestFlow、Python 共 1,118 组、77,838 行。各表有重叠，不能相加作为独立命令总数。命令库支持按功能、类型检索及对照参数和应答，来源信息见资料文件、桌面查询接口和许可文档。
 
-## 发布前检查
+在仓库根目录执行以下命令，核对资料分组、品牌图摘要、命令检索和型号映射。
 
-1. 授权未明的材料可申请书面授权，也可在另建的公开副本中改用文字品牌标识，改为用户本地导入有权使用的资料，或依据获许可的材料独立整理。若决定排除这些文件，公开副本应从整理后的干净快照开始。仅删除工作区文件会保留以往提交中的资源。
-2. 在选定的分发版本执行 `py -3 scripts/check-source.py`，核对资料分组与品牌图摘要。若分发范围调整，同步更新清单、测试及声明。此脚本只检查文件和数量。
-3. 复查源码 ZIP、演示 HTML、可执行文件和安装包是否包含上表资料及相应声明。新增资料时记录来源、版本、发行条件、适用范围和核对日期，避免将个人目录、用户图片、设备记录或私有资料作为公开示例。
+```powershell
+py -3 scripts/check-source.py
+node --test scripts/check-command-audit.mjs scripts/check-reviewed-417.mjs scripts/check-model-capabilities.mjs scripts/check-brands-505.mjs
+```
+
+自动化检查不验证实机行为或再分发授权。发布前需核对源码包、演示 HTML 和安装包中的实际资料及对应声明。对于授权范围未明的材料，可取得书面许可、改用文字标识、改由用户导入有权使用的资料，或根据许可明确的来源独立整理。变更分发范围时应同步更新清单、测试和声明。

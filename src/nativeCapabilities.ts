@@ -42,7 +42,7 @@ export function nativeCapabilities(d: Profile): Declaration | undefined {
     const params = ['output', 'waveform', 'frequency', 'amplitude', 'offset', 'phase', 'duty', 'symmetry',
       'load', 'polarity', 'width', 'rise', 'fall', 'stdev', 'bandEnabled', 'bandwidth', 'arb'];
     const result = spec ? declare(2, [], params, spec.arbUpload ? ['arbUpload'] : []) : declare(2, params, []);
-    // docs/0.3.51-信号源实机控制.md 仅验证 CH1 频率，未开启输出。
+    // 信号源实测范围仅覆盖输出关闭时的 CH1 频率设置。
     if (profile.model === 'SDG1062X Plus') result.tested = {
       frequency: { version: '0.3.51', transport: 'USBTMC', mode: 'SCPI', scope: 'CH1 · SIN · OUT OFF · 1000–1001 Hz' },
     };

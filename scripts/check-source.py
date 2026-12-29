@@ -70,6 +70,13 @@ for item in inventory["dependencies"]:
     require(item["texts"] or item["scope"] == "dev/optional", item["name"])
 if Path(".git").exists():
     for path in subprocess.check_output(["git", "ls-files", "-z"]).decode().split(chr(0)):
+        # 即使使用 git add -f，也不要把本地工作记录或运行数据收进源码包。
+        name = Path(path).name.lower()
+        require(not path.lower().startswith((".codex/", "data/", "logs/", "records/", "驱动/"))
+                and name not in {"agents.md", ".env"}
+                and not (name.startswith(".env.") and name != ".env.example")
+                and not name.startswith("codex-clipboard-")
+                and not name.endswith((".log", ".local", ".pfx", ".key")), path)
         require(not path.lower().endswith((".exe", ".dll", ".msi", ".pdf", ".zip", ".whl", ".sys"))
                 and not path.startswith(("local-only/", "release/", ".packaging-cache/", ".labdeck-ai/",
                                          ".cargo/", "src-tauri/target/", "node_modules/")), path)

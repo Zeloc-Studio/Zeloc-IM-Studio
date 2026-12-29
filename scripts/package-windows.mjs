@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
+import { homedir } from 'node:os';
 import { stageIviResources } from './ivi-resources.mjs';
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
@@ -12,6 +13,19 @@ if (process.platform !== 'win32' || process.arch !== 'x64') {
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const installer = join(root, 'src-tauri', 'installer');
+// Rust 运行时诊断可能内嵌编译机的绝对路径。保留已有编译选项，用单元分隔符支持含空格的目录。
+const rustFlags = process.env.CARGO_ENCODED_RUSTFLAGS?.split('\x1f')
+  ?? (process.env.RUSTFLAGS || '').split(/ +/).filter(Boolean);
+const remap = (path, label) => {
+  const flag = '--remap-path-prefix=' + path + '=/build/' + label;
+  if (!rustFlags.includes(flag)) rustFlags.push(flag);
+};
+for (const slash of [sep, '/']) {
+  remap(homedir().split(sep).join(slash), 'home');
+  remap(join(root, '.').replace(/[\\/]+$/, '').split(sep).join(slash), 'project');
+}
+process.env.CARGO_ENCODED_RUSTFLAGS = rustFlags.join('\x1f');
+
 const { productName, version } = JSON.parse(readFileSync(join(root, 'src-tauri', 'tauri.conf.json'), 'utf8'));
 const filename = `Zeloc-IM-Studio_${version}_x64-setup.exe`;
 const destination = join(root, filename);

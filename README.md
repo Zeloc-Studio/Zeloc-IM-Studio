@@ -84,7 +84,7 @@ npm.cmd run dev
 - **适配新型号** · 界面和工作流位于 [src](src/)，桌面宿主位于 [src-tauri](src-tauri/)，仪器通讯位于 [engine](engine/)，AI 连接工具位于 [server](server/)。提交适配时请附手册依据和脱敏的应答样例。
 - **反馈问题** · 打开右下角「日志 → 生成问题报告」，脱敏后按[贡献指南](CONTRIBUTING.md)提交。涉及凭据或安全问题，请参阅[私密报告说明](SECURITY.md)。
 
-**后续方向** · V0.6 计划扩展 AI 能完成的实验操作，V0.7 计划增强插件与开发工具。已交付的功能见[版本记录](CHANGELOG.md)。
+各版本已发布的功能见[版本记录](CHANGELOG.md)。
 
 ## 开发者与 AI 协作
 

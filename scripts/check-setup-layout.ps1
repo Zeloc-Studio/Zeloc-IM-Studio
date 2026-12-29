@@ -1,4 +1,4 @@
-﻿# 在 NEW 下运行。编译测试入口，不启动安装器主流程、不安装或卸载。
+﻿# 在仓库根目录运行。编译测试入口，不启动安装器主流程、不安装或卸载。
 param([switch]$WithoutIvi)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent

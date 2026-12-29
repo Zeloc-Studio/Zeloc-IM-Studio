@@ -1,17 +1,13 @@
 # 可替换的 LGPL 依赖
 
-## 核对计划
-
-1. 确认 Windows x64 打包环境实际使用的库、版本及文件摘要。
-2. 从 PyPI 官方发布记录核对源码归档与 wheel 的 SHA-256，再比对 wheel 和安装文件。
-3. 检查源码内的上游许可、构建脚本及实际 libusb 版本。归档保留原样，补充可离线执行的完整性检查及重建说明。
+Windows x64 客户端从 `engine-libs` 加载 zeroconf 和 libusb。本目录提供对应的源码归档、许可、构建材料和校验脚本。以下步骤适用于项目源码中的 `lgpl-source` 目录以及安装目录下的 `licenses\lgpl-source`。
 
 ## 来源和证据
 
 - [zeroconf 0.154.1](https://pypi.org/project/zeroconf/0.154.1/) 采用 LGPL-2.1-or-later。保留 PyPI 原始源码归档。纯 Python 部署取 src/zeroconf，不依赖 Cython 扩展。版权说明和协议全文见 [zeroconf-COPYING.txt](zeroconf-COPYING.txt)。
-- [libusb-package 1.0.30.1](https://pypi.org/project/libusb-package/1.0.30.1/) 的包装代码采用 Apache-2.0，见 [libusb-package-LICENSE.txt](libusb-package-LICENSE.txt)。此版本的 PyPI 仅提供 wheel。Windows x64 wheel 的 _version.py 记录了 g09711f405，已取得[对应提交](https://github.com/pyocd/libusb-package/tree/09711f4056efd55f5591ecfad1826c83b411c7c2)的原始源码及构建脚本。
+- [libusb-package 1.0.30.1](https://pypi.org/project/libusb-package/1.0.30.1/) 的包装代码采用 Apache-2.0，见 [libusb-package-LICENSE.txt](libusb-package-LICENSE.txt)。此版本的 PyPI 仅提供 wheel。Windows x64 wheel 的 _version.py 记录了 g09711f405，本目录包含[对应提交](https://github.com/pyocd/libusb-package/tree/09711f4056efd55f5591ecfad1826c83b411c7c2)的原始源码及构建脚本。
 - 上述提交的 [Git 树](https://api.github.com/repos/pyocd/libusb-package/git/trees/09711f4056efd55f5591ecfad1826c83b411c7c2?recursive=1)将 src/libusb 固定在 [87a55632db62c9bdc58cd31d3ccfa673f1bb017f](https://github.com/libusb/libusb/tree/87a55632db62c9bdc58cd31d3ccfa673f1bb017f)。这是 libusb 1.0.30 的源代码，采用 LGPL-2.1-or-later，见 [libusb-COPYING.txt](libusb-COPYING.txt)。子模块单独附在 libusb-1.0.30.tar.gz。两个 GitHub 归档只更改外部文件名，内部文件未重写。
-- [sources.json](sources.json) 记录三个归档、两个官方 wheel 和 x64 DLL 的 SHA-256。核对使用了 PyPI 的[包装库元数据](https://pypi.org/pypi/libusb-package/1.0.30.1/json)及[发现库元数据](https://pypi.org/pypi/zeroconf/0.154.1/json)。GitHub 归档使用固定提交和本次下载摘要。若上游重新生成压缩包导致摘要变化，请人工核对提交、文件和差异后再更新，勿直接跳过校验。
+- [sources.json](sources.json) 记录三个归档、两个官方 wheel 和 x64 DLL 的 SHA-256。核对使用了 PyPI 的[包装库元数据](https://pypi.org/pypi/libusb-package/1.0.30.1/json)及[发现库元数据](https://pypi.org/pypi/zeroconf/0.154.1/json)。GitHub 归档按提交和文件摘要固定版本。若上游重新生成压缩包导致摘要变化，请人工核对提交、文件和差异后再更新，勿直接跳过校验。
 
 ## 离线核查与重建
 
@@ -37,9 +33,9 @@ Get-Item "$work\dll\libusb-1.0.dll"
 
 1. 从安装目录 `licenses\lgpl-source` 出发，`py -3 verify.py --check-libs ..\..\engine-libs` 可核对出厂版本。这是可选的出厂一致性检查，自行修改后摘要不同属正常情况。
 2. libusb 使用与原始版本 ABI 兼容的 Windows x64 DLL，放到安装目录 `engine-libs\libusb_package\libusb-1.0.dll`。保留旁边的 Python 包装模块。
-3. zeroconf 使用与引擎及 ifaddr 兼容的完整纯 Python 包，放到 `engine-libs\zeroconf`。该目录下应直接包含 __init__.py 及其子目录。更换整目录，避免混入上次安装的缓存或旧的 .pyd。
+3. zeroconf 使用与引擎及 ifaddr 兼容的完整纯 Python 包，放到 `engine-libs\zeroconf`。该目录下应直接包含 `__init__.py` 及各子目录。更换整目录，避免混入上次安装的缓存或旧的 .pyd。
 4. 在安装根目录执行 `.\labdeck-engine.exe --library-info` 检查库的实际加载位置和版本。出现错误时，关闭程序并还原备份，重新检查。升级软件前请另存自定义版本。
 
-## 核对结果
+## 原始版本的校验依据
 
-已比对 PyPI 原始文件摘要、两份 GitHub 源码提交及子模块关联。Windows x64 wheel 与本次打包环境中的 DLL 逐字节相符，其版本 1.0.30.12037 与源码 version.h 和 version_nano.h 一致。zeroconf 的 33 个 Python 文件在统一换行符后与源码和官方 CPython 3.14 x64 wheel 一致。已离线检查归档及许可文件，验证解出的源码树与原始库样本。未运行上游构建脚本，未宣称不同工具链重新编译后 DLL 逐字节一致。
+Windows x64 发行版中的 DLL 与对应 wheel 中的文件逐字节相符。其版本 1.0.30.12037 与源码中的 `version.h` 和 `version_nano.h` 一致。zeroconf 的 33 个 Python 文件在统一换行符后与源码和官方 CPython 3.14 x64 wheel 一致。校验脚本不执行上游构建脚本，不同工具链重新编译的 DLL 可能具有不同的文件摘要。

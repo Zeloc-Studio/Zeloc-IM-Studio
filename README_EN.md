@@ -84,7 +84,7 @@ Follow the [quick start](docs/quickstart-en.md) to grant access in simulation, t
 - **Add a model.** Browse the [UI and workflows](src/), [desktop host](src-tauri/), [instrument engine](engine/) and [AI connectors](server/). Include a manual reference and anonymized sample replies with your adapter.
 - **Report a problem.** Open **Log → Prepare problem report**, redact sensitive information and follow the [contribution guide](CONTRIBUTING.md). For credentials or security concerns, read the [private reporting guide](SECURITY.md).
 
-**Planned directions** · V0.6 focuses on more AI-assisted experiment operations. V0.7 focuses on plugins and developer tools. See the [changelog](CHANGELOG.md) for shipped features.
+See the [changelog](CHANGELOG.md) for features included in each release.
 
 ## Developer and AI tools
 
