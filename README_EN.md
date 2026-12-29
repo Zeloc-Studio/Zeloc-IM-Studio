@@ -86,6 +86,27 @@ Follow the [quick start](docs/quickstart-en.md) to grant access in simulation, t
 
 **Planned directions** · V0.6 focuses on more AI-assisted experiment operations. V0.7 focuses on plugins and developer tools. See the [changelog](CHANGELOG.md) for shipped features.
 
+## Developer and AI tools
+
+[Zeloc Studio](http://zeloc-studio.com) leads product design, hardware testing and releases. Codex and DeepSeek assisted with software development.
+
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/Zeloc-Studio"><img src="https://avatars.githubusercontent.com/u/131243743?s=128" width="64" height="64" alt="Zeloc Studio"><br><strong>Zeloc Studio</strong></a><br>
+      <sub>Maintainer</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=128" width="64" height="64" alt="Codex"><br><strong>Codex</strong></a><br>
+      <sub>AI tool</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=128" width="64" height="64" alt="DeepSeek"><br><strong>DeepSeek</strong></a><br>
+      <sub>AI tool</sub>
+    </td>
+  </tr>
+</table>
+
 ## License and acknowledgments
 
 [Zeloc Studio](http://zeloc-studio.com) licenses original project code under [MPL-2.0](LICENSE). Thanks to the contributors to Tauri, React, React Flow, PyVISA, PyVISA-py and the instrument data projects. Third-party components, fonts, data and marks retain their own terms.

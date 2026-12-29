@@ -86,6 +86,27 @@ npm.cmd run dev
 
 **后续方向** · V0.6 计划扩展 AI 能完成的实验操作，V0.7 计划增强插件与开发工具。已交付的功能见[版本记录](CHANGELOG.md)。
 
+## 开发者与 AI 协作
+
+[载流子工作室](http://zeloc-studio.com) 负责产品设计、仪器实测与版本发布。开发过程中使用了 Codex 和 DeepSeek 辅助编程。
+
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/Zeloc-Studio"><img src="https://avatars.githubusercontent.com/u/131243743?s=128" width="64" height="64" alt="载流子 Zeloc"><br><strong>载流子 Zeloc</strong></a><br>
+      <sub>项目维护者</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=128" width="64" height="64" alt="Codex"><br><strong>Codex</strong></a><br>
+      <sub>AI 辅助开发</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=128" width="64" height="64" alt="DeepSeek"><br><strong>DeepSeek</strong></a><br>
+      <sub>AI 辅助开发</sub>
+    </td>
+  </tr>
+</table>
+
 ## 许可与致谢
 
 [载流子 Zeloc](http://zeloc-studio.com) 的项目原创代码采用 [MPL-2.0](LICENSE)。感谢 Tauri、React、React Flow、PyVISA、PyVISA-py 等开源项目及仪器资料贡献者。第三方组件、字体、资料和标识各自适用其授权条款。
