@@ -9,7 +9,9 @@ description: 通过已授权的 Zeloc I&M Studio 桌面客户端操作仪器和�
 
 ## 连接与发现
 
-使用用户已配置的 desktop_* MCP 工具，或用 Node.js 执行本 Skill 上一级目录的 zeloc-desktop.mjs。CLI 子命令与 MCP 名称去掉 desktop_ 前缀后一致。CLI 参数可用 JSON、@文件名或 - 标准输入。连接串只由用户在父进程的 ZELOC_DESKTOP 中配置，不读取、回显或保存。这个 Skill 无需独立授权。桌面版和浏览器模拟服务分离。
+本 Skill 提供操作指引，无需单独授权。使用用户已配置的 `desktop_*` MCP 工具，或用 Node.js 22 及以上版本运行「AI 接入 → CLI · 快速接入」提供的命令。自动接入时保留命令中脚本路径、`--local` 和上位机生成的安装标识，只替换最后的 `inspect` 为所需动作并按需追加参数。CLI 动作名为 MCP 工具名去掉 `desktop_` 前缀，参数支持 JSON、`@文件名` 或 `-` 标准输入。
+
+「本机自动接入」仅供同一 Windows 账户下的本机程序在授权期间使用。仅列出 MCP 工具或通过上位机自检无法证明当前助手已连接。若访问已关闭，请用户确认环境并重新开启「允许 AI 访问」，然后用现有工具重新检查。不要自动重放写操作。手动模式的 `ZELOC_DESKTOP` 由用户在本机设置，不索取、读取、回显或保存连接串。桌面版与浏览器模拟服务分别授权。
 
 1. 先执行 desktop_inspect，核对 simulation、档案 ID、型号、地址与连接状态。指定 deviceId 查询身份、能力、缓存与适配信息。缓存不代表本次测量。若同型号多台设备无法确定目标，请询问用户。切换模拟或实机环境后需要重新授权。
 2. 调用 desktop_workspace，传 {"read":{"scope":"overview"}} 读取页面、记录、工作台、工作流、插件和支持的 actions。传 {"describe":"widget.add"} 查询操作所需 JSON 格式，传 {"describe":"read"} 查看可读范围。仅查看完成用户任务所需的记录。查询某资源使用 {"read":{"scope":"workbench","id":"实际编号"}}，可用 offset、limit 和 datasetId 分页。

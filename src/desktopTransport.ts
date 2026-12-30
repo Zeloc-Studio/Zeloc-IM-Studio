@@ -7,12 +7,12 @@ let transition: Promise<unknown> = Promise.resolve();
 let active = 0;
 let generation = 0;
 
-export async function openDesktopBridge(): Promise<string> {
+export async function openDesktopBridge(local = false): Promise<string> {
   active = 0;
   const current = ++generation;
   const opening = transition.then(async () => {
     const key = Array.from(crypto.getRandomValues(new Uint8Array(32)), n => n.toString(16).padStart(2, '0')).join('');
-    const port = await invoke<number>('open_desktop_bridge', { key });
+    const port = await invoke<number>('open_desktop_bridge', { key, local });
     if (generation !== current) throw new Error('Desktop session superseded');
     active = current;
     return port + ':' + key;

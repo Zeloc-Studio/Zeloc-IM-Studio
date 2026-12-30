@@ -2,15 +2,28 @@
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use std::collections::VecDeque;
+use std::future::{poll_fn, Future};
+use std::pin::Pin;
 use std::sync::{Arc, Mutex, MutexGuard};
+use std::task::Poll;
 use std::time::{Duration, Instant};
 use tauri::async_runtime::JoinHandle;
 use tauri::Manager;
-use tokio::io::{AsyncBufReadExt, AsyncReadExt, AsyncWriteExt, BufReader};
-use tokio::net::{TcpListener, TcpStream};
+use tokio::io::{AsyncBufReadExt, AsyncRead, AsyncReadExt, AsyncWriteExt, BufReader, ReadBuf};
+use tokio::net::TcpListener;
 use tokio::sync::oneshot;
 use tokio::task::JoinSet;
 use tokio::time::timeout;
+
+#[cfg(windows)]
+mod local_pipe;
+#[cfg(windows)]
+pub use local_pipe::local_pipe_id;
+
+#[cfg(not(windows))]
+pub fn local_pipe_id() -> Result<String, &'static str> {
+    Err("local_bridge_unavailable")
+}
 
 const REQUEST_LIMIT: usize = 512 * 1024;
 const RESPONSE_LIMIT: usize = 2 * 1024 * 1024;
@@ -99,8 +112,18 @@ fn lock<T>(state: &Mutex<T>) -> Result<MutexGuard<'_, T>, &'static str> {
     state.lock().map_err(|_| "bridge_unavailable")
 }
 
+// 按服务端监听类型选择认证方式，不能由客户端在报文中指定或降级。
+enum Access<'a> {
+    Tcp(&'a str),
+    #[cfg(windows)]
+    UserPipe,
+}
+
 // 每条连接只接受一个换行结尾的 JSON 请求。先限制字节数，再交给 JSON 解析器。
-async fn receive(stream: &mut TcpStream, key: &str) -> Result<Value, &'static str> {
+async fn receive(
+    stream: &mut (impl AsyncRead + Unpin),
+    access: Access<'_>,
+) -> Result<Value, &'static str> {
     let mut bytes = vec![];
     let mut reader = BufReader::new(stream.take((REQUEST_LIMIT + 1) as u64));
     reader
@@ -113,42 +136,55 @@ async fn receive(stream: &mut TcpStream, key: &str) -> Result<Value, &'static st
     if bytes.last() != Some(&b'\n') || !reader.buffer().is_empty() {
         return Err("invalid_request");
     }
-    let envelope: Envelope = serde_json::from_slice(&bytes).map_err(|_| "invalid_request")?;
-    if envelope.key != key {
-        return Err("session_invalid");
-    }
-    match envelope.request.get("type").and_then(Value::as_str) {
+    let request = match access {
+        Access::Tcp(key) => {
+            let envelope: Envelope =
+                serde_json::from_slice(&bytes).map_err(|_| "invalid_request")?;
+            if envelope.key != key {
+                return Err("session_invalid");
+            }
+            envelope.request
+        }
+        #[cfg(windows)]
+        Access::UserPipe => serde_json::from_slice(&bytes).map_err(|_| "invalid_request")?,
+    };
+    match request.get("type").and_then(Value::as_str) {
         Some(
             "inspect" | "status" | "stop" | "propose" | "driver" | "plugin" | "pluginTool"
             | "pluginManage" | "navigate" | "workspace" | "experiment" | "connection" | "adapt"
             | "report" | "catalog",
-        ) => Ok(envelope.request),
+        ) => Ok(request),
         _ => Err("unsupported_action"),
     }
 }
 
 async fn exchange(
-    stream: &mut TcpStream,
+    stream: &mut (impl AsyncRead + Unpin),
     generation: u64,
-    key: &str,
+    access: Access<'_>,
     queue: &Shared,
 ) -> Result<Value, &'static str> {
-    let request = timeout(IO_LIMIT, receive(stream, key))
+    let request = timeout(IO_LIMIT, receive(stream, access))
         .await
         .map_err(|_| "read_timeout")??;
     let mut rx = lock(queue)?.push(generation, request)?;
-    let deadline = Instant::now() + WAIT;
-    loop {
-        // 客户端挂断或额外发送内容时丢弃未交付的请求。已被应用接收的操作可能已经执行。
-        match timeout(Duration::from_millis(50), &mut rx).await {
-            Ok(result) => return result.map_err(|_| "session_closed"),
-            Err(_) if Instant::now() >= deadline => return Err("request_timeout"),
-            Err(_) => match stream.try_read(&mut [0u8]) {
-                Err(e) if e.kind() == std::io::ErrorKind::WouldBlock => (),
-                _ => return Err("connection_closed"),
-            },
-        }
-    }
+    // TCP 与管道共享挂断检测。请求只入队一次，断开时丢弃未交付的请求，不重放写入。
+    timeout(
+        WAIT,
+        poll_fn(|cx| {
+            if Pin::new(&mut *stream)
+                .poll_read(cx, &mut ReadBuf::new(&mut [0]))
+                .is_ready()
+            {
+                return Poll::Ready(Err("connection_closed"));
+            }
+            Pin::new(&mut rx)
+                .poll(cx)
+                .map(|reply| reply.map_err(|_| "session_closed"))
+        }),
+    )
+    .await
+    .map_err(|_| "request_timeout")?
 }
 
 fn encode_reply(response: Value) -> Vec<u8> {
@@ -184,7 +220,7 @@ async fn serve(listener: TcpListener, generation: u64, key: String, queue: Share
         let key = key.clone();
         let queue = queue.clone();
         clients.spawn(async move {
-            let response = exchange(&mut client, generation, &key, &queue)
+            let response = exchange(&mut client, generation, Access::Tcp(&key), &queue)
                 .await
                 .unwrap_or_else(|error| json!({"ok":false, "error":error}));
             let _ = timeout(IO_LIMIT, client.write_all(&encode_reply(response))).await;
@@ -196,11 +232,15 @@ struct Session {
     deadline: Instant,
     queue: Shared,
     server: JoinHandle<()>,
+    local_server: Option<JoinHandle<()>>,
 }
 
 impl Drop for Session {
     fn drop(&mut self) {
         self.server.abort();
+        if let Some(server) = self.local_server.as_ref() {
+            server.abort();
+        }
     }
 }
 
@@ -221,6 +261,15 @@ impl Host {
             self.current = None;
             return Err("session_expired");
         }
+        if self
+            .current
+            .as_ref()
+            .and_then(|s| s.local_server.as_ref())
+            .is_some_and(|s| s.inner().is_finished())
+        {
+            self.current = None;
+            return Err("local_bridge_unavailable");
+        }
         self.current.as_ref().ok_or("session_closed")
     }
 }
@@ -236,11 +285,17 @@ impl DesktopBridge {
         }
     }
 
+    #[cfg(test)]
     async fn open(&self, key: String) -> Result<u16, &'static str> {
-        self.open_for(key, SESSION_LIMIT).await
+        self.open_for(key, SESSION_LIMIT, false).await
     }
 
-    async fn open_for(&self, key: String, lifetime: Duration) -> Result<u16, &'static str> {
+    async fn open_for(
+        &self,
+        key: String,
+        lifetime: Duration,
+        local: bool,
+    ) -> Result<u16, &'static str> {
         // 先撤销原会话。重开失败也不能继续使用旧连接串。
         let generation = {
             let mut host = lock(&self.0)?;
@@ -256,12 +311,35 @@ impl DesktopBridge {
             .map_err(|_| "bind_failed")?;
         let port = listener.local_addr().map_err(|_| "bind_failed")?.port();
         let queue = Shared::default();
+        #[cfg(windows)]
+        let pipe = if local {
+            Some(local_pipe::Listener::bind().await?)
+        } else {
+            None
+        };
+        #[cfg(not(windows))]
+        if local {
+            return Err("local_bridge_unavailable");
+        }
         let mut host = lock(&self.0)?;
         // 绑定端口期间若已关闭或重开，不让迟到的旧请求恢复授权。
         if host.generation != generation {
             return Err("session_closed");
         }
         let deadline = Instant::now() + lifetime;
+        #[cfg(windows)]
+        let local_server = pipe.map(|listener| {
+            let pipe_queue = queue.clone();
+            tauri::async_runtime::spawn(async move {
+                let _ = tokio::time::timeout_at(
+                    deadline.into(),
+                    listener.serve(generation, pipe_queue),
+                )
+                .await;
+            })
+        });
+        #[cfg(not(windows))]
+        let local_server = None;
         let work = serve(listener, generation, key, queue.clone());
         let server = tauri::async_runtime::spawn(async move {
             // 独立于 WebView 轮询。即使没有任何请求，到期也会释放监听端口并取消旧连接。
@@ -271,6 +349,7 @@ impl DesktopBridge {
             deadline,
             queue,
             server,
+            local_server,
         });
         Ok(port)
     }
@@ -313,8 +392,11 @@ pub fn desktop_tools_path(app: tauri::AppHandle) -> Result<std::path::PathBuf, &
 pub async fn open_desktop_bridge(
     bridge: tauri::State<'_, DesktopBridge>,
     key: String,
+    local: Option<bool>,
 ) -> Result<u16, &'static str> {
-    bridge.open(key).await
+    bridge
+        .open_for(key, SESSION_LIMIT, local.unwrap_or(false))
+        .await
 }
 
 #[tauri::command]
@@ -341,6 +423,7 @@ pub fn reply_desktop_request(
 #[cfg(test)]
 mod tests {
     use super::*;
+    use tokio::net::TcpStream;
 
     fn fixture() -> Value {
         json!({"type":"inspect","deviceId":"fixture"})
@@ -431,7 +514,7 @@ mod tests {
             let state = DesktopBridge::default();
             let key = "e".repeat(64);
             let port = state
-                .open_for(key.clone(), Duration::from_millis(500))
+                .open_for(key.clone(), Duration::from_millis(500), false)
                 .await
                 .unwrap();
             let mut client = send(port, &key, fixture()).await;
@@ -574,5 +657,118 @@ mod tests {
             "response_too_large"
         );
         assert!(result.len() < 128);
+    }
+
+    #[cfg(windows)]
+    #[test]
+    fn local_access_is_opt_in_bounded_and_reusable_after_revocation() {
+        use tokio::net::windows::named_pipe::ClientOptions;
+        tauri::async_runtime::block_on(async {
+            let id = local_pipe_id().unwrap();
+            assert_eq!(id.len(), 64);
+            assert_eq!(id, local_pipe_id().unwrap());
+            let pipe = format!(r"\\.\pipe\zeloc-im-{id}");
+            let connect = || ClientOptions::new().open(&pipe);
+            let state = DesktopBridge::default();
+            state.open("a".repeat(64)).await.unwrap();
+            assert!(connect().is_err());
+            let port = state
+                .open_for("b".repeat(64), SESSION_LIMIT, true)
+                .await
+                .unwrap();
+            let other = DesktopBridge::default();
+            assert_eq!(
+                other.open_for("c".repeat(64), SESSION_LIMIT, true).await,
+                Err("local_bridge_busy")
+            );
+
+            // 本地开关不会放宽 TCP 的验证要求。管道也只能调用已有白名单中的动作。
+            let mut client = TcpStream::connect(("127.0.0.1", port)).await.unwrap();
+            client.write_all(b"{\"type\":\"inspect\"}\n").await.unwrap();
+            assert_eq!(read(client).await["error"], "invalid_request");
+            drop(connect().unwrap());
+            tokio::time::sleep(Duration::from_millis(50)).await;
+            let mut bad = connect().unwrap();
+            bad.write_all(b"{\"type\":\"unknown\"}\n").await.unwrap();
+            let mut line = String::new();
+            timeout(IO_LIMIT, BufReader::new(bad).read_line(&mut line))
+                .await
+                .unwrap()
+                .unwrap();
+            assert_eq!(
+                serde_json::from_str::<Value>(&line).unwrap()["error"],
+                "unsupported_action"
+            );
+
+            // 在同一份配置下，分别验证 CLI、MCP 自检、撤销和重开。
+            let resources = std::path::Path::new(env!("OUT_DIR"))
+                .ancestors()
+                .find(|dir| dir.ends_with("build"))
+                .and_then(std::path::Path::parent)
+                .unwrap();
+            let entry = bundled_script(resources).unwrap();
+            let run = |mode: &'static str| {
+                let entry = entry.clone();
+                let id = id.clone();
+                tauri::async_runtime::spawn_blocking(move || {
+                    std::process::Command::new("node")
+                        .env_remove("ZELOC_DESKTOP")
+                        .arg(entry)
+                        .args(["--local", &id, mode])
+                        .output()
+                        .unwrap()
+                })
+            };
+            let cli = run("inspect");
+            let job = next(&state).await;
+            assert_eq!(job.request, json!({"type":"inspect"}));
+            // 超过一个管道缓冲区的多字节应答必须完整送达。
+            let reply = json!({"ok":true,"simulation":true,"profiles":[{"id":"fixture","name":"仪器".repeat(32768)}]});
+            state.reply(&job.id, reply.clone()).unwrap();
+            let cli = cli.await.unwrap();
+            assert!(cli.status.success());
+            assert_eq!(serde_json::from_slice::<Value>(&cli.stdout).unwrap(), reply);
+
+            let mut pending = connect().unwrap();
+            pending
+                .write_all(b"{\"type\":\"inspect\"}\n")
+                .await
+                .unwrap();
+            let old = next(&state).await;
+            state.close();
+            let eof = timeout(Duration::from_secs(2), pending.read(&mut [0]))
+                .await
+                .unwrap();
+            assert!(eof.is_err() || eof.unwrap() == 0);
+            drop(pending);
+            assert!(!run("inspect").await.unwrap().status.success());
+            state
+                .open_for("d".repeat(64), SESSION_LIMIT, true)
+                .await
+                .unwrap();
+            let check = run("selftest");
+            let new = next(&state).await;
+            assert_ne!(old.id, new.id);
+            assert!(state.reply(&old.id, reply.clone()).is_err());
+            state.reply(&new.id, reply).unwrap();
+            let check = check.await.unwrap();
+            assert!(check.status.success());
+            let result: Value = serde_json::from_slice(&check.stdout).unwrap();
+            assert_eq!(result["ok"], true);
+            assert!(result["tools"].as_u64().unwrap() > 0);
+            assert!(result.get("profiles").is_none());
+
+            state
+                .open_for("e".repeat(64), Duration::from_millis(250), true)
+                .await
+                .unwrap();
+            let mut stale = connect().unwrap();
+            let eof = timeout(Duration::from_secs(2), stale.read(&mut [0]))
+                .await
+                .unwrap();
+            assert!(eof.is_err() || eof.unwrap() == 0);
+            assert!(connect().is_err());
+            assert!(matches!(state.next(), Err("session_expired")));
+        });
     }
 }

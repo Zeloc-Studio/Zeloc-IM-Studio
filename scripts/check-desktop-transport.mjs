@@ -152,3 +152,87 @@ test('桌面通道撤销后的迟到请求不会交给新会话',async()=>{
   await api.closeDesktopBridge();
   await assert.rejects(api.replyDesktopRequest('1',{ok:true}),/closed/);
 });
+
+async function setupModule(){
+  const result=await build({entryPoints:['src/desktopSetup.ts'],bundle:true,format:'cjs',write:false});
+  const entry={exports:{}};
+  Function('module',result.outputFiles[0].text)(entry);
+  return entry.exports;
+}
+
+test('桌面接入按客户端生成可解析的配置，路径适配空格、引号和扩展前缀',async()=>{
+  const {clients,setupCommands,nodePath}=await setupModule();
+  const setup={nodePath:'\\\\?\\C:\\Program Files\\nodejs\\node.exe',nodeVersion:'v22.5.0',
+    scriptPath:"\\\\?\\E:\\仪器's I&M Studio\\AI\\zeloc-desktop.mjs",localId:'a'.repeat(64)};
+  assert.equal(nodePath('\\\\?\\UNC\\server\\share\\仪器'),'//server/share/仪器');
+  const args=["E:/仪器's I&M Studio/AI/zeloc-desktop.mjs",'--local',setup.localId,'mcp'];
+  assert.equal(clients.length,6);
+  for(const name of clients){
+    const {config,cli,skill}=setupCommands(setup,true,name);
+    assert.doesNotMatch(config,/ZELOC_DESKTOP|\\\\\?\\|[0-9]+:[a-f0-9]{64}/);
+    assert.match(cli,/^& 'C:\/Program Files\/nodejs\/node.exe' 'E:\/仪器''s I&M Studio/);
+    assert.match(skill,/AI\/zeloc-desktop\/SKILL.md$/);
+    if(name==='Codex'){
+      const [section,cmd,argv]=config.split('\n');
+      assert.equal(section,'[mcp_servers.zeloc]');
+      assert.equal(cmd,'command = "C:/Program Files/nodejs/node.exe"');
+      assert.deepEqual(JSON.parse(argv.slice('args = '.length)),args);
+    }else{
+      const definition=JSON.parse(config)[name==='VS Code'?'servers':'mcpServers'].zeloc;
+      assert.equal(definition.command,'C:/Program Files/nodejs/node.exe');
+      assert.deepEqual(definition.args,args);
+    }
+    const manual=setupCommands(setup,false,name);
+    assert.doesNotMatch(manual.config,/--local|a{64}/);
+    assert.match(manual.cli,/Read-Host ZELOC_DESKTOP -AsSecureString/);
+  }
+  for(const bad of [{nodeVersion:'v18.0.0'},{scriptPath:null},{localId:'invalid'},{nodePath:'node'}]){
+    assert.equal(setupCommands({...setup,...bad},true,'Codex'),undefined);
+  }
+});
+
+test('只读自检不输出仪器信息，无效安装标识不能降级为 TCP',async t=>{
+  const {session,received}=await fixture(t,()=>JSON.stringify({ok:true,profiles:[{address:'private'}],simulation:true})+'\n');
+  const result=await cli(session,['selftest']);
+  assert.equal(result.code,0);
+  assert.deepEqual(JSON.parse(result.stdout),{ok:true,tools:15});
+  assert.equal((await cli(session,['--local','wrong','inspect'])).code,1);
+  assert.deepEqual(received,[{type:'inspect'}]);
+});
+
+test('同一个 MCP 工具进程支持先配置、再授权、撤销和重开，不混用旧连接串',{skip:process.platform!=='win32'},async t=>{
+  const {randomBytes}=await import('node:crypto');
+  const {resolve}=await import('node:path');
+  const id=randomBytes(32).toString('hex');
+  const path='\\\\.\\pipe\\zeloc-im-'+id;
+  const legacy=await fixture(t);
+  const client=new Client({name:'local-access',version:'1.0.0'});
+  const {setupCommands}=await setupModule();
+  const {config}=setupCommands({nodePath:process.execPath,nodeVersion:process.version,scriptPath:resolve(file),localId:id},true,'Cursor');
+  const serverSpec=JSON.parse(config).mcpServers.zeloc;
+  const transport=new StdioClientTransport({...serverSpec,env:{ZELOC_DESKTOP:legacy.session}});
+  await client.connect(transport);
+  t.after(()=>client.close());
+  const read=async()=>JSON.parse((await client.callTool({name:'desktop_inspect',arguments:{}})).content[0].text);
+  assert.equal((await client.listTools()).tools.length,15);
+  assert.equal((await read()).error,'access_closed');
+  for(const round of [1,2]){
+    const requests=[];
+    const pipe=createServer(socket=>{
+      let received='';
+      socket.on('data',chunk=>{
+        received+=chunk;
+        if(!received.endsWith('\n'))return;
+        requests.push(JSON.parse(received));
+        socket.end(JSON.stringify({ok:true,round,simulation:true,profiles:[]})+'\n');
+      });
+    });
+    pipe.listen(path);
+    await once(pipe,'listening');
+    try {assert.equal((await read()).round,round);}
+    finally {await new Promise(resolve=>pipe.close(resolve));}
+    assert.deepEqual(requests,[{type:'inspect'}]);
+    assert.equal((await read()).error,'access_closed');
+  }
+  assert.equal(legacy.received.length,0);
+});

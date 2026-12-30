@@ -4,7 +4,8 @@ import { closeDesktopBridge, nextDesktopRequest, openDesktopBridge, replyDesktop
 import { desktopRequest, inspectDesktop, prepareProposal, proposalSummary, runSummary, type DesktopContext, type Proposal } from './desktopProposals';
 import type { WorkflowRun } from './workflowRunner';
 import type { useWorkflowSession } from './useWorkflowSession';
-import {invoke,isTauri} from '@tauri-apps/api/core';
+import { useStored } from './storage';
+import {invoke} from '@tauri-apps/api/core';
 import {readCatalog} from './desktopCatalog';
 import {runPluginTool} from './desktopPluginTools';
 import {currentPluginControl, type PluginResult} from './desktopPluginControl';
@@ -35,12 +36,10 @@ type Task = { proposal:Proposal; stage:'testing'|'running'|'finished'; failure?:
 // 从打开到撤销只建立一份授权，所有异步任务都捕获发起时的代次，重新打开不能恢复旧任务。
 export function useDesktopAi(options: Options) {
   const [lastRequest,setLastRequest]=useState(0);
-  const [toolsPath, setToolsPath]=useState('');
+  // 只保留用户选择的接入方式，不保存授权、端口或临时连接串。
+  const [automatic,setAutomatic]=useStored('desktopAutomaticAccess',()=>true,v=>v===true);
   const environment=useRef(options.simulation);
   const owned=useRef<OwnedTasks>({});
-  useEffect(()=>{
-    if (isTauri()) void invoke<string>('desktop_tools_path').then(setToolsPath).catch(()=>setToolsPath(''));
-  },[]);
   const [session, setSession] = useState('');
   const [connecting, setConnecting] = useState(false);
   const [error, setError] = useState<MessageKey>();
@@ -98,14 +97,18 @@ export function useDesktopAi(options: Options) {
     setConnecting(true);
     setError(undefined);
     try {
-      const key = await openDesktopBridge();
+      const key = await openDesktopBridge(automatic);
       if (epoch !== active.current) return;
       if (latest.current.simulation !== environment.current) { close(); return; }
       until.current = expires;
       setSession(key);
       latest.current.audit('桌面 AI 已开启');
-    } catch {
-      if (epoch === active.current) setError('无法启动桌面通道，请重试。');
+    } catch (cause) {
+      if (epoch === active.current) setError(String(cause).includes('local_bridge_busy')
+        ? '自动接入通道已被占用，请检查其他实例，或关闭本机自动接入后重试。'
+        : String(cause).includes('local_bridge_unavailable')
+          ? '无法建立本机通道，请关闭本机自动接入后重试。'
+          : '无法启动桌面通道，请重试。');
     } finally { if (epoch === active.current) setConnecting(false); }
   }
 
@@ -269,6 +272,6 @@ export function useDesktopAi(options: Options) {
     if (until.current) void closeDesktopBridge().catch(() => undefined);
   }, []);
 
-  return {lastRequest,toolsPath,session,connecting,error,task,simulation:options.simulation,
+  return {lastRequest,automatic,setAutomatic,session,connecting,error,task,simulation:options.simulation,
     open,close,pending:busy(task),stop:()=>task && stop(task),expires:until.current};
 }

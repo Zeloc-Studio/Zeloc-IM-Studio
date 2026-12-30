@@ -8,6 +8,7 @@ use serde::{de::DeserializeOwned, Deserialize, Serialize};
 use tauri::Manager;
 
 mod desktop_bridge;
+mod desktop_setup;
 use desktop_bridge::{
     close_desktop_bridge, desktop_tools_path, next_desktop_request, open_desktop_bridge,
     reply_desktop_request, DesktopBridge,
@@ -250,6 +251,7 @@ fn main() {
     let result = builder
         .invoke_handler(tauri::generate_handler![
             desktop_tools_path,
+            desktop_setup::desktop_ai_setup,
             open_desktop_bridge,
             close_desktop_bridge,
             next_desktop_request,

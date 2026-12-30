@@ -70,13 +70,15 @@ Each instrument class shares a panel. Model adapters translate actions into inst
 
 ## Work with an AI assistant
 
-Open **AI access** at the bottom left of the desktop app. Use **CLI** for assistants that run commands or **MCP** for clients that support local tools. The [Skill](docs/desktop-skill/SKILL.md) describes the operations. Both connections use the same desktop authorization. An assistant can inspect devices, edit workbenches, run workflows and analyze recordings.
+These instructions apply to v0.5.13 and later. For v0.5.12, see the [previous guide](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/blob/v0.5.12/docs/quickstart-en.md).
 
-Follow the [quick start](docs/quickstart-en.md) to grant access in simulation, then try this prompt.
+Turn on **Simulation** in the Windows app and open **AI access** at the bottom left. The app checks for Node.js 22 or later. Leave **Automatic local access** selected, turn on **Allow AI access**, then click **Test connection** for a read-only check.
+
+Choose a method in the [quick start](docs/quickstart-en.md). For local **MCP**, copy the configuration for your client, save it and ask the assistant to call `desktop_inspect` to verify access. For **CLI**, use **Copy command** to get the PowerShell command for an assistant that can run local commands. The [Skill](docs/desktop-skill/SKILL.md) explains the operations. Try this prompt in simulation.
 
 > Check that simulation is on. If it is, list the instrument models, profile IDs and connection states. Which two instruments could I use for a Bode plot? Stop if hardware mode is active. Do not edit settings, send instrument commands or run a workflow.
 
-**Authorized tools can act without further confirmation, including changing hardware outputs.** Only authorize trusted tools and keep the temporary connection string private. Access lasts up to 24 hours. Turning off **Follow AI actions in the interface** only stops page navigation. Turn off **Allow AI access** to revoke access.
+**While automatic local access is authorized, other local programs running under the same Windows account can also act without confirmation, including changing hardware outputs.** Use it only in a trusted environment. Access lasts up to 24 hours. You can reuse your MCP configuration after granting access again. Turning off **Follow AI actions in the interface** only stops page navigation. Turn off **Allow AI access** to revoke access.
 
 ## Extend and contribute
 

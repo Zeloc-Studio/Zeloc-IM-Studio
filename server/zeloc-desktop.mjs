@@ -1,13 +1,16 @@
 #!/usr/bin/env node
-// 独立分发脚本。仅访问当前桌面用户主动开放的回环端口，无客户端配置文件或常驻服务。
+// 独立分发脚本。本机自动接入走用户专属管道，手动模式沿用临时连接串和回环端口。
 import { createConnection } from 'node:net';
 import { createReadStream } from 'node:fs';
 
 const maxRequest = 512 * 1024;
 const maxResponse = 2 * 1024 * 1024;
-const help = 'node zeloc-desktop.mjs inspect|catalog|experiment|connection|adapt|report|workspace|navigate|pluginTool|plugin|pluginManage|propose|driver|status|stop [JSON|@file|-]  /  node zeloc-desktop.mjs mcp\nSet ZELOC_DESKTOP in this process environment from the desktop AI panel.\nAccess lasts up to 24 hours. Authorized actions execute directly and can change real instrument outputs. Use inspect to check simulation and profile IDs first.';
+const help = 'node zeloc-desktop.mjs inspect|catalog|experiment|connection|adapt|report|workspace|navigate|pluginTool|plugin|pluginManage|propose|driver|status|stop [JSON|@file|-]  /  node zeloc-desktop.mjs mcp\nUse --local <installation-id> before the command as shown in AI access, or set ZELOC_DESKTOP for manual access. Use selftest for a read-only check.\nAccess lasts up to 24 hours. Authorized actions execute directly and can change real instrument outputs. Use inspect to check simulation and profile IDs first.';
 const session = /^([1-9]\d{0,4}):([0-9a-f]{64})$/.exec(process.env.ZELOC_DESKTOP ?? '');
 delete process.env.ZELOC_DESKTOP;
+const argv = process.argv.slice(2);
+const local = argv[0] === '--local';
+const localId = local ? argv.splice(0, 2)[1] : undefined;
 const object = {type:'object'};
 const id = {type:'string', minLength:1};
 const bindings = {type:'object',additionalProperties:false,properties:{meter:id,supply:id,scope:id,generator:id}};
@@ -69,16 +72,21 @@ function valid(schema,v){
 function request(name,args){
   const tool=tools.find(t=>t.name===name);
   if(!tool || !valid(tool.inputSchema,args)) throw Error('invalid_arguments');
-  if(!session || Number(session[1])>65535) throw Error('set_ZELOC_DESKTOP');
-  const data=JSON.stringify({key:session[2],request:{...args,type:name.slice('desktop_'.length)}})+'\n';
+  if(!local && (!session || Number(session[1])>65535)) throw Error('set_ZELOC_DESKTOP');
+  // 每次调用都新建连接，重新授权后无需重启 MCP。断线后绝不自动重放命令。
+  const operation={...args,type:name.slice('desktop_'.length)};
+  const data=JSON.stringify(local ? operation : {key:session[2],request:operation})+'\n';
   if(Buffer.byteLength(data)>maxRequest) throw Error('request_too_large');
   return new Promise((resolve,reject)=>{
-    const socket=createConnection({host:'127.0.0.1',port:Number(session[1])});
+    const socket=local ? createConnection({path:'\\\\.\\pipe\\zeloc-im-'+localId})
+      : createConnection({host:'127.0.0.1',port:Number(session[1])});
     const timer=setTimeout(()=>fail('response_timeout'),65000);
     const fail=code=>{socket.destroy();clearTimeout(timer);reject(Error(code));};
     const chunks=[];
     let total=0;
-    socket.once('error',()=>fail('desktop_unavailable'));
+    socket.once('error',e=>fail(!local ? 'desktop_unavailable' :
+      ['ENOENT','ECONNREFUSED'].includes(e.code) ? 'access_closed' :
+      e.code==='EBUSY' ? 'busy' : 'local_bridge_unavailable'));
     socket.once('end',()=>fail('session_closed'));
     socket.once('connect',()=>socket.write(data));
     socket.on('data',chunk=>{
@@ -119,10 +127,10 @@ function parse(text){
 }
 
 const versions=['2025-11-25','2025-06-18','2025-03-26','2024-11-05'];
-function send(value){process.stdout.write(JSON.stringify({jsonrpc:'2.0',...value})+'\n');}
-async function mcp(){
+function sendMessage(value){process.stdout.write(JSON.stringify({jsonrpc:'2.0',...value})+'\n');}
+async function mcp(input=process.stdin,send=sendMessage){
   let ready=false;
-  for await(const text of messages(process.stdin,true)){
+  for await(const text of messages(input,true)){
     let msg;
     try{msg=parse(text);}catch{send({id:null,error:{code:-32700,message:'Invalid JSON'}});continue;}
     const {id,method,params}=msg??{};
@@ -147,11 +155,37 @@ async function mcp(){
   }
 }
 
+// 经同一套 MCP 初始化、工具枚举和只读调用逻辑检查全链路。只向界面返回状态，不输出档案。
+async function selftest(){
+  const calls=[
+    {id:1,method:'initialize',params:{protocolVersion:versions[0]}},
+    {method:'notifications/initialized'},
+    {id:2,method:'tools/list'},
+    {id:3,method:'tools/call',params:{name:'desktop_inspect',arguments:{}}},
+  ];
+  const replies=[];
+  await mcp(calls.map(call=>Buffer.from(JSON.stringify({jsonrpc:'2.0',...call})+'\n')),msg=>replies.push(msg));
+  const list=replies[1]?.result?.tools;
+  const status=parse(replies[2]?.result?.content?.[0]?.text ?? '{}');
+  if (!replies[0]?.result?.capabilities?.tools || !list?.some(t=>t.name==='desktop_inspect')
+      || !status.ok || !Array.isArray(status.profiles) || typeof status.simulation!=='boolean'){
+    const error=['access_closed','local_bridge_unavailable','response_timeout','request_timeout','set_ZELOC_DESKTOP'].includes(status.error)
+      ? status.error : 'check_failed';
+    console.log(JSON.stringify({ok:false,error}));
+    process.exitCode=1;
+    return;
+  }
+  console.log(JSON.stringify({ok:true,tools:list.length}));
+}
+
 async function cli(){
-  const [name,param,...extra]=process.argv.slice(2);
+  if(local && (!localId || !/^[0-9a-f]{64}$/.test(localId))) throw Error('invalid_local_id');
+  if(local && process.platform!=='win32') throw Error('local_bridge_unavailable');
+  const [name,param,...extra]=argv;
   if(!name||name==='--help'||name==='help') return console.log(help);
-  if(extra.length||name==='mcp'&&param!==undefined) throw Error('invalid_arguments');
+  if(extra.length||['mcp','selftest'].includes(name)&&param!==undefined) throw Error('invalid_arguments');
   if(name==='mcp') return mcp();
+  if(name==='selftest') return selftest();
   if(!tools.some(t=>t.name==='desktop_'+name)) throw Error('unknown_action');
   let raw=param??'{}';
   if(raw==='-'||raw.startsWith('@')){
