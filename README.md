@@ -1,7 +1,7 @@
 # ![Zeloc I&M Studio](docs/images/zeloc.png)
 
 <p align="center">
-  <a href="docs/RELEASE-0.5.12.md"><img src="docs/images/version.png" height="19" alt="版本 v0.5.12"></a>
+  <a href="docs/RELEASE-0.5.13.md"><img src="docs/images/version.png" height="19" alt="版本 v0.5.13"></a>
   <img src="docs/images/platform.png" height="19" alt="Windows x64">
   <a href="LICENSE"><img src="docs/images/license.png" height="19" alt="原创代码 MPL-2.0"></a>
 </p>
@@ -10,7 +10,7 @@
   <strong>载流子 · 仪器与测量工作台</strong><br>
   <a href="README_EN.md">English</a> ·
   <a href="docs/quickstart.md">快速入门</a> ·
-  <a href="docs/RELEASE-0.5.12.md">发布</a> ·
+  <a href="docs/RELEASE-0.5.13.md">发布</a> ·
   <a href="sdk/README.md">插件开发</a> ·
   <a href="http://zeloc-studio.com">官网</a>
 </p>
@@ -23,7 +23,7 @@
 
 ## 先跑一条 IV 曲线
 
-**Windows 用户**在本仓库的 [**Releases → v0.5.12**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.12) 下载 [`Zeloc-IM-Studio_0.5.12_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/Zeloc-IM-Studio_0.5.12_x64-setup.exe)。安装程序未签名，请用同版 [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/SHA256SUMS.txt) 核对文件。模拟实验无需仪器、驱动或 AI 账号。
+**Windows 用户**在本仓库的 [**Releases → v0.5.13**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.13) 下载 [`Zeloc-IM-Studio_0.5.13_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.13/Zeloc-IM-Studio_0.5.13_x64-setup.exe)。安装程序未签名，请用同版 [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.13/SHA256SUMS.txt) 核对文件。模拟实验无需仪器、驱动或 AI 账号。
 
 1. 打开客户端，确认左下角 **模拟环境** 已开启。进入「工作流」，选择 **IV 曲线（万用表 + 电源）**。
 2. 点「运行工作流」，核对弹窗显示「模拟环境」，保留默认参数并点「确认运行」。
@@ -66,7 +66,7 @@ npm.cmd run dev
 **第一次连接**请在 Windows 客户端的「设置 → 驱动管理」检查所需驱动。按仪器手册确认接线、限值和输出状态。保持输出关闭，关闭模拟环境，在「管理 → 发现与驱动」核对目标地址。保存档案并完成连接诊断后，回到设备面板点「连接仪器」。
 
 - **USB / LAN / RS-232 / GPIB** 的地址与参数见[实机接入步骤](docs/quickstart.md)。GPIB 使用系统 VISA。NI MAX、IVI 和 USBTMC 驱动可按需另装。
-- **管理 → 仪器命令库** 可按型号查指令，也可用指令反查型号，对照参数和预期应答。v0.5.12 内置索引含 **2,806 个型号或别名、119 个系列**。部分条目仅供查询，面板能读写哪些参数取决于型号、固件、接口和驱动。
+- **管理 → 仪器命令库** 可按型号查指令，也可用指令反查型号，对照参数和预期应答。v0.5.13 内置索引含 **2,806 个型号或别名、119 个系列**。部分条目仅供查询，面板能读写哪些参数取决于型号、固件、接口和驱动。
 
 ## 用 AI 操作工作台
 

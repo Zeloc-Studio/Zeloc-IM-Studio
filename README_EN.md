@@ -1,7 +1,7 @@
 # ![Zeloc I&M Studio](docs/images/zeloc.png)
 
 <p align="center">
-  <a href="docs/RELEASE-0.5.12.md"><img src="docs/images/version.png" height="19" alt="Release v0.5.12"></a>
+  <a href="docs/RELEASE-0.5.13.md"><img src="docs/images/version.png" height="19" alt="Release v0.5.13"></a>
   <img src="docs/images/platform.png" height="19" alt="Windows x64">
   <a href="LICENSE"><img src="docs/images/license.png" height="19" alt="Original code under MPL-2.0"></a>
 </p>
@@ -10,7 +10,7 @@
   <strong>Instrument control and test automation</strong><br>
   <a href="README.md">简体中文</a> ·
   <a href="docs/quickstart-en.md">Quick&nbsp;start</a> ·
-  <a href="docs/RELEASE-0.5.12.md">Release&nbsp;notes</a> ·
+  <a href="docs/RELEASE-0.5.13.md">Release&nbsp;notes</a> ·
   <a href="sdk/README.md">Plugin&nbsp;SDK</a> ·
   <a href="http://zeloc-studio.com">Zeloc&nbsp;Studio</a>
 </p>
@@ -23,7 +23,7 @@
 
 ## Run your first I–V sweep
 
-On **Windows x64**, open [**Releases → v0.5.12**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.12) in this repository and download [`Zeloc-IM-Studio_0.5.12_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/Zeloc-IM-Studio_0.5.12_x64-setup.exe). The installer is unsigned. Compare its SHA-256 digest with [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.12/SHA256SUMS.txt) from the same release. Simulation requires no instruments, drivers or AI account.
+On **Windows x64**, open [**Releases → v0.5.13**](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/tag/v0.5.13) in this repository and download [`Zeloc-IM-Studio_0.5.13_x64-setup.exe`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.13/Zeloc-IM-Studio_0.5.13_x64-setup.exe). The installer is unsigned. Compare its SHA-256 digest with [`SHA256SUMS.txt`](https://github.com/Zeloc-Studio/Zeloc-IM-Studio/releases/download/v0.5.13/SHA256SUMS.txt) from the same release. Simulation requires no instruments, drivers or AI account.
 
 1. To switch languages, go to **设置 → 常规设置 → 界面语言 → English**. Check that **Simulation** is on at the bottom left. Open **Workflows** and select **I–V curve (DMM + supply)**.
 2. Select **Run workflow**, check that the dialog says **Simulation**, keep the defaults and click **Confirm run**.
@@ -66,7 +66,7 @@ Each instrument class shares a panel. Model adapters translate actions into inst
 **For your first connection**, check **Settings → Driver management** in the Windows app. Check wiring, limits and output states against the instrument manual. Keep outputs off, turn off Simulation and verify the address under **Manage → Discovery & drivers**. Save the profile, run connection diagnostics and click **Connect instrument** on the device panel.
 
 - **USB, LAN, RS-232 and GPIB** setup instructions are in the [quick start](docs/quickstart-en.md). GPIB uses system VISA. Install NI MAX, IVI components or USBTMC drivers separately if needed.
-- **Instrument command library** lets you look up commands by model, find models by command and compare parameters with expected replies. The v0.5.12 index lists **2,806 models or aliases and 119 series**. Some entries are for reference only. Available controls depend on the model, firmware, interface and driver.
+- **Instrument command library** lets you look up commands by model, find models by command and compare parameters with expected replies. The v0.5.13 index lists **2,806 models or aliases and 119 series**. Some entries are for reference only. Available controls depend on the model, firmware, interface and driver.
 
 ## Work with an AI assistant
 
